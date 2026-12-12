@@ -25,7 +25,7 @@ The samtools sorting and indexing step was run after the existing HTSeq counts h
 | Script | Purpose |
 | --- | --- |
 | `fastqc.sh` | Runs FastQC 0.11.5 on raw FASTQ files in `fastq_data/`; reports go to `fastqc_results/`. |
-| `cutadapt.sh` | Trims adapter `AGATCGGAAGAGCACACGTCTGAACTCCAGTCA` with Cutadapt 2.3; trimmed reads and logs go to `cutadapt_results/`. |
+| `cutadapt.sh` | Uses Cutadapt 2.3 with adapter `AGATCGGAAGAGCACACGTCTGAACTCCAGTCA`; `AGATCGGAAGAGC` is the shared core, and NEBNext uses the same adapter architecture. Trimmed reads and logs go to `cutadapt_results/`. |
 | `fastqc_trimmed.sh` | Runs FastQC 0.11.5 on Cutadapt output; reports go to `fastqc_trimmed_results/`. |
 | `faqcs.sh` | Filters trimmed reads with FaQCs 2.08 using `-q 20 --min_L 30 -n 3`. STAR uses the resulting unpaired trimmed reads. |
 | `star_index.sh` | Builds the STAR 2.5.2a index from the Ensembl release 49 FASTA in `star_index/`. |
@@ -40,7 +40,7 @@ The six contrasts are Chassis_F, Chassis_Mz and Chassis_Sz versus WT, and E_Chas
 
 ## Reference and software
 
-Ensembl release 49 was selected because its time period is close to the paper. The STAR index uses the unmasked `dna.toplevel.fa` to retain the original bases in repeat regions. HTSeq uses the matching release 49 GTF.
+Ensembl release 49 was released in December 2020, and the paper was published in early 2021. The paper identifies the CEN.PK113-7D assembly but does not specify an Ensembl release, so release 49 was selected based on this timing; the exact release used by the authors remains unknown. The STAR index uses the unmasked `dna.toplevel.fa` to retain the original bases in repeat regions. HTSeq uses the matching release 49 GTF.
 
 | Tool | Version | Execution |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Ensembl release 49 was selected because its time period is close to the paper. T
 | DESeq2 | 1.26.0 | Conda environment `rna_analysis` (R 3.6.1) |
 | fdrtool | 1.2.15 | Conda environment `rna_analysis` (R 3.6.1) |
 
-The paper reports DESeq2 1.12.0, which was incompatible with the project's R 3.6.1 environment. The project therefore used DESeq2 1.26.0 and retained R 3.6.1. Precompiled `matrixStats` and `fdrtool` packages warned that they were built under R 3.6.3; the active R runtime remained 3.6.1.
+The paper reports DESeq2 1.12.0, which was incompatible with the project's R 3.6.1 environment. The project therefore used DESeq2 1.26.0 and retained R 3.6.1. Conda precompiled packages for `matrixStats` (a DESeq2 dependency) and `fdrtool` produced build-version warnings indicating they were built under R 3.6.3. These were warnings only and did not affect the analysis; the active R runtime remained R 3.6.1.
 ## Running on the HPC
 
 Submit the Slurm scripts in workflow order. Wait for each job to finish and check its outputs before starting the next step. After HTSeq has produced the count files, run `DESeq2_script.R`, followed by `fdrtool_script.R`.
@@ -80,6 +80,7 @@ The scripts write their results to these directories:
 - Pereira et al. (2021), [Model-guided development of an evolutionarily stable yeast chassis](https://doi.org/10.15252/msb.202110253).
 - Ensembl, [Masking the repeats](https://www.ensembl.org/info/genome/genebuild/assembly_repeats.html).
 - Illumina, [Adapter trimming reference](https://knowledge.illumina.com/library-preparation/general/library-preparation-general-reference_material-list/000001314).
+
 
 
 

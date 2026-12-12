@@ -1,7 +1,7 @@
 library(DESeq2)
 
 # RNA-seq data directory
-base <- "/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq_data"
+base <- "/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq"
 
 # Sample accessions and their groups, in matching order
 sample_info <- data.frame(

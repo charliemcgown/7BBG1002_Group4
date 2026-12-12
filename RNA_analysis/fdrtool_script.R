@@ -1,5 +1,5 @@
 # Set the RNA-seq data directory and the directory containing DESeq2 results
-base <- "/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq_data"
+base <- "/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq"
 input_dir <- file.path(base, "deseq2_results")
 
 # Find the DESeq2 result files

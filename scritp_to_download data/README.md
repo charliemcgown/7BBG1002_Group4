@@ -16,7 +16,7 @@ Each script requests up to six hours of Slurm wall time and writes a job-specifi
 
 The two URL-list files are included in this folder. Each contains one complete URL per line; despite the `.csv` suffix, they are plain-text lists rather than spreadsheet-style CSV tables.
 
-- `RNA-Seq fastq download_links.csv` contains 20 FASTQ URLs extracted from the `Comment[FASTQ_URI]` column of `E-MTAB-9499.sdrf.txt` and matches the filename used by `RNA-Seq_fastq_download_links.sh`.
+- `RNA-Seq_fastq_download_links.csv` contains 20 FASTQ URLs extracted from the `Comment[FASTQ_URI]` column of `E-MTAB-9499.sdrf.txt` and matches the filename used by `RNA-Seq_fastq_download_links.sh`.
 - `proteomics_data_download_scrpit.csv` contains 82 proteomics URLs. The URLs include the names of the proteomics files to be downloaded.
 
 
@@ -28,7 +28,7 @@ Submit from the directory containing the scripts and URL lists:
 ```bash
 sbatch RNA-Seq_fastq_download_links.sh
 sbatch proteomics_data_download.sh
-sbatch Genome_download_llinks.sh
+sbatch Genome_download_links.sh
 ```
 
 Downloaded files are written to the directory from which the jobs are submitted.

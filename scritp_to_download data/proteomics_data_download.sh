@@ -3,4 +3,4 @@
 #SBATCH --output=proteomics_data_download_%j.out
 #SBATCH --time=6:00:00
 
-wget -c -i "proteomics data download scrpit.csv"
+wget -c -i "proteomics_data_download_script.csv"

@@ -6,9 +6,9 @@ This folder contains Slurm scripts for downloading some of the data used in an a
 
 | Script | What it downloads | Method |
 | --- | --- | --- |
-| `RNA-Seq_fastq_download_links.sh` | 20 RNA-seq FASTQ files listed in `RNA-Seq fastq download_links.csv` | `wget -c -i` downloads the URLs and resumes partial files when possible. |
-| `proteomics_data_download.sh` | Proteomics files listed in `proteomics_data_download_scrpit.csv` | `wget -c -i` downloads the URLs and resumes partial files when possible. |
-| `Genome_download_llinks.sh` | Paired FASTQ files for 10 ENA runs (20 files total) | Contains direct ENA FTP links; `wget -nc` skips files that already exist. |
+| `RNA-Seq_fastq_download_links.sh` | 20 RNA-seq FASTQ files listed in `RNA-Seq_fastq_download_links.csv` | `wget -c -i` downloads the URLs and resumes partial files when possible. |
+| `proteomics_data_download.sh` | Proteomics files listed in `proteomics_data_download_script.csv` | `wget -c -i` downloads the URLs and resumes partial files when possible. |
+| `Genome_download_links.sh` | Paired FASTQ files for 10 ENA runs (20 files total) | Contains direct ENA FTP links; `wget -nc` skips files that already exist. |
 
 Each script requests up to six hours of Slurm wall time and writes a job-specific `.out` file.
 

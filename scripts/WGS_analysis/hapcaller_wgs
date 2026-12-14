@@ -1,0 +1,38 @@
+#!/bin/bash
+#SBATCH --job-name=hapcaller_wgs
+#SBATCH --partition=msc_appbio
+#SBATCH --array=0-9
+#SBATCH --output=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/job_files/hapcaller_%A_%a.out
+#SBATCH --error=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/job_files/hapcaller_%A_%a.err
+#SBATCH --time=08:00:00
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=16G
+
+set -euo pipefail
+export LC_ALL=C
+
+project_dir="/scratch/grp/msc_appbio/cloud_computing_group_4"
+data_dir="$project_dir/Genome_sequencing_data"
+env_dir="$project_dir/envs/WGS"
+ref="$data_dir/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa"
+
+cd "$data_dir"
+mkdir -p "$data_dir/gvcf"
+
+bams=("$data_dir"/bam/ERR*.dedup.bam)
+bam="${bams[$SLURM_ARRAY_TASK_ID]}"
+name=$(basename "$bam" .dedup.bam)
+
+test -s "$bam"
+
+module load anaconda3
+source "$(conda info --base)/etc/profile.d/conda.sh"
+set +u; conda activate "$env_dir"; set -u
+
+gatk --java-options "-Xmx8g" HaplotypeCaller \
+    -R "$ref" \
+    -I "$bam" \
+    -O "$data_dir/gvcf/$name.g.vcf.gz" \
+    -ERC GVCF
+
+echo "HaplotypeCaller finished for $name."

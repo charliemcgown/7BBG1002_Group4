@@ -27,6 +27,7 @@ test -s "$data_dir/bam/$ref_sample.dedup.bam"
 module load anaconda3
 source "$(conda info --base)/etc/profile.d/conda.sh"
 set +u; conda activate "$env_dir"; set -u
+export LD_LIBRARY_PATH="$CONDA_PREFIX/lib:${LD_LIBRARY_PATH:-}"
 
 names=()
 for bam in "$data_dir"/bam/ERR*.dedup.bam

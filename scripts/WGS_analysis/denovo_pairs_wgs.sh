@@ -31,36 +31,43 @@ module load anaconda3
 source "$(conda info --base)/etc/profile.d/conda.sh"
 set +u; conda activate "$env_dir"; set -u
 
-printf "type\tsample\tother\tsample_alt_sites\tonly_in_sample\n" > "$out_dir/pair_summary.tsv"
+printf "type\tsample\tother\tsample_alt_sites\tabsent_or_masked_in_other\tconfident_ref_in_other\n" > "$out_dir/pair_summary.tsv"
 
 for t in snps indels; do
     vcf="$vcf_dir/$t.filtered.vcf.gz"
 
-    # per sample: PASS sites, genotypes with GQ<30 or DP<5 set to missing, keep sites carrying the alt allele
+    # per sample: PASS sites, genotypes with GQ<30 or DP<5 set to missing, then
+    #   .alt.vcf.gz = sites carrying the alt allele
+    #   .ref.vcf.gz = sites confidently homozygous reference
     for pair in $pairs; do
         for r in ${pair%%:*} ${pair##*:}; do
             f="$per_dir/$t.$r.alt.vcf.gz"
-            if [ ! -s "$f" ]; then
+            g="$per_dir/$t.$r.ref.vcf.gz"
+            if [ ! -s "$f" ] || [ ! -s "$g" ]; then
                 bcftools view -s "$r" -f PASS "$vcf" -Ou \
-                    | bcftools filter -S . -e 'FMT/GQ<30 || FMT/DP<5' -Ou \
-                    | bcftools view -i 'GT="alt"' -Oz -o "$f"
+                    | bcftools filter -S . -e 'FMT/GQ<30 || FMT/DP<5' -Oz -o "$per_dir/$t.$r.masked.vcf.gz"
+                bcftools index -f -t "$per_dir/$t.$r.masked.vcf.gz"
+                bcftools view -i 'GT="alt"' "$per_dir/$t.$r.masked.vcf.gz" -Oz -o "$f"
+                bcftools view -i 'GT="ref"' "$per_dir/$t.$r.masked.vcf.gz" -Oz -o "$g"
                 bcftools index -f -t "$f"
+                bcftools index -f -t "$g"
             fi
         done
     done
 
-    # both directions for each pair: sites in A that are not in B, and in B that are not in A
+    # both directions: x carries the alt allele and y is confidently homozygous reference there
     for pair in $pairs; do
         a=${pair%%:*}; b=${pair##*:}
         for dir in "$a:$b" "$b:$a"; do
             x=${dir%%:*}; y=${dir##*:}
             o="$out_dir/$t.${x}_not_in_${y}.vcf.gz"
-            bcftools isec -C -w1 "$per_dir/$t.$x.alt.vcf.gz" "$per_dir/$t.$y.alt.vcf.gz" -Oz -o "$o"
+            bcftools isec -n=2 -w1 "$per_dir/$t.$x.alt.vcf.gz" "$per_dir/$t.$y.ref.vcf.gz" -Oz -o "$o"
             bcftools index -f -t "$o"
             n_alt=$(bcftools view -H "$per_dir/$t.$x.alt.vcf.gz" | wc -l)
-            n_only=$(bcftools view -H "$o" | wc -l)
-            printf "%s\t%s\t%s\t%s\t%s\n" "$t" "$x" "$y" "$n_alt" "$n_only" >> "$out_dir/pair_summary.tsv"
-            echo "$t $x not in $y: $n_only (of $n_alt)"
+            n_old=$(bcftools isec -C "$per_dir/$t.$x.alt.vcf.gz" "$per_dir/$t.$y.alt.vcf.gz" | wc -l)
+            n_conf=$(bcftools view -H "$o" | wc -l)
+            printf "%s\t%s\t%s\t%s\t%s\t%s\n" "$t" "$x" "$y" "$n_alt" "$n_old" "$n_conf" >> "$out_dir/pair_summary.tsv"
+            echo "$t $x vs $y: $n_conf confident (was $n_old), of $n_alt"
         done
     done
 done

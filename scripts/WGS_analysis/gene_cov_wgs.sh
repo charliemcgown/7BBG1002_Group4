@@ -13,26 +13,29 @@ export LC_ALL=C
 project_dir="/scratch/grp/msc_appbio/cloud_computing_group_4"
 data_dir="$project_dir/Genome_sequencing_data"
 env_dir="$project_dir/envs/WGS"
-gtf="$data_dir/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.49.gtf"
+gff="$data_dir/reference/cenpk.gff3"
 bam_dir="$data_dir/bam"
 out_dir="$data_dir/gene_coverage"
 targets="SER3 SER33 ZWF1 FUM1 SDH3 MAE1 MDH1 MDH2 GDH1 GDH2"
 
 cd "$data_dir"
-test -s "$gtf"
+test -s "$gff"
 mkdir -p "$out_dir"
 
 module load anaconda3
 source "$(conda info --base)/etc/profile.d/conda.sh"
 set +u; conda activate "$env_dir"; set -u
 
-# BED of every gene with its name (falls back to gene_id if there is no gene_name)
+# BED of every gene. Name = description without the trailing "p" (Gdh3p -> GDH3), else the gene ID
 awk -F'\t' 'BEGIN{OFS="\t"} $3=="gene"{
-  id=$9; sub(/.*gene_id "/,"",id); sub(/".*/,"",id);
-  nm=id; if($9 ~ /gene_name "/){nm=$9; sub(/.*gene_name "/,"",nm); sub(/".*/,"",nm)}
-  print $1,$4-1,$5,nm,id}' "$gtf" > "$out_dir/genes.bed"
+  id=$9; sub(/.*gene_id=/,"",id); sub(/;.*/,"",id);
+  nm=id;
+  if($9 ~ /description=/){d=$9; sub(/.*description=/,"",d); sub(/;.*/,"",d);
+    if(d ~ /p$/ && d !~ / /){nm=toupper(substr(d,1,length(d)-1))}}
+  print $1,$4-1,$5,nm,id}' "$gff" > "$out_dir/genes.bed"
 
-echo "Target genes found in GTF by name (0 = not found):"
+echo "Genes in BED: $(wc -l < "$out_dir/genes.bed")"
+echo "Target genes found by name (0 = not found):"
 for g in $targets; do
     printf "%s\t%s\n" "$g" "$(awk -v g="$g" '$4==g' "$out_dir/genes.bed" | wc -l)"
 done

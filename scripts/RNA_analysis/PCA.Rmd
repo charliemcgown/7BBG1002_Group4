@@ -1,0 +1,144 @@
+---
+title: "PCA"
+output: html_document
+date: "2026-12-18"
+---
+## Library package and read the sample information
+```{r}
+library(DESeq2)
+library(ggplot2)
+
+sample_info <- read.csv("../../RNA_analysis/sample_sheet.csv",stringsAsFactors = FALSE)
+```
+
+## Read the HTSeq count files
+```{r}
+count_list <- lapply(seq_len(nrow(sample_info)), function(i) {
+  count_data <- read.delim(
+    paste0(
+      "../../RNA_analysis/htseq_results/",
+      sample_info$run[i],
+      "/counts.txt"
+    ),
+    header = FALSE,
+    col.names = c("gene_id", "count")
+  )
+# Remove HTSeq summary rows such as __no_feature; they are not genes.
+  count_data <- count_data[!grepl("^__", count_data$gene_id), ]
+  setNames(count_data$count, count_data$gene_id)
+})
+```
+## Combine the counts into one gene-by-sample matrix
+```{r}
+# Use the first sample's gene IDs as the common row set.
+gene_ids <- names(count_list[[1]])
+# Reorder each sample's counts to the same gene order before combining.
+count_matrix <- do.call(
+  cbind,
+  lapply(count_list, function(x) x[gene_ids])
+)
+
+rownames(count_matrix) <- gene_ids
+colnames(count_matrix) <- sample_info$sample
+# Keep raw integer counts for DESeq2; the VST transformation is applied below.
+storage.mode(count_matrix) <- "integer"
+```
+
+## Prepare the sample information and calculate VST values
+```{r}
+rownames(sample_info) <- sample_info$sample
+sample_info$strain <- factor(sample_info$strain)
+
+dds <- DESeqDataSetFromMatrix(
+  countData = count_matrix,
+  colData = sample_info,
+  design = ~ strain
+)
+# Remove genes with zero counts in every sample.
+# No additional low-count filtering is applied here.
+dds <- dds[rowSums(counts(dds)) > 0, ]
+# Use a design-blind VST for exploratory sample QC and PCA.
+vsd <- vst(dds, blind = TRUE)
+```
+
+## Calculate PCA using all retained genes
+```{r}
+# assay(vsd) has genes in rows and samples in columns.
+# Transpose it because prcomp expects observations (samples) in rows.
+pca <- prcomp(
+  t(assay(vsd)),
+  center = TRUE,
+  scale. = FALSE
+)
+# Calculate the percentage of total variance explained by each PC.
+variance_percent <- pca$sdev^2 / sum(pca$sdev^2) * 100
+# Match PCA scores to sample metadata using sample IDs.
+pca_data <- data.frame(
+  PC1 = pca$x[, 1],
+  PC2 = pca$x[, 2],
+  strain = sample_info[rownames(pca$x), "strain"]
+)
+
+pca_data$group <- ifelse(
+  pca_data$strain == "WT",
+  "WT",
+  ifelse(
+    pca_data$strain %in% c("F", "E_F"),
+    "Producer_F",
+    ifelse(
+      pca_data$strain %in% c("Mz", "E_Mz"),
+      "Producer_Mz",
+      "Producer_Sz"
+    )
+  )
+)
+
+pca_data$status <- ifelse(
+  pca_data$strain == "WT",
+  "WT",
+  ifelse(grepl("^E_", pca_data$strain), "Evolved", "Parental")
+)
+```
+
+## Draw the PCA plot
+```{r}
+plot_pca <- ggplot(
+  pca_data,
+  aes(x = PC1, y = PC2, colour = group, shape = status)
+) +
+  geom_point(size = 3) +
+  scale_colour_manual(
+    name = "Strain",
+    values = c(
+      "WT" = "black",
+      "Producer_F" = "#E69F00",
+      "Producer_Mz" = "#009E73",
+      "Producer_Sz" = "#0072B2"
+    )
+  ) +
+  scale_shape_manual(
+    name = "Sample type",
+    values = c(
+      "WT" = 15,
+      "Parental" = 17,
+      "Evolved" = 16
+    )
+  ) +
+  labs(
+    title = "Transcriptomics",
+    x = paste0("PC1: ", round(variance_percent[1], 1), "% variance"),
+    y = paste0("PC2: ", round(variance_percent[2], 1), "% variance")
+  ) +
+  theme_bw()
+```
+
+## Save the PCA plot as a PDF
+```{r}
+ggsave(
+  filename = "Figure_EV4C_RNAseq_only.pdf",
+  plot = plot_pca,
+  width = 7,
+  height = 6
+)
+```
+

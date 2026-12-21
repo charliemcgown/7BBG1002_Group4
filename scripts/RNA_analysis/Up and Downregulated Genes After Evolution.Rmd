@@ -1,0 +1,69 @@
+---
+title: "Up and Downregulated Genes After Evolution"
+output: html_document
+date: "2026-12-17"
+---
+## Library package and read the three evolved-versus-parental DESeq2 result tables
+```{r}
+library(ggplot2)
+
+sz <- read.csv("../RNA_analysis/deseq2_results/E_Chassis_Sz_vs_parent.csv")
+f <- read.csv("../RNA_analysis/deseq2_results/E_Chassis_F_vs_parent.csv")
+mz <- read.csv("../RNA_analysis/deseq2_results/E_Chassis_Mz_vs_parent.csv")
+```
+
+## Count genes using the paper's thresholds: adjusted P < 0.05 and |log2FC| >= 1
+```{r}
+gene_counts <- data.frame(
+  Strain = c("Sz", "F", "Mz"),
+  Up = c(
+    sum(sz$padj < 0.05 & sz$log2FoldChange >= 1, na.rm = TRUE),
+    sum(f$padj < 0.05 & f$log2FoldChange >= 1, na.rm = TRUE),
+    sum(mz$padj < 0.05 & mz$log2FoldChange >= 1, na.rm = TRUE)
+  ),
+  Down = c(
+    sum(sz$padj < 0.05 & sz$log2FoldChange <= -1, na.rm = TRUE),
+    sum(f$padj < 0.05 & f$log2FoldChange <= -1, na.rm = TRUE),
+    sum(mz$padj < 0.05 & mz$log2FoldChange <= -1, na.rm = TRUE)
+  )
+)
+```
+
+## Reshape the counts so ggplot can map direction to bar colour
+```{r}
+plot_data <- data.frame(
+  Strain = rep(gene_counts$Strain, each = 2),
+  Direction = rep(c("Upregulated", "Downregulated"), times = 3),
+  Number = c(rbind(gene_counts$Up, gene_counts$Down))
+)
+```
+
+## Draw grouped bars for upregulated and downregulated genes
+```{r}
+plot_DEG <- ggplot(plot_data, aes(x = Strain, y = Number, fill = Direction)) +
+  geom_col(position = "dodge") +
+  labs(
+    title = "Differentially expressed genes after evolution",
+    caption = "DEGs: adjusted P < 0.05 and |log2FC| >= 1",
+    x = "Evolved strain",
+    y = "Number of genes",
+    fill = "Direction"
+  ) +
+  scale_fill_manual(values = c(
+    "Upregulated" = "#D55E00",
+    "Downregulated" = "#0072B2"
+  )) +
+  theme_minimal()
+```
+
+## Save a plot
+```{r}
+ggsave(
+  "Up_and_Downregulated_Genes_After_Evolution.pdf",
+  plot = plot_DEG,
+  width = 7,
+  height = 5,
+  dpi = 300
+)
+```
+

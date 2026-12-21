@@ -1,0 +1,167 @@
+---
+title: "RNA_only_pathway"
+output: html_document
+date: "2026-12-17"
+---
+## Download the CEN.PK113-7D genome annotation file
+```{r}
+# Download the NCBI GFF annotation used to map CEN.PK gene IDs to SGD ORF IDs.
+# This step requires an internet connection and runs whenever the Rmd is knitted.
+download.file(
+  url = "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.gff.gz",
+  destfile = "CENPK1137D_NCBI_genomic.gff.gz",
+  mode = "wb"
+)
+```
+
+## Library packages
+```{r}
+library(ggplot2)
+library(dplyr)
+```
+
+## Select pathway genes
+```{r}
+genes <- c("GAD1", "UGA2", "AGX1", "GLY1")
+```
+
+## Retrieve yeast ORF IDs and standard gene names from SGD
+```{r}
+sgd_url <- "https://downloads.yeastgenome.org/curation/chromosomal_feature/SGD_features.tab"
+sgd_connection <- url(sgd_url, open = "r")
+
+sgd <- read.delim(
+  sgd_connection,
+  header = FALSE,
+  sep = "\t",
+  quote = "",
+  fill = TRUE,
+  comment.char = "#",
+  stringsAsFactors = FALSE
+)
+
+close(sgd_connection)
+
+genemap <- data.frame(
+  sgd_orf_id = toupper(sgd[[4]]),
+  external_gene_name = toupper(sgd[[5]])
+) %>%
+  filter(external_gene_name %in% genes) %>%
+  distinct()
+```
+
+## Read the local CEN.PK annotation file
+```{r}
+gff <- read.delim(
+  gzfile("CENPK1137D_NCBI_genomic.gff.gz"),
+  header = FALSE,
+  sep = "\t",
+  quote = "",
+  comment.char = "#",
+  stringsAsFactors = FALSE
+)
+```
+
+## Link CEN.PK gene IDs to yeast ORF IDs
+```{r}
+# Keep CEN.PK gene records with an NCBI "Similar to Y..." note that can be linked to an SGD ORF. 
+# Other genes are excluded.
+gff <- gff[
+  gff$V3 == "gene" & grepl("Note=Similar to Y", gff$V9),
+]
+
+gene_map <- data.frame(
+  gene_id = sub(".*ID=gene-([^;]+).*", "\\1", gff$V9),
+  sgd_orf_id = sub(".*Note=Similar to ([^;]+).*", "\\1", gff$V9)
+)
+```
+
+## Keep the CEN.PK IDs for the selected genes
+```{r}
+pathway_gene_map <- inner_join(
+  gene_map,
+  genemap,
+  by = "sgd_orf_id"
+)
+```
+
+## Read the evolved-versus-parental results
+```{r}
+# Each file contains the evolved-versus-parental DESeq2 comparison for one strain.
+F <- read.csv(
+  "../../RNA_analysis/deseq2_results/E_Chassis_F_vs_parent.csv"
+) %>%
+  mutate(comparison = "E_F")
+
+Mz <- read.csv(
+  "../../RNA_analysis/deseq2_results/E_Chassis_Mz_vs_parent.csv"
+) %>%
+  mutate(comparison = "E_Mz")
+
+Sz <- read.csv(
+  "../../RNA_analysis/deseq2_results/E_Chassis_Sz_vs_parent.csv"
+) %>%
+  mutate(comparison = "E_Sz")
+```
+
+## Combine the comparisons and select the pathway genes
+```{r}
+# Combine the three strain comparisons and retain mapped pathway genes.
+# The inner join drops genes without a matching CEN.PK-to-SGD mapping.
+rna_pathway <- bind_rows(F, Mz, Sz) %>%
+  inner_join(pathway_gene_map, by = "gene_id") %>%
+  mutate(external_gene_name = factor(external_gene_name, levels = genes))
+# For this plot, mark genes using the Figure EV4C thresholds: adjusted p-value < 0.05 and |log2FoldChange| >= 1.
+rna_pathway <- rna_pathway %>%
+  mutate(
+    significant = !is.na(padj) &
+      padj < 0.05 &
+      abs(log2FoldChange) >= 1,
+    label_y = log2FoldChange +
+      if_else(log2FoldChange >= 0, 0.15, -0.15)
+  )
+```
+
+## Draw the RNA-seq-only pathway plot
+```{r}
+# Show RNA-seq log2 fold changes only; this plot does not include protein or genome data
+plot_pathway <- ggplot(
+  rna_pathway,
+  aes(x = external_gene_name, y = log2FoldChange, fill = log2FoldChange)
+) +
+  geom_col() +
+# Bar height and fill show log2FoldChange; asterisks mark genes that pass the stated adjusted p-value and fold-change thresholds.
+  geom_text(
+  data = filter(rna_pathway, significant),
+  aes(y = label_y, label = "*"),
+  colour = "black",
+  size = 5
+  ) +
+  geom_hline(yintercept = 0, colour = "grey40") +
+  facet_wrap(~comparison) +
+  scale_fill_gradient2(
+    low = "#2166AC",
+    mid = "white",
+    high = "#B2182B"
+  ) +
+  labs(
+    title = "RNA-seq changes in selected pathway genes after evolution",
+    caption = "* DESeq2 adjusted p-value (padj) < 0.05 and |log2FoldChange| >= 1",
+    x = NULL,
+    y = "log2 fold change",
+    fill = "log2 fold change"
+  ) +
+  theme_bw() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+## Save the plot as a PDF
+```{r}
+ggsave(
+  filename = "RNA-seq_only_pathway_plot.pdf",
+  plot = plot_pathway,
+  width = 9,
+  height = 5
+)
+```
+

@@ -1,0 +1,361 @@
+---
+title: "RNA_only_GO_BP"
+output: html_document
+date: "2026-12-17"
+---
+## Library packages
+```{r}
+#install.packages("gprofiler2")
+library(gprofiler2)
+library(ggplot2)
+library(dplyr)
+library(patchwork)
+```
+
+## Download the annotation files
+```{r}
+# Download the CEN.PK genome annotation; knitting this report requires internet access.
+download.file(
+  "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.gff.gz",
+  "CENPK1137D_NCBI_genomic.gff.gz",
+  mode = "wb"
+)
+```
+
+## Read the CEN.PK annotation and link its gene IDs to yeast ORF IDs
+```{r}
+gff <- read.delim(
+  gzfile("CENPK1137D_NCBI_genomic.gff.gz"),
+  header = FALSE,
+  sep = "\t",
+  quote = "",
+  comment.char = "#",
+  stringsAsFactors = FALSE
+)
+# Keep CEN.PK gene records with a yeast ORF similarity note for ID mapping.
+gff <- gff[
+  gff$V3 == "gene" & grepl("Note=Similar to Y", gff$V9),
+]
+
+gene_map <- data.frame(
+  gene_id = sub(".*ID=gene-([^;]+).*", "\\1", gff$V9),
+  sgd_orf_id = sub(".*Note=Similar to ([^;]+).*", "\\1", gff$V9)
+)
+```
+
+## Read the evolved-versus-parental fdrtool result tables
+```{r}
+files <- c(
+  F = "../../RNA_analysis/fdrtool_results/E_Chassis_F_vs_parent.csv",
+  Mz = "../../RNA_analysis/fdrtool_results/E_Chassis_Mz_vs_parent.csv",
+  Sz = "../../RNA_analysis/fdrtool_results/E_Chassis_Sz_vs_parent.csv"
+)
+```
+
+## Create upregulated and downregulated gene lists
+```{r}
+gene_lists <- list()
+tested_genes <- character()
+
+for (strain in names(files)) {
+  results <- read.csv(files[strain])
+
+  # Collect genes with a raw P-value for the tested background
+  tested_genes <- c(
+    tested_genes,
+    results$gene_id[!is.na(results$pvalue)]
+  )
+
+  # Select genes with fdrtool FDR below 0.1 and split them by log2FoldChange direction.
+  gene_lists[[paste0(strain, "_up")]] <- results$gene_id[
+    !is.na(results$fdrtool_FDR) &
+      results$fdrtool_FDR < 0.1 &
+      results$log2FoldChange > 0
+  ]
+
+  gene_lists[[paste0(strain, "_down")]] <- results$gene_id[
+    !is.na(results$fdrtool_FDR) &
+      results$fdrtool_FDR < 0.1 &
+      results$log2FoldChange < 0
+  ]
+}
+```
+
+## Convert CEN.PK gene IDs to yeast ORF IDs
+```{r}
+# Map query and background IDs to SGD ORF IDs; remove unmapped IDs and duplicate IDs.
+gene_lists <- lapply(gene_lists, function(x) {
+  unique(na.omit(gene_map$sgd_orf_id[match(x, gene_map$gene_id)]))
+})
+
+tested_genes <- unique(
+  na.omit(gene_map$sgd_orf_id[match(tested_genes, gene_map$gene_id)])
+)
+```
+
+## Run GO over-representation analysis for each strain and direction
+```{r}
+# Test the up- and downregulated gene lists for GO:BP enrichment using FDR-adjusted P < 0.05.
+# Use mapped genes with a non-missing raw P-value as the custom background.
+enrichment <- gost(
+  query = gene_lists,
+  organism = "scerevisiae",
+  sources = "GO:BP",
+  significant = TRUE,
+  user_threshold = 0.05,
+  correction_method = "fdr",
+  domain_scope = "custom",
+  custom_bg = tested_genes
+)
+```
+
+## Prepare g:Profiler results for plotting
+```{r}
+# g:Profiler has already returned significant GO:BP results using the FDR threshold of 0.05.
+plot_data <- enrichment$result
+
+# Calculate GeneRatio as overlapping query genes divided by GO term size.
+plot_data$GeneRatio <- plot_data$intersection_size / plot_data$term_size
+
+# Split the six queries into downregulated and upregulated panels.
+plot_data$Direction <- factor(
+  ifelse(
+    grepl("_down$", plot_data$query),
+    "Downregulated",
+    "Upregulated"
+  ),
+  levels = c("Downregulated", "Upregulated")
+)
+
+# Keep the three strain comparisons on the x-axis within each panel.
+plot_data$Comparison <- sub("_(down|up)$", "", plot_data$query)
+plot_data$Comparison <- factor(
+  plot_data$Comparison,
+  levels = c("F", "Mz", "Sz"),
+  labels = c("E_F vs F", "E_Mz vs Mz", "E_Sz vs Sz")
+)
+plot_data$QueryX <- as.numeric(plot_data$Comparison)
+```
+
+## Prepare GO terms and the separate footer
+```{r}
+# Place the most significant GO term at the top, based on its lowest adjusted P-value.
+go_terms <- plot_data %>%
+  group_by(term_name) %>%
+  summarise(
+    best_adj_p = min(p_value),
+    .groups = "drop"
+  ) %>%
+  arrange(desc(best_adj_p)) %>%
+  pull(term_name)
+
+plot_data$TermY <- match(plot_data$term_name, go_terms)
+
+# Place three coloured comparison blocks below the x-axis ticks as comparison labels.
+comparison_blocks <- expand.grid(
+  Direction = levels(plot_data$Direction),
+  Comparison = levels(plot_data$Comparison),
+  stringsAsFactors = FALSE
+) %>%
+  mutate(
+    Direction = factor(Direction, levels = levels(plot_data$Direction)),
+    Comparison = factor(Comparison, levels = levels(plot_data$Comparison)),
+    QueryX = as.numeric(Comparison),
+    xmin = QueryX - 0.27,
+    xmax = QueryX + 0.27,
+    ymin = -1.15,
+    ymax = -0.35
+  )
+# Add the Transcriptomics strip and the separate outlined direction label below the comparison colour blocks.
+omics_blocks <- data.frame(
+  Direction = factor(
+    c("Downregulated", "Upregulated"),
+    levels = levels(plot_data$Direction)
+  ),
+  xmin = c(0.5, 0.5),
+  xmax = c(3.5, 3.5),
+  ymin = -1.85,
+  ymax = -1.40,
+  x = c(2, 2),
+  label = c("Transcriptomics", "Transcriptomics")
+)
+
+direction_blocks <- data.frame(
+  Direction = factor(
+    c("Downregulated", "Upregulated"),
+    levels = levels(plot_data$Direction)
+  ),
+  xmin = c(0.5, 0.5),
+  xmax = c(3.5, 3.5),
+  ymin = -2.925,
+  ymax = -2.275,
+  x = c(2, 2),
+  label = c(
+    "Down-regulated after evolution",
+    "Up-regulated after evolution"
+  )
+)
+```
+
+## Draw comparison colour blocks, the Transcriptomics strip, and the separate direction label in each panel.
+```{r}
+footer_plot <- ggplot() +
+  geom_rect(
+    data = comparison_blocks,
+    aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = Comparison),
+    colour = "white",
+    linewidth = 0.4
+  ) +
+  geom_rect(
+    data = omics_blocks,
+    aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax),
+    fill = "grey85",
+    colour = "grey65",
+    linewidth = 0.4
+  ) +
+  geom_text(
+    data = omics_blocks,
+    aes(x = x, y = (ymin + ymax) / 2, label = label),
+    size = 3.2
+  ) +
+  geom_rect(
+    data = direction_blocks,
+    aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax),
+    fill = "white",
+    colour = "black",
+    linewidth = 0.6
+  ) +
+  geom_text(
+    data = direction_blocks,
+    aes(x = x, y = (ymin + ymax) / 2, label = label),
+    size = 3.6
+  ) +
+  facet_grid(. ~ Direction) +
+  scale_x_continuous(
+    limits = c(0.5, 3.5),
+    expand = c(0, 0)
+  ) +
+  scale_y_continuous(
+    limits = c(-3.2, -0.2),
+    expand = c(0, 0)
+  ) +
+  scale_fill_manual(
+    name = "Evolved vs Parental",
+    values = c(
+      "E_F vs F" = "#E69F00",
+      "E_Mz vs Mz" = "#009E73",
+      "E_Sz vs Sz" = "#56B4E9"
+    )
+  ) +
+  guides(
+    fill = guide_legend(order = 3)
+  ) +
+  theme_void() +
+  theme(
+    panel.spacing.x = grid::unit(0.8, "lines"),
+    plot.margin = margin(t = 0, r = 12, b = 0, l = 60)
+  )
+```
+
+## Draw the RNA-seq-only GO Biological Process enrichment plot
+```{r}
+# Point size represents GeneRatio and point colour represents the g:Profiler FDR.
+plot_main <- ggplot() +
+  geom_point(
+    data = plot_data,
+    aes(x = QueryX, y = TermY, size = GeneRatio, colour = p_value),
+    alpha = 0.9
+  ) +
+   facet_grid(. ~ Direction) +
+  scale_x_continuous(
+    breaks = 1:3,
+    limits = c(0.5, 3.5),
+    expand = c(0, 0),
+    position = "bottom"
+  ) +
+  scale_y_continuous(
+    breaks = seq_along(go_terms),
+    labels = go_terms,
+    limits = c(0.5, length(go_terms) + 0.5),
+    expand = c(0, 0)
+  ) +
+  scale_colour_gradient(
+    low = "#243B63",
+    high = "#78B7E5",
+    limits = c(0, 0.05),
+    breaks = c(0.01, 0.02, 0.03, 0.04),
+    labels = c("0.01", "0.02", "0.03", "0.04"),
+    oob = scales::squish
+  ) +
+  scale_size_continuous(
+    name = "Gene ratio",
+    limits = c(0, 1),
+    breaks = c(0.25, 0.50, 0.75, 1.00),
+    range = c(2, 8)
+  ) +
+  guides(
+    size = guide_legend(order = 1),
+    colour = guide_colourbar(title = "FDR", order = 2)
+  ) +
+  labs(
+    title = "RNA-seq GO Biological Process Enrichment",
+    x = NULL,
+    y = "GO-term name"
+  ) +
+  theme_classic() +
+  theme(
+    panel.grid.major.x = element_line(
+      colour = "grey85",
+      linewidth = 0.4
+    ),
+    panel.grid.major.y = element_line(
+      colour = "grey85",
+      linewidth = 0.4
+    ),
+    panel.grid.minor = element_blank(),
+    panel.border = element_rect(
+      colour = "grey55",
+      fill = NA,
+      linewidth = 0.5
+    ),
+    panel.spacing.x = grid::unit(0.8, "lines"),
+    strip.text = element_blank(),
+    strip.background = element_blank(),
+    axis.text.x = element_blank(),
+    axis.ticks.x = element_line(
+      colour = "black",
+      linewidth = 0.4
+    ),
+    axis.line.x = element_line(
+      colour = "black",
+      linewidth = 0.5
+    ),
+    axis.text.y = element_text(size = 8),
+    legend.position = "right",
+    plot.margin = margin(t = 12, r = 12, b = 0, l = 60)
+  )
+```
+
+## Place the footer below the x-axis and collect all legends on the right.
+```{r}
+plot_enrichment <- plot_main / footer_plot +
+  patchwork::plot_layout(
+    heights = c(60, 2),
+    guides = "collect"
+  )
+
+plot_enrichment <- plot_enrichment &
+  theme(legend.position = "right")
+```
+
+## Save plot
+```{r}
+ggsave(
+  "FigureS4_RNA_only_GO_BP.pdf",
+  plot_enrichment,
+  width = 16,
+  height = 60,
+  limitsize = FALSE
+)
+```
+

@@ -31,14 +31,14 @@ The paper cites the CEN.PK113-7D assembly of Salazar et al. (2017) but does not 
 .
 ├── README.md
 ├── scripts/
-│   ├── script_to_download_data/    Slurm scripts and URL lists for downloading the data
-│   ├── RNA_analysis/               RNA-seq scripts and README
-│   ├── WGS_analysis/               WGS scripts and README
-│   └── scripts_to_create_figures/  R and R Markdown scripts for the figures
+│   ├── script_to_download_data/   
+│   ├── RNA_analysis/              
+│   ├── WGS_analysis/              
+│   └── scripts_to_create_figures/ 
 └── results/
-    ├── RNA-seq/                    QC reports, STAR index and logs, HTSeq counts, DESeq2 and fdrtool tables, job logs
-    ├── WGS/                        QC reports, variant files, SV results, annotation tables, gene coverage, job logs
-    └── figures/                    The recreated figures
+    ├── RNA-seq/                  
+    ├── WGS/                 
+    └── figures/    
 ```
 
 Large raw files (FASTQ, BAM) are not in the repository. They are downloaded by the scripts in `scripts/script_to_download_data/`.

@@ -1,0 +1,641 @@
+[2026-Dec-15 11:01:12] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533561.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533561.dedup.bam 
+[2026-Dec-15 11:01:13] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:44] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:53] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:56] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:56] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:58] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:02:58] Library statistics
+Sample: ERR5533561
+RG: ID=ERR5533561,ReadSize=251,AvgDist=2,EstCov=125.5,MappedAsPair=0.97638,Median=430,MAD=85,Layout=2,MaxSize=1195,MinSize=0,UniqueDiscordantPairs=820
+[2026-Dec-15 11:02:58] Done.
+[2026-Dec-15 11:02:58] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533562.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533562.dedup.bam 
+[2026-Dec-15 11:02:59] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:21] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:29] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:31] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:31] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:32] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:04:32] Library statistics
+Sample: ERR5533562
+RG: ID=ERR5533562,ReadSize=251,AvgDist=3,EstCov=83.6667,MappedAsPair=0.978732,Median=453,MAD=73,Layout=2,MaxSize=1110,MinSize=0,UniqueDiscordantPairs=916
+[2026-Dec-15 11:04:32] Done.
+[2026-Dec-15 11:04:32] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533563.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533563.dedup.bam 
+[2026-Dec-15 11:04:33] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:35] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:42] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:44] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:44] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:46] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:05:46] Library statistics
+Sample: ERR5533563
+RG: ID=ERR5533563,ReadSize=251,AvgDist=2,EstCov=125.5,MappedAsPair=0.976168,Median=439,MAD=79,Layout=2,MaxSize=1150,MinSize=0,UniqueDiscordantPairs=821
+[2026-Dec-15 11:05:46] Done.
+[2026-Dec-15 11:05:46] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533564.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533564.dedup.bam 
+[2026-Dec-15 11:05:48] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:47] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:54] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:55] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:56] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:57] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:06:57] Library statistics
+Sample: ERR5533564
+RG: ID=ERR5533564,ReadSize=251,AvgDist=5,EstCov=50.2,MappedAsPair=0.978145,Median=446,MAD=80,Layout=2,MaxSize=1166,MinSize=0,UniqueDiscordantPairs=694
+[2026-Dec-15 11:06:57] Done.
+[2026-Dec-15 11:06:57] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533565.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533565.dedup.bam 
+[2026-Dec-15 11:06:58] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:07:58] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:08:05] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:08:07] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:08:07] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:08:08] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:08:08] Library statistics
+Sample: ERR5533565
+RG: ID=ERR5533565,ReadSize=251,AvgDist=5,EstCov=50.2,MappedAsPair=0.980037,Median=417,MAD=80,Layout=2,MaxSize=1137,MinSize=0,UniqueDiscordantPairs=588
+[2026-Dec-15 11:08:08] Done.
+[2026-Dec-15 11:08:08] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533566.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533566.dedup.bam 
+[2026-Dec-15 11:08:09] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:32] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:44] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:47] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:49] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:58] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:10:58] Library statistics
+Sample: ERR5533566
+RG: ID=ERR5533566,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.984535,Median=297,MAD=51,Layout=2,MaxSize=756,MinSize=0,UniqueDiscordantPairs=6381
+[2026-Dec-15 11:10:58] Done.
+[2026-Dec-15 11:10:58] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533581.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533581.dedup.bam 
+[2026-Dec-15 11:10:59] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:16] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:26] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:29] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:30] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:37] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:13:37] Library statistics
+Sample: ERR5533581
+RG: ID=ERR5533581,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.988793,Median=302,MAD=49,Layout=2,MaxSize=743,MinSize=0,UniqueDiscordantPairs=4029
+[2026-Dec-15 11:13:37] Done.
+[2026-Dec-15 11:13:37] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533583.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533583.dedup.bam 
+[2026-Dec-15 11:13:37] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:15:56] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:16:07] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:16:11] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:16:13] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:16:22] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:16:22] Library statistics
+Sample: ERR5533583
+RG: ID=ERR5533583,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.989401,Median=300,MAD=47,Layout=2,MaxSize=723,MinSize=0,UniqueDiscordantPairs=5640
+[2026-Dec-15 11:16:22] Done.
+[2026-Dec-15 11:16:22] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533584.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533584.dedup.bam 
+[2026-Dec-15 11:16:23] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:21] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:28] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:31] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:31] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:36] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:18:36] Library statistics
+Sample: ERR5533584
+RG: ID=ERR5533584,ReadSize=150,AvgDist=0,EstCov=inf,MappedAsPair=0.988364,Median=261,MAD=44,Layout=2,MaxSize=657,MinSize=0,UniqueDiscordantPairs=2069
+[2026-Dec-15 11:18:36] Done.
+[2026-Dec-15 11:18:36] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533591.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bam 
+[2026-Dec-15 11:18:36] Paired-end clustering
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:09] Split-read alignment
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:19] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:25] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:27] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:34] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:34] Library statistics
+Sample: ERR5533591
+RG: ID=ERR5533591,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.985825,Median=278,MAD=47,Layout=2,MaxSize=701,MinSize=0,UniqueDiscordantPairs=2599
+[2026-Dec-15 11:21:34] Done.
+[2026-Dec-15 11:21:34] delly merge -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533561.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533562.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533563.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533564.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533565.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533566.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533581.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533583.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533584.delly.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533591.delly.bcf 
+[2026-Dec-15 11:21:34] Reading input VCF/BCF files
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:34] Merging SVs
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:34] Filtering SVs
+[2026-Dec-15 11:21:34] Done.
+[2026-Dec-15 11:21:34] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533561.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533561.dedup.bam 
+[2026-Dec-15 11:21:35] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:41] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:43] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:52] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:52] Library statistics
+Sample: ERR5533561
+RG: ID=ERR5533561,ReadSize=251,AvgDist=2,EstCov=125.5,MappedAsPair=0.97638,Median=430,MAD=85,Layout=2,MaxSize=1195,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:21:52] Done.
+[2026-Dec-15 11:21:52] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533562.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533562.dedup.bam 
+[2026-Dec-15 11:21:53] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:21:58] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:00] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:08] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:08] Library statistics
+Sample: ERR5533562
+RG: ID=ERR5533562,ReadSize=251,AvgDist=3,EstCov=83.6667,MappedAsPair=0.978732,Median=453,MAD=73,Layout=2,MaxSize=1110,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:22:08] Done.
+[2026-Dec-15 11:22:08] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533563.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533563.dedup.bam 
+[2026-Dec-15 11:22:09] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:12] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:14] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:20] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:20] Library statistics
+Sample: ERR5533563
+RG: ID=ERR5533563,ReadSize=251,AvgDist=2,EstCov=125.5,MappedAsPair=0.976168,Median=439,MAD=79,Layout=2,MaxSize=1150,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:22:20] Done.
+[2026-Dec-15 11:22:20] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533564.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533564.dedup.bam 
+[2026-Dec-15 11:22:22] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:25] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:27] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:33] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:33] Library statistics
+Sample: ERR5533564
+RG: ID=ERR5533564,ReadSize=251,AvgDist=5,EstCov=50.2,MappedAsPair=0.978145,Median=446,MAD=80,Layout=2,MaxSize=1166,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:22:33] Done.
+[2026-Dec-15 11:22:33] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533565.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533565.dedup.bam 
+[2026-Dec-15 11:22:35] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:39] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:40] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:46] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:46] Library statistics
+Sample: ERR5533565
+RG: ID=ERR5533565,ReadSize=251,AvgDist=5,EstCov=50.2,MappedAsPair=0.980037,Median=417,MAD=80,Layout=2,MaxSize=1137,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:22:46] Done.
+[2026-Dec-15 11:22:46] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533566.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533566.dedup.bam 
+[2026-Dec-15 11:22:47] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:22:56] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:02] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:22] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:22] Library statistics
+Sample: ERR5533566
+RG: ID=ERR5533566,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.984535,Median=297,MAD=51,Layout=2,MaxSize=756,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:23:22] Done.
+[2026-Dec-15 11:23:22] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533581.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533581.dedup.bam 
+[2026-Dec-15 11:23:23] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:31] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:36] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:58] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:23:58] Library statistics
+Sample: ERR5533581
+RG: ID=ERR5533581,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.988793,Median=302,MAD=49,Layout=2,MaxSize=743,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:23:58] Done.
+[2026-Dec-15 11:23:58] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533583.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533583.dedup.bam 
+[2026-Dec-15 11:23:59] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:06] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:11] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:31] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:31] Library statistics
+Sample: ERR5533583
+RG: ID=ERR5533583,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.989401,Median=300,MAD=47,Layout=2,MaxSize=723,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:24:31] Done.
+[2026-Dec-15 11:24:31] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533584.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533584.dedup.bam 
+[2026-Dec-15 11:24:32] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:38] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:24:43] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:00] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:00] Library statistics
+Sample: ERR5533584
+RG: ID=ERR5533584,ReadSize=150,AvgDist=0,EstCov=inf,MappedAsPair=0.988364,Median=261,MAD=44,Layout=2,MaxSize=657,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:25:00] Done.
+[2026-Dec-15 11:25:00] delly call -g /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -v /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/sites.bcf -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533591.geno.bcf /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bam 
+[2026-Dec-15 11:25:01] Junction read annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:10] Breakpoint spanning coverage annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:16] Read-depth annotation
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:38] Genotyping
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[2026-Dec-15 11:25:38] Library statistics
+Sample: ERR5533591
+RG: ID=ERR5533591,ReadSize=150,AvgDist=1,EstCov=150,MappedAsPair=0.985825,Median=278,MAD=47,Layout=2,MaxSize=701,MinSize=0,UniqueDiscordantPairs=0
+[2026-Dec-15 11:25:38] Done.
+[2026-Dec-15 11:25:38] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533561.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533561.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533561.bcf 
+[2026-Dec-15 11:25:38] Filtering VCF/BCF file
+[2026-Dec-15 11:25:38] Done.
+[2026-Dec-15 11:25:38] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533562.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533562.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533562.bcf 
+[2026-Dec-15 11:25:38] Filtering VCF/BCF file
+[2026-Dec-15 11:25:38] Done.
+[2026-Dec-15 11:25:38] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533563.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533563.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533563.bcf 
+[2026-Dec-15 11:25:38] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533564.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533564.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533564.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533565.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533565.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533565.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533581.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533581.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533581.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533583.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533583.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533583.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533584.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533584.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533584.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+[2026-Dec-15 11:25:39] delly filter -f somatic -o /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/ERR5533591.somatic.bcf -s /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/samples_ERR5533591.tsv /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/sv/pair_ERR5533591.bcf 
+[2026-Dec-15 11:25:39] Filtering VCF/BCF file
+[2026-Dec-15 11:25:39] Done.
+Delly finished.

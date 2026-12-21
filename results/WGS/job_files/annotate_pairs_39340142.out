@@ -1,0 +1,66 @@
+snps.ERR5533562_not_in_ERR5533563 pm500: 98 in gene+/-500, 40 coding
+snps.ERR5533562_not_in_ERR5533563 pm500.hom: 64 in gene+/-500, 35 coding
+snps.ERR5533563_not_in_ERR5533562 pm500: 24 in gene+/-500, 6 coding
+snps.ERR5533563_not_in_ERR5533562 pm500.hom: 8 in gene+/-500, 4 coding
+snps.ERR5533564_not_in_ERR5533565 pm500: 4 in gene+/-500, 0 coding
+snps.ERR5533564_not_in_ERR5533565 pm500.hom: 0 in gene+/-500, 0 coding
+snps.ERR5533565_not_in_ERR5533564 pm500: 24 in gene+/-500, 13 coding
+snps.ERR5533565_not_in_ERR5533564 pm500.hom: 0 in gene+/-500, 0 coding
+snps.ERR5533566_not_in_ERR5533591 pm500: 35 in gene+/-500, 7 coding
+snps.ERR5533566_not_in_ERR5533591 pm500.hom: 0 in gene+/-500, 0 coding
+snps.ERR5533581_not_in_ERR5533583 pm500: 17 in gene+/-500, 0 coding
+snps.ERR5533581_not_in_ERR5533583 pm500.hom: 0 in gene+/-500, 0 coding
+snps.ERR5533583_not_in_ERR5533581 pm500: 15 in gene+/-500, 1 coding
+snps.ERR5533583_not_in_ERR5533581 pm500.hom: 1 in gene+/-500, 0 coding
+snps.ERR5533591_not_in_ERR5533566 pm500: 10 in gene+/-500, 0 coding
+snps.ERR5533591_not_in_ERR5533566 pm500.hom: 0 in gene+/-500, 0 coding
+indels.ERR5533562_not_in_ERR5533563 pm500: 191 in gene+/-500, 33 coding
+indels.ERR5533562_not_in_ERR5533563 pm500.hom: 142 in gene+/-500, 29 coding
+indels.ERR5533563_not_in_ERR5533562 pm500: 59 in gene+/-500, 5 coding
+indels.ERR5533563_not_in_ERR5533562 pm500.hom: 32 in gene+/-500, 5 coding
+indels.ERR5533564_not_in_ERR5533565 pm500: 15 in gene+/-500, 3 coding
+indels.ERR5533564_not_in_ERR5533565 pm500.hom: 0 in gene+/-500, 0 coding
+indels.ERR5533565_not_in_ERR5533564 pm500: 46 in gene+/-500, 20 coding
+indels.ERR5533565_not_in_ERR5533564 pm500.hom: 0 in gene+/-500, 0 coding
+indels.ERR5533566_not_in_ERR5533591 pm500: 36 in gene+/-500, 4 coding
+indels.ERR5533566_not_in_ERR5533591 pm500.hom: 6 in gene+/-500, 0 coding
+indels.ERR5533581_not_in_ERR5533583 pm500: 33 in gene+/-500, 0 coding
+indels.ERR5533581_not_in_ERR5533583 pm500.hom: 5 in gene+/-500, 0 coding
+indels.ERR5533583_not_in_ERR5533581 pm500: 27 in gene+/-500, 0 coding
+indels.ERR5533583_not_in_ERR5533581 pm500.hom: 3 in gene+/-500, 0 coding
+indels.ERR5533591_not_in_ERR5533566 pm500: 28 in gene+/-500, 1 coding
+indels.ERR5533591_not_in_ERR5533566 pm500.hom: 0 in gene+/-500, 0 coding
+Annotation finished.
+file	set	in_gene_pm500	coding_changes
+snps.ERR5533562_not_in_ERR5533563	pm500	98	40
+snps.ERR5533562_not_in_ERR5533563	pm500.hom	64	35
+snps.ERR5533563_not_in_ERR5533562	pm500	24	6
+snps.ERR5533563_not_in_ERR5533562	pm500.hom	8	4
+snps.ERR5533564_not_in_ERR5533565	pm500	4	0
+snps.ERR5533564_not_in_ERR5533565	pm500.hom	0	0
+snps.ERR5533565_not_in_ERR5533564	pm500	24	13
+snps.ERR5533565_not_in_ERR5533564	pm500.hom	0	0
+snps.ERR5533566_not_in_ERR5533591	pm500	35	7
+snps.ERR5533566_not_in_ERR5533591	pm500.hom	0	0
+snps.ERR5533581_not_in_ERR5533583	pm500	17	0
+snps.ERR5533581_not_in_ERR5533583	pm500.hom	0	0
+snps.ERR5533583_not_in_ERR5533581	pm500	15	1
+snps.ERR5533583_not_in_ERR5533581	pm500.hom	1	0
+snps.ERR5533591_not_in_ERR5533566	pm500	10	0
+snps.ERR5533591_not_in_ERR5533566	pm500.hom	0	0
+indels.ERR5533562_not_in_ERR5533563	pm500	191	33
+indels.ERR5533562_not_in_ERR5533563	pm500.hom	142	29
+indels.ERR5533563_not_in_ERR5533562	pm500	59	5
+indels.ERR5533563_not_in_ERR5533562	pm500.hom	32	5
+indels.ERR5533564_not_in_ERR5533565	pm500	15	3
+indels.ERR5533564_not_in_ERR5533565	pm500.hom	0	0
+indels.ERR5533565_not_in_ERR5533564	pm500	46	20
+indels.ERR5533565_not_in_ERR5533564	pm500.hom	0	0
+indels.ERR5533566_not_in_ERR5533591	pm500	36	4
+indels.ERR5533566_not_in_ERR5533591	pm500.hom	6	0
+indels.ERR5533581_not_in_ERR5533583	pm500	33	0
+indels.ERR5533581_not_in_ERR5533583	pm500.hom	5	0
+indels.ERR5533583_not_in_ERR5533581	pm500	27	0
+indels.ERR5533583_not_in_ERR5533581	pm500.hom	3	0
+indels.ERR5533591_not_in_ERR5533566	pm500	28	1
+indels.ERR5533591_not_in_ERR5533566	pm500.hom	0	0

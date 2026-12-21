@@ -1,0 +1,55 @@
+snps.ERR5533561.denovo: samples in file = 1
+snps.ERR5533561.denovo pm500: 93 in gene+/-500, 20 coding
+snps.ERR5533561.denovo pm500.hom: 23 in gene+/-500, 9 coding
+snps.ERR5533562.denovo: samples in file = 1
+snps.ERR5533562.denovo pm500: 162 in gene+/-500, 43 coding
+snps.ERR5533562.denovo pm500.hom: 96 in gene+/-500, 39 coding
+snps.ERR5533563.denovo: samples in file = 1
+snps.ERR5533563.denovo pm500: 90 in gene+/-500, 13 coding
+snps.ERR5533563.denovo pm500.hom: 42 in gene+/-500, 8 coding
+snps.ERR5533564.denovo: samples in file = 1
+snps.ERR5533564.denovo pm500: 67 in gene+/-500, 9 coding
+snps.ERR5533564.denovo pm500.hom: 20 in gene+/-500, 9 coding
+snps.ERR5533565.denovo: samples in file = 1
+snps.ERR5533565.denovo pm500: 104 in gene+/-500, 29 coding
+snps.ERR5533565.denovo pm500.hom: 20 in gene+/-500, 9 coding
+snps.ERR5533581.denovo: samples in file = 1
+snps.ERR5533581.denovo pm500: 87 in gene+/-500, 16 coding
+snps.ERR5533581.denovo pm500.hom: 29 in gene+/-500, 7 coding
+snps.ERR5533583.denovo: samples in file = 1
+snps.ERR5533583.denovo pm500: 87 in gene+/-500, 17 coding
+snps.ERR5533583.denovo pm500.hom: 31 in gene+/-500, 7 coding
+snps.ERR5533584.denovo: samples in file = 1
+snps.ERR5533584.denovo pm500: 61 in gene+/-500, 7 coding
+snps.ERR5533584.denovo pm500.hom: 24 in gene+/-500, 4 coding
+snps.ERR5533591.denovo: samples in file = 1
+snps.ERR5533591.denovo pm500: 56 in gene+/-500, 0 coding
+snps.ERR5533591.denovo pm500.hom: 12 in gene+/-500, 0 coding
+indels.ERR5533561.denovo: samples in file = 1
+indels.ERR5533561.denovo pm500: 194 in gene+/-500, 14 coding
+indels.ERR5533561.denovo pm500.hom: 47 in gene+/-500, 1 coding
+indels.ERR5533562.denovo: samples in file = 1
+indels.ERR5533562.denovo pm500: 379 in gene+/-500, 45 coding
+indels.ERR5533562.denovo pm500.hom: 212 in gene+/-500, 31 coding
+indels.ERR5533563.denovo: samples in file = 1
+indels.ERR5533563.denovo pm500: 172 in gene+/-500, 16 coding
+indels.ERR5533563.denovo pm500.hom: 49 in gene+/-500, 3 coding
+indels.ERR5533564.denovo: samples in file = 1
+indels.ERR5533564.denovo pm500: 149 in gene+/-500, 14 coding
+indels.ERR5533564.denovo pm500.hom: 46 in gene+/-500, 0 coding
+indels.ERR5533565.denovo: samples in file = 1
+indels.ERR5533565.denovo pm500: 200 in gene+/-500, 33 coding
+indels.ERR5533565.denovo pm500.hom: 41 in gene+/-500, 0 coding
+indels.ERR5533581.denovo: samples in file = 1
+indels.ERR5533581.denovo pm500: 158 in gene+/-500, 9 coding
+indels.ERR5533581.denovo pm500.hom: 43 in gene+/-500, 3 coding
+indels.ERR5533583.denovo: samples in file = 1
+indels.ERR5533583.denovo pm500: 136 in gene+/-500, 10 coding
+indels.ERR5533583.denovo pm500.hom: 46 in gene+/-500, 4 coding
+indels.ERR5533584.denovo: samples in file = 1
+indels.ERR5533584.denovo pm500: 157 in gene+/-500, 12 coding
+indels.ERR5533584.denovo pm500.hom: 59 in gene+/-500, 4 coding
+indels.ERR5533591.denovo: samples in file = 1
+indels.ERR5533591.denovo pm500: 148 in gene+/-500, 5 coding
+indels.ERR5533591.denovo pm500.hom: 42 in gene+/-500, 0 coding
+Annotation finished.

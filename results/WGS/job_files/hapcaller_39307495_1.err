@@ -1,0 +1,102 @@
+19:12:09.133 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+19:12:10.759 INFO  HaplotypeCaller - ------------------------------------------------------------
+19:12:10.760 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.1.0.0
+19:12:10.760 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+19:12:10.760 INFO  HaplotypeCaller - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+19:12:10.760 INFO  HaplotypeCaller - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+19:12:10.760 INFO  HaplotypeCaller - Start Date/Time: December 14, 2026 7:12:09 PM GMT
+19:12:10.760 INFO  HaplotypeCaller - ------------------------------------------------------------
+19:12:10.760 INFO  HaplotypeCaller - ------------------------------------------------------------
+19:12:10.760 INFO  HaplotypeCaller - HTSJDK Version: 2.18.2
+19:12:10.760 INFO  HaplotypeCaller - Picard Version: 2.18.25
+19:12:10.760 INFO  HaplotypeCaller - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+19:12:10.760 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+19:12:10.760 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+19:12:10.760 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+19:12:10.761 INFO  HaplotypeCaller - Deflater: IntelDeflater
+19:12:10.761 INFO  HaplotypeCaller - Inflater: IntelInflater
+19:12:10.761 INFO  HaplotypeCaller - GCS max retries/reopens: 20
+19:12:10.761 INFO  HaplotypeCaller - Requester pays: disabled
+19:12:10.761 INFO  HaplotypeCaller - Initializing engine
+19:12:10.911 INFO  HaplotypeCaller - Done initializing engine
+19:12:10.913 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+19:12:10.919 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to 0.0 for reference-model confidence output
+19:12:10.919 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+19:12:10.927 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+19:12:10.928 INFO  NativeLibraryLoader - Loading libgkl_pairhmm_omp.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_pairhmm_omp.so
+19:12:10.944 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+19:12:10.944 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+19:12:10.944 INFO  IntelPairHmm - Available threads: 2
+19:12:10.944 INFO  IntelPairHmm - Requested threads: 4
+19:12:10.944 WARN  IntelPairHmm - Using 2 available threads, but 4 were requested
+19:12:10.944 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+19:12:10.973 INFO  ProgressMeter - Starting traversal
+19:12:10.974 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+19:12:21.421 INFO  ProgressMeter -             I:188611              0.2                   690           3962.9
+19:12:31.508 INFO  ProgressMeter -            II:144983              0.3                  1370           4003.1
+19:12:41.511 INFO  ProgressMeter -            II:466223              0.5                  2520           4951.4
+19:12:51.978 INFO  ProgressMeter -            II:801551              0.7                  3740           5472.6
+19:13:02.184 INFO  ProgressMeter -           III:125768              0.9                  4260           4991.2
+19:13:12.820 INFO  ProgressMeter -              IV:3518              1.0                  5000           4850.8
+19:13:22.850 INFO  ProgressMeter -            IV:344073              1.2                  6210           5183.9
+19:13:32.864 INFO  ProgressMeter -            IV:741835              1.4                  7620           5583.1
+19:13:42.901 INFO  ProgressMeter -           IV:1112163              1.5                  8930           5828.5
+19:13:52.954 INFO  ProgressMeter -           IV:1439775              1.7                 10100           5942.3
+19:14:02.969 INFO  ProgressMeter -            IX:260546              1.9                 11350           6080.6
+19:14:13.256 INFO  ProgressMeter -              V:61864              2.0                 12200           5986.2
+19:14:23.311 INFO  ProgressMeter -             V:352185              2.2                 13240           6002.9
+19:14:34.732 INFO  ProgressMeter -              VI:1842              2.4                 14030           5855.7
+19:14:44.795 INFO  ProgressMeter -            VI:206359              2.6                 14800           5772.9
+19:14:54.851 INFO  ProgressMeter -           VII:176862              2.7                 15650           5729.9
+19:15:04.872 INFO  ProgressMeter -           VII:528537              2.9                 16890           5827.6
+19:15:17.063 INFO  ProgressMeter -           VII:573684              3.1                 17070           5503.8
+19:15:27.065 INFO  ProgressMeter -           VII:898350              3.3                 18260           5587.2
+19:15:37.088 INFO  ProgressMeter -          VIII:144994              3.4                 19440           5659.0
+19:15:47.107 INFO  ProgressMeter -          VIII:518055              3.6                 20780           5768.7
+19:15:57.245 INFO  ProgressMeter -               X:1252              3.8                 20970           5560.6
+19:16:07.256 INFO  ProgressMeter -             X:361463              3.9                 22260           5652.6
+19:16:17.314 INFO  ProgressMeter -             X:691859              4.1                 23440           5709.2
+19:16:27.358 INFO  ProgressMeter -            XI:341877              4.3                 24780           5799.1
+19:16:37.426 INFO  ProgressMeter -            XI:661514              4.4                 25910           5834.4
+19:16:47.438 INFO  ProgressMeter -           XII:274053              4.6                 26920           5842.4
+19:16:57.528 INFO  ProgressMeter -           XII:707850              4.8                 28460           5959.1
+19:17:15.164 INFO  ProgressMeter -             XIII:855              5.1                 29680           5854.2
+19:17:25.187 INFO  ProgressMeter -          XIII:331191              5.2                 30840           5889.0
+19:17:35.233 INFO  ProgressMeter -          XIII:737377              5.4                 32290           5974.9
+19:17:45.275 INFO  ProgressMeter -           XIV:130999              5.6                 33420           5998.2
+19:17:55.277 INFO  ProgressMeter -           XIV:497348              5.7                 34720           6050.5
+19:18:05.512 INFO  ProgressMeter -             XV:11935              5.9                 35810           6060.3
+19:18:15.577 INFO  ProgressMeter -            XV:364458              6.1                 37060           6098.7
+19:18:25.610 INFO  ProgressMeter -            XV:688958              6.2                 38200           6117.9
+19:18:35.619 INFO  ProgressMeter -           XV:1057315              6.4                 39500           6161.5
+19:18:46.080 INFO  ProgressMeter -              XVI:297              6.6                 39640           6019.7
+19:19:03.322 INFO  ProgressMeter -             XVI:1127              6.9                 39650           5769.4
+19:19:17.000 INFO  ProgressMeter -            XVI:60133              7.1                 39870           5615.2
+19:19:27.026 INFO  ProgressMeter -           XVI:381899              7.3                 41010           5642.9
+19:19:37.054 INFO  ProgressMeter -           XVI:768806              7.4                 42390           5701.7
+19:19:48.673 INFO  ProgressMeter -         JH711475:954              7.6                 43120           5652.6
+19:20:04.815 INFO  ProgressMeter -         JH711427:605              7.9                 43220           5472.7
+19:20:15.307 INFO  ProgressMeter -           JH711441:1              8.1                 43270           5360.4
+19:20:27.865 INFO  ProgressMeter -          JH711434:54              8.3                 43320           5230.9
+19:20:37.914 INFO  HaplotypeCaller - 94243 read(s) filtered by: ((((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter) AND GoodCigarReadFilter) AND WellformedReadFilter)
+  94243 read(s) filtered by: (((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter) AND GoodCigarReadFilter)
+      94243 read(s) filtered by: ((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter)
+          94243 read(s) filtered by: (((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter)
+              94243 read(s) filtered by: ((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter)
+                  66335 read(s) filtered by: (((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter)
+                      66335 read(s) filtered by: ((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter)
+                          66335 read(s) filtered by: (MappingQualityReadFilter AND MappingQualityAvailableReadFilter)
+                              66335 read(s) filtered by: MappingQualityReadFilter 
+                  27908 read(s) filtered by: NotDuplicateReadFilter 
+
+19:20:37.914 INFO  ProgressMeter -          JH711474:52              8.4                 43358           5131.7
+19:20:37.914 INFO  ProgressMeter - Traversal complete. Processed 43358 total regions in 8.4 minutes.
+19:20:37.923 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.22543805200000003
+19:20:37.923 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 146.59169028600002
+19:20:37.924 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 34.02 sec
+19:20:37.924 INFO  HaplotypeCaller - Shutting down engine
+[December 14, 2026 7:20:37 PM GMT] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 8.48 minutes.
+Runtime.totalMemory()=3822583808
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -Xmx8g -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar HaplotypeCaller -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -I /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533562.dedup.bam -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533562.g.vcf.gz -ERC GVCF

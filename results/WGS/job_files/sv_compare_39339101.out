@@ -1,0 +1,11 @@
+sample	only_in_sample	only_in_reference	shared	missing_genotype
+ERR5533561	1	4	142	5
+ERR5533562	2	4	142	5
+ERR5533563	1	6	141	8
+ERR5533564	2	4	143	4
+ERR5533565	2	5	140	6
+ERR5533581	0	1	147	3
+ERR5533583	2	0	148	3
+ERR5533584	1	3	140	8
+ERR5533591	1	1	146	4
+SV comparison finished.

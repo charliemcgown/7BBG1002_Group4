@@ -1,0 +1,705 @@
+21:57:45.782 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:57:47.410 INFO  SelectVariants - ------------------------------------------------------------
+21:57:47.410 INFO  SelectVariants - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:57:47.410 INFO  SelectVariants - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:57:47.410 INFO  SelectVariants - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:57:47.410 INFO  SelectVariants - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:57:47.410 INFO  SelectVariants - Start Date/Time: December 14, 2026 9:57:45 PM GMT
+21:57:47.410 INFO  SelectVariants - ------------------------------------------------------------
+21:57:47.410 INFO  SelectVariants - ------------------------------------------------------------
+21:57:47.411 INFO  SelectVariants - HTSJDK Version: 2.18.2
+21:57:47.411 INFO  SelectVariants - Picard Version: 2.18.25
+21:57:47.411 INFO  SelectVariants - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:57:47.411 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:57:47.411 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:57:47.411 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:57:47.411 INFO  SelectVariants - Deflater: IntelDeflater
+21:57:47.411 INFO  SelectVariants - Inflater: IntelInflater
+21:57:47.411 INFO  SelectVariants - GCS max retries/reopens: 20
+21:57:47.411 INFO  SelectVariants - Requester pays: disabled
+21:57:47.411 INFO  SelectVariants - Initializing engine
+21:57:47.607 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/joint.vcf.gz
+21:57:47.645 INFO  SelectVariants - Done initializing engine
+21:57:47.675 INFO  ProgressMeter - Starting traversal
+21:57:47.675 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:57:48.129 INFO  ProgressMeter -             XV:23114              0.0                  3777         500264.9
+21:57:48.129 INFO  ProgressMeter - Traversal complete. Processed 3777 total variants in 0.0 minutes.
+21:57:48.136 INFO  SelectVariants - Shutting down engine
+[December 14, 2026 9:57:48 PM GMT] org.broadinstitute.hellbender.tools.walkers.variantutils.SelectVariants done. Elapsed time: 0.04 minutes.
+Runtime.totalMemory()=2361393152
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar SelectVariants -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/joint.vcf.gz --select-type-to-include SNP -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/snps.vcf.gz
+21:57:49.422 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:57:51.033 INFO  SelectVariants - ------------------------------------------------------------
+21:57:51.034 INFO  SelectVariants - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:57:51.034 INFO  SelectVariants - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:57:51.034 INFO  SelectVariants - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:57:51.034 INFO  SelectVariants - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:57:51.034 INFO  SelectVariants - Start Date/Time: December 14, 2026 9:57:49 PM GMT
+21:57:51.034 INFO  SelectVariants - ------------------------------------------------------------
+21:57:51.034 INFO  SelectVariants - ------------------------------------------------------------
+21:57:51.035 INFO  SelectVariants - HTSJDK Version: 2.18.2
+21:57:51.035 INFO  SelectVariants - Picard Version: 2.18.25
+21:57:51.035 INFO  SelectVariants - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:57:51.035 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:57:51.035 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:57:51.035 INFO  SelectVariants - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:57:51.035 INFO  SelectVariants - Deflater: IntelDeflater
+21:57:51.035 INFO  SelectVariants - Inflater: IntelInflater
+21:57:51.035 INFO  SelectVariants - GCS max retries/reopens: 20
+21:57:51.035 INFO  SelectVariants - Requester pays: disabled
+21:57:51.035 INFO  SelectVariants - Initializing engine
+21:57:51.188 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/joint.vcf.gz
+21:57:51.210 INFO  SelectVariants - Done initializing engine
+21:57:51.240 INFO  ProgressMeter - Starting traversal
+21:57:51.241 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:57:51.630 INFO  ProgressMeter -            XV:924843              0.0                  2263         349048.8
+21:57:51.630 INFO  ProgressMeter - Traversal complete. Processed 2263 total variants in 0.0 minutes.
+21:57:51.636 INFO  SelectVariants - Shutting down engine
+[December 14, 2026 9:57:51 PM GMT] org.broadinstitute.hellbender.tools.walkers.variantutils.SelectVariants done. Elapsed time: 0.04 minutes.
+Runtime.totalMemory()=2321022976
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar SelectVariants -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/joint.vcf.gz --select-type-to-include INDEL -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/indels.vcf.gz
+21:57:52.945 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:57:54.568 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:54.568 INFO  VariantFiltration - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:57:54.568 INFO  VariantFiltration - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:57:54.568 INFO  VariantFiltration - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:57:54.568 INFO  VariantFiltration - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:57:54.568 INFO  VariantFiltration - Start Date/Time: December 14, 2026 9:57:52 PM GMT
+21:57:54.568 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:54.568 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:54.569 INFO  VariantFiltration - HTSJDK Version: 2.18.2
+21:57:54.569 INFO  VariantFiltration - Picard Version: 2.18.25
+21:57:54.569 INFO  VariantFiltration - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:57:54.569 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:57:54.569 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:57:54.569 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:57:54.569 INFO  VariantFiltration - Deflater: IntelDeflater
+21:57:54.569 INFO  VariantFiltration - Inflater: IntelInflater
+21:57:54.569 INFO  VariantFiltration - GCS max retries/reopens: 20
+21:57:54.569 INFO  VariantFiltration - Requester pays: disabled
+21:57:54.569 INFO  VariantFiltration - Initializing engine
+21:57:54.699 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/snps.vcf.gz
+21:57:54.734 INFO  VariantFiltration - Done initializing engine
+21:57:54.771 INFO  ProgressMeter - Starting traversal
+21:57:54.771 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:57:54.791 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.796 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:54.800 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.802 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.803 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.803 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.827 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:54.870 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.871 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.878 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.879 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.882 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.883 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.884 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.884 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.884 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.886 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.887 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.942 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.944 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.948 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.950 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.952 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.952 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.953 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:54.953 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.957 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.996 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:54.997 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.001 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.002 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.003 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.007 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.007 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.008 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.031 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.032 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.032 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.034 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.034 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.034 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.034 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.035 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.035 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.035 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.035 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.040 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.040 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.041 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.043 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.043 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.045 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.046 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.047 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.047 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.048 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.050 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.050 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.051 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.053 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.053 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.053 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.054 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.055 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.055 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.056 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.068 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.069 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.070 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.071 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.072 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.073 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.073 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.073 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.073 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.094 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.096 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.098 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.098 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.098 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.098 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.098 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.099 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.100 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.105 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.105 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.106 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.106 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.106 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.106 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.107 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.107 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.107 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.107 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.111 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.124 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.126 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.131 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.132 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.132 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.133 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.133 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.134 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.135 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.140 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.141 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.141 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.141 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.141 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.148 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.150 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.152 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.152 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.157 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.157 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.158 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.158 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.158 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.159 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.159 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.164 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.164 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.164 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.165 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.165 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.166 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.166 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.166 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.167 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.169 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.169 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.170 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.170 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.171 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.186 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.186 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.186 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.186 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.186 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.188 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.189 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.189 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.189 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.190 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.194 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.195 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.195 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.196 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.197 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.197 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.197 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.197 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.203 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.208 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.210 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.210 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.211 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.211 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.212 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.212 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.212 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.213 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.213 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.213 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.221 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.222 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.222 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.222 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.222 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.222 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.223 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.223 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.223 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.224 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.224 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.224 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.225 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.225 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.228 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.228 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.230 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.231 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.231 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.231 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.231 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.233 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.233 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.233 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.234 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.235 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.235 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.235 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.236 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.236 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.236 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.236 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.240 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.243 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.246 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable QD
+21:57:55.247 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.249 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.249 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.250 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.250 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.251 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.251 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.251 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.251 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.252 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.252 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.252 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.253 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.253 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.253 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.254 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.254 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.255 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.255 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.256 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.256 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.263 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.268 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.268 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.268 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.268 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.270 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.271 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.271 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.272 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.272 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.272 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.273 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.273 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.274 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.274 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.274 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.274 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.275 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.275 WARN  JexlEngine - ![59,73]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable ReadPosRankSum
+21:57:55.276 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.278 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.280 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.280 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.280 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.290 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.293 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.293 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.293 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.293 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.294 WARN  JexlEngine - ![38,47]: 'QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0;' undefined variable MQRankSum
+21:57:55.302 INFO  ProgressMeter -             XV:23114              0.0                  3777         426779.7
+21:57:55.302 INFO  ProgressMeter - Traversal complete. Processed 3777 total variants in 0.0 minutes.
+21:57:55.307 INFO  VariantFiltration - Shutting down engine
+[December 14, 2026 9:57:55 PM GMT] org.broadinstitute.hellbender.tools.walkers.filters.VariantFiltration done. Elapsed time: 0.04 minutes.
+Runtime.totalMemory()=2337800192
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar VariantFiltration -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/snps.vcf.gz -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/snps.filtered.vcf.gz --filter-expression QD < 2.0 || FS > 60.0 || MQ < 50.0 || MQRankSum < -12.5 || ReadPosRankSum < -8.0 --filter-name SNP_filter --genotype-filter-expression GQ < 30 || DP < 5 --genotype-filter-name GT_filter
+21:57:56.602 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:57:58.221 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:58.222 INFO  VariantFiltration - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:57:58.222 INFO  VariantFiltration - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:57:58.222 INFO  VariantFiltration - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:57:58.222 INFO  VariantFiltration - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:57:58.222 INFO  VariantFiltration - Start Date/Time: December 14, 2026 9:57:56 PM GMT
+21:57:58.222 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:58.222 INFO  VariantFiltration - ------------------------------------------------------------
+21:57:58.222 INFO  VariantFiltration - HTSJDK Version: 2.18.2
+21:57:58.222 INFO  VariantFiltration - Picard Version: 2.18.25
+21:57:58.222 INFO  VariantFiltration - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:57:58.222 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:57:58.222 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:57:58.222 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:57:58.223 INFO  VariantFiltration - Deflater: IntelDeflater
+21:57:58.223 INFO  VariantFiltration - Inflater: IntelInflater
+21:57:58.223 INFO  VariantFiltration - GCS max retries/reopens: 20
+21:57:58.223 INFO  VariantFiltration - Requester pays: disabled
+21:57:58.223 INFO  VariantFiltration - Initializing engine
+21:57:58.360 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/indels.vcf.gz
+21:57:58.382 INFO  VariantFiltration - Done initializing engine
+21:57:58.421 INFO  ProgressMeter - Starting traversal
+21:57:58.421 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:57:58.444 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.446 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.447 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.448 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.449 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.450 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.451 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.460 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.464 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.465 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.467 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.472 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.492 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.493 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.494 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.496 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.502 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.504 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.506 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.506 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.508 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.511 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.511 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.516 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.521 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.521 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.526 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.528 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.528 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.530 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.533 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.538 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.541 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.544 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.548 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.548 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.553 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.556 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.557 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.557 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.573 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.573 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.575 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.578 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.579 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.580 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.580 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.584 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.592 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.597 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.598 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.598 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.599 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.604 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.605 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.612 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.615 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.616 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.618 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.618 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.619 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.622 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.622 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.623 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.624 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.624 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.629 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.630 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.630 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.635 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.636 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.645 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.650 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.658 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.660 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.661 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.662 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.664 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.665 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.665 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.665 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.666 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.666 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.666 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.667 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.672 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.676 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.679 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.680 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.683 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.683 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.683 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.684 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.684 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.684 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.686 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.686 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.690 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.691 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.693 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.693 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.695 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.695 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.696 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.697 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.698 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.700 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.705 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.706 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.714 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.714 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.715 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.715 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.715 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.720 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.721 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.722 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.724 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.724 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.725 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.726 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.727 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.728 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.734 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.734 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.734 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.734 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.736 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.737 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.737 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.738 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.739 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.742 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.743 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.744 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.744 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.746 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.746 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.747 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.747 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.747 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.752 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.753 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.755 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.757 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.758 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.759 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.760 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.760 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.761 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.761 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.762 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.762 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.762 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.763 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.763 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.763 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.765 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.766 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.769 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.775 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.776 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.777 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.778 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.781 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.781 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.782 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.782 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.782 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.786 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.786 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.787 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.787 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.787 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.787 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.788 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.791 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.791 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.792 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.792 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.793 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.793 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.793 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.795 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.796 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.796 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.796 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.797 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.797 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.797 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.798 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.798 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.799 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.801 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.804 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.805 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.809 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.809 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.809 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.810 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.810 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.811 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.812 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.812 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.813 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.815 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.816 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.816 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.816 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.817 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.818 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.819 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.820 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.820 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.820 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.822 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.823 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.823 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.823 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.824 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.824 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.824 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.824 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.826 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.826 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.829 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.829 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.831 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.831 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.832 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.833 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.835 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.835 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.836 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.836 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.836 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.837 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.837 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.838 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.840 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.841 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.843 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.843 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.843 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.844 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.845 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.846 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.846 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.846 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.847 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.848 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.848 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.848 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.848 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.849 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.851 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.852 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.852 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.852 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.852 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.853 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.853 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.854 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.855 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.855 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.855 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.855 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.856 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.856 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.856 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.857 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.857 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.857 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.860 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.862 WARN  JexlEngine - ![0,2]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable QD
+21:57:58.863 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.863 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.863 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.863 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.864 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.864 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.864 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.865 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.865 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.865 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.865 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.866 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.867 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.868 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.869 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.869 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.869 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.871 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.871 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.872 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.872 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.872 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.873 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.873 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.873 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.873 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.873 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.875 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.875 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.876 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.876 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.876 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.876 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.876 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.877 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.877 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.878 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.878 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.879 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.879 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.879 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.880 WARN  JexlEngine - ![39,53]: 'QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0;' undefined variable ReadPosRankSum
+21:57:58.881 INFO  ProgressMeter -            XV:924843              0.0                  2263         295817.0
+21:57:58.881 INFO  ProgressMeter - Traversal complete. Processed 2263 total variants in 0.0 minutes.
+21:57:58.886 INFO  VariantFiltration - Shutting down engine
+[December 14, 2026 9:57:58 PM GMT] org.broadinstitute.hellbender.tools.walkers.filters.VariantFiltration done. Elapsed time: 0.04 minutes.
+Runtime.totalMemory()=2301100032
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar VariantFiltration -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/indels.vcf.gz -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/indels.filtered.vcf.gz --filter-expression QD < 2.0 || FS > 200.0 || MQ < 50.0 || ReadPosRankSum < -20.0 --filter-name INDEL_filter --genotype-filter-expression GQ < 30 || DP < 5 --genotype-filter-name GT_filter

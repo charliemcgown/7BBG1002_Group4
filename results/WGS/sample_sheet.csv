@@ -1,0 +1,11 @@
+run,sample,library,platform,role,adapter
+ERR5533561,chassis1,FP1,MiSeq,TBD,TruSeq
+ERR5533562,chassis2,FP3,MiSeq,TBD,TruSeq
+ERR5533563,chassis3,FP4,MiSeq,TBD,TruSeq
+ERR5533564,chassis4,FP5,MiSeq,TBD,TruSeq
+ERR5533565,chassis5,FP6,MiSeq,TBD,TruSeq
+ERR5533566,chassis6,Fz1P5,HiSeq4000,TBD,TruSeq
+ERR5533581,chassis7,HF14,HiSeq4000,TBD,TruSeq
+ERR5533583,chassis8,HF15,HiSeq4000,TBD,TruSeq
+ERR5533584,chassis9,HF16,HiSeq4000,TBD,TruSeq
+ERR5533591,chassis10,HF9,HiSeq4000,TBD,TruSeq

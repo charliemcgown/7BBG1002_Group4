@@ -1,0 +1,2 @@
+chrom	start	end	svtype	id	sample_gt	ref_gt
+III	83659	84109	DEL	DEL00000100	0/0	0/1

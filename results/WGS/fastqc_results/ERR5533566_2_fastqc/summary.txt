@@ -1,0 +1,11 @@
+PASS	Basic Statistics	ERR5533566_2.fastq
+PASS	Per base sequence quality	ERR5533566_2.fastq
+PASS	Per sequence quality scores	ERR5533566_2.fastq
+FAIL	Per base sequence content	ERR5533566_2.fastq
+WARN	Per base GC content	ERR5533566_2.fastq
+FAIL	Per sequence GC content	ERR5533566_2.fastq
+PASS	Per base N content	ERR5533566_2.fastq
+PASS	Sequence Length Distribution	ERR5533566_2.fastq
+FAIL	Sequence Duplication Levels	ERR5533566_2.fastq
+PASS	Overrepresented sequences	ERR5533566_2.fastq
+PASS	Kmer Content	ERR5533566_2.fastq

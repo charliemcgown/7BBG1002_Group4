@@ -1,0 +1,389 @@
+21:53:50.904 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:53:52.557 INFO  CombineGVCFs - ------------------------------------------------------------
+21:53:52.558 INFO  CombineGVCFs - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:53:52.558 INFO  CombineGVCFs - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:53:52.558 INFO  CombineGVCFs - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:53:52.558 INFO  CombineGVCFs - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:53:52.558 INFO  CombineGVCFs - Start Date/Time: December 14, 2026 9:53:50 PM GMT
+21:53:52.558 INFO  CombineGVCFs - ------------------------------------------------------------
+21:53:52.558 INFO  CombineGVCFs - ------------------------------------------------------------
+21:53:52.558 INFO  CombineGVCFs - HTSJDK Version: 2.18.2
+21:53:52.558 INFO  CombineGVCFs - Picard Version: 2.18.25
+21:53:52.558 INFO  CombineGVCFs - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:53:52.558 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:53:52.558 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:53:52.558 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:53:52.558 INFO  CombineGVCFs - Deflater: IntelDeflater
+21:53:52.558 INFO  CombineGVCFs - Inflater: IntelInflater
+21:53:52.559 INFO  CombineGVCFs - GCS max retries/reopens: 20
+21:53:52.559 INFO  CombineGVCFs - Requester pays: disabled
+21:53:52.559 INFO  CombineGVCFs - Initializing engine
+21:53:52.777 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533561.g.vcf.gz
+21:53:52.923 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533562.g.vcf.gz
+21:53:53.140 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533563.g.vcf.gz
+21:53:53.322 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533564.g.vcf.gz
+21:53:53.499 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533565.g.vcf.gz
+21:53:53.662 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533566.g.vcf.gz
+21:53:53.787 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533581.g.vcf.gz
+21:53:53.975 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533583.g.vcf.gz
+21:53:54.143 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533584.g.vcf.gz
+21:53:54.284 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533591.g.vcf.gz
+21:53:54.463 INFO  CombineGVCFs - Done initializing engine
+21:53:54.483 INFO  ProgressMeter - Starting traversal
+21:53:54.483 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:53:54.558 WARN  ReferenceConfidenceVariantContextMerger - Detected invalid annotations: When trying to merge variant contexts at location I:34 the annotation MLEAC=[1, 0] was not a numerical value and was ignored
+21:54:04.486 INFO  ProgressMeter -           JH711464:1              0.2                773000        4636609.0
+21:54:04.503 INFO  ProgressMeter -          JH711458:18              0.2                774454        4637912.0
+21:54:04.503 INFO  ProgressMeter - Traversal complete. Processed 774454 total variants in 0.2 minutes.
+21:54:04.511 INFO  CombineGVCFs - Shutting down engine
+[December 14, 2026 9:54:04 PM GMT] org.broadinstitute.hellbender.tools.walkers.CombineGVCFs done. Elapsed time: 0.23 minutes.
+Runtime.totalMemory()=3555721216
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -Xmx8g -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar CombineGVCFs -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533561.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533562.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533563.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533564.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533565.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533566.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533581.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533583.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533584.g.vcf.gz -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533591.g.vcf.gz -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/combined.g.vcf.gz
+21:54:05.898 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:54:07.523 INFO  GenotypeGVCFs - ------------------------------------------------------------
+21:54:07.524 INFO  GenotypeGVCFs - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:54:07.524 INFO  GenotypeGVCFs - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:54:07.524 INFO  GenotypeGVCFs - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:54:07.524 INFO  GenotypeGVCFs - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:54:07.524 INFO  GenotypeGVCFs - Start Date/Time: December 14, 2026 9:54:05 PM GMT
+21:54:07.524 INFO  GenotypeGVCFs - ------------------------------------------------------------
+21:54:07.524 INFO  GenotypeGVCFs - ------------------------------------------------------------
+21:54:07.524 INFO  GenotypeGVCFs - HTSJDK Version: 2.18.2
+21:54:07.524 INFO  GenotypeGVCFs - Picard Version: 2.18.25
+21:54:07.524 INFO  GenotypeGVCFs - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:54:07.524 INFO  GenotypeGVCFs - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:54:07.524 INFO  GenotypeGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:54:07.524 INFO  GenotypeGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:54:07.524 INFO  GenotypeGVCFs - Deflater: IntelDeflater
+21:54:07.524 INFO  GenotypeGVCFs - Inflater: IntelInflater
+21:54:07.525 INFO  GenotypeGVCFs - GCS max retries/reopens: 20
+21:54:07.525 INFO  GenotypeGVCFs - Requester pays: disabled
+21:54:07.525 INFO  GenotypeGVCFs - Initializing engine
+21:54:07.656 INFO  FeatureManager - Using codec VCFCodec to read file file:///scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/combined.g.vcf.gz
+21:54:07.676 INFO  GenotypeGVCFs - Done initializing engine
+21:54:07.705 INFO  ProgressMeter - Starting traversal
+21:54:07.705 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:54:08.015 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.020 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.161 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.163 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.188 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.407 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.504 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.652 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.864 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.864 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.866 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.866 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.867 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.868 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.868 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.869 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.869 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:08.870 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.022 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.024 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.024 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.025 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.025 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.026 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.026 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.026 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.027 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.137 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.137 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.217 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.218 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.220 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.408 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.409 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.416 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.417 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.417 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.418 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.418 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.453 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.486 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.567 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.567 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.592 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.592 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.592 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.750 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.750 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.810 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.810 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.811 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.811 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.812 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.812 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.812 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:09.857 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.005 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.006 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.006 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.148 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.149 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.149 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.149 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.273 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.274 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.274 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.274 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.275 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.275 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.277 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.277 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.277 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.278 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.280 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.284 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.284 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.284 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.424 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.439 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.457 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.546 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.547 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.547 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.548 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.548 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.600 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.662 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.753 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.768 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.769 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.776 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.777 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.778 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.789 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.790 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.790 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.793 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.793 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.794 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.794 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.795 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.795 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.795 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.803 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.804 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.809 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.872 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.873 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.886 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.964 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.964 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.965 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.965 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:10.969 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.092 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.192 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.193 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.193 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.279 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.287 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.287 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.287 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.288 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.368 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.368 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.368 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.369 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.369 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.369 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.369 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.370 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.370 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.370 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.370 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.381 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.412 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.413 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.413 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.536 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.553 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.623 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.741 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.742 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.742 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.742 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.742 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.799 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.800 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.800 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.801 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.835 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:11.983 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.035 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.170 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.347 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.348 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.348 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.349 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.350 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.351 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.351 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.358 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.360 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.361 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.398 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.399 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.399 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.413 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.414 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.414 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.414 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.415 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.420 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.421 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.423 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.423 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.425 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.425 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.425 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.622 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.802 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.802 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.803 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.825 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.827 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:12.912 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.047 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.076 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.077 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.077 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.124 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.125 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.128 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.129 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.129 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.130 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.131 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.131 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.143 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.145 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.249 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.438 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.455 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.464 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.465 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.465 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.465 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.465 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.466 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.466 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.584 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.584 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.584 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.640 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.640 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.640 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.641 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.641 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.643 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.789 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.790 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.790 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.790 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:13.891 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.018 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.019 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.206 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.207 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.257 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.258 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.259 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.262 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.271 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.271 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.272 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.291 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.291 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.299 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.299 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.299 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.299 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.300 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.300 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.300 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.300 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.301 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.301 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.301 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.301 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.302 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.302 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.306 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.311 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.352 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.352 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.353 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.364 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.364 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.522 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.653 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.654 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.655 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.677 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.677 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.677 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.693 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.694 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.694 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.695 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.699 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.702 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.702 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.745 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.749 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.749 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.749 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.749 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.750 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.750 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.751 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.751 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.783 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.789 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.791 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.791 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.791 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.792 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.792 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.792 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.793 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.794 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.794 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.800 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.809 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.814 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.814 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.815 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.816 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.816 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.816 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.817 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.817 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.817 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.817 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.817 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.818 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.828 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.837 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.838 WARN  InbreedingCoeff - Annotation will not be calculated, must provide at least 10 samples
+21:54:14.842 INFO  ProgressMeter -          JH711471:54              0.1                385266        3238890.3
+21:54:14.843 INFO  ProgressMeter - Traversal complete. Processed 385266 total variants in 0.1 minutes.
+21:54:14.849 INFO  GenotypeGVCFs - Shutting down engine
+[December 14, 2026 9:54:14 PM GMT] org.broadinstitute.hellbender.tools.walkers.GenotypeGVCFs done. Elapsed time: 0.15 minutes.
+Runtime.totalMemory()=3350200320
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -Xmx8g -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar GenotypeGVCFs -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -V /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/combined.g.vcf.gz -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/vcf/joint.vcf.gz

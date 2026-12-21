@@ -1,0 +1,181 @@
+21:23:25.726 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:23:27.386 INFO  HaplotypeCaller - ------------------------------------------------------------
+21:23:27.386 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.1.0.0
+21:23:27.386 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:23:27.386 INFO  HaplotypeCaller - Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux v6.12.0-264.22.1.el10_3.x86_64 amd64
+21:23:27.386 INFO  HaplotypeCaller - Java runtime: OpenJDK 64-Bit Server VM v1.8.0_514-b01
+21:23:27.386 INFO  HaplotypeCaller - Start Date/Time: December 14, 2026 9:23:25 PM GMT
+21:23:27.386 INFO  HaplotypeCaller - ------------------------------------------------------------
+21:23:27.386 INFO  HaplotypeCaller - ------------------------------------------------------------
+21:23:27.387 INFO  HaplotypeCaller - HTSJDK Version: 2.18.2
+21:23:27.387 INFO  HaplotypeCaller - Picard Version: 2.18.25
+21:23:27.387 INFO  HaplotypeCaller - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:23:27.387 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:23:27.387 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:23:27.387 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:23:27.387 INFO  HaplotypeCaller - Deflater: IntelDeflater
+21:23:27.387 INFO  HaplotypeCaller - Inflater: IntelInflater
+21:23:27.387 INFO  HaplotypeCaller - GCS max retries/reopens: 20
+21:23:27.387 INFO  HaplotypeCaller - Requester pays: disabled
+21:23:27.387 INFO  HaplotypeCaller - Initializing engine
+21:23:27.539 INFO  HaplotypeCaller - Done initializing engine
+21:23:27.540 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+21:23:27.546 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to 0.0 for reference-model confidence output
+21:23:27.546 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+21:23:27.554 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+21:23:27.555 INFO  NativeLibraryLoader - Loading libgkl_pairhmm_omp.so from jar:file:/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar!/com/intel/gkl/native/libgkl_pairhmm_omp.so
+21:23:27.569 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+21:23:27.569 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+21:23:27.569 INFO  IntelPairHmm - Available threads: 2
+21:23:27.569 INFO  IntelPairHmm - Requested threads: 4
+21:23:27.569 WARN  IntelPairHmm - Using 2 available threads, but 4 were requested
+21:23:27.569 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+21:23:27.599 INFO  ProgressMeter - Starting traversal
+21:23:27.599 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+21:23:37.856 INFO  ProgressMeter -              I:93030              0.2                   340           1988.9
+21:23:55.136 INFO  ProgressMeter -             I:189656              0.5                   690           1503.5
+21:24:10.092 INFO  ProgressMeter -              II:2462              0.7                   840           1186.1
+21:24:20.708 INFO  ProgressMeter -            II:117072              0.9                  1260           1423.5
+21:24:30.977 INFO  ProgressMeter -            II:238580              1.1                  1700           1609.4
+21:24:41.061 INFO  ProgressMeter -            II:383320              1.2                  2220           1813.2
+21:24:51.608 INFO  ProgressMeter -            II:423211              1.4                  2370           1692.7
+21:25:01.763 INFO  ProgressMeter -            II:554649              1.6                  2840           1809.6
+21:25:11.911 INFO  ProgressMeter -            II:695697              1.7                  3350           1926.9
+21:25:25.770 INFO  ProgressMeter -            II:801551              2.0                  3730           1893.9
+21:25:39.703 INFO  ProgressMeter -             III:6058              2.2                  3790           1721.4
+21:25:49.715 INFO  ProgressMeter -            III:55466              2.4                  3990           1684.5
+21:25:59.796 INFO  ProgressMeter -           III:153610              2.5                  4350           1714.9
+21:26:09.812 INFO  ProgressMeter -           III:254061              2.7                  4720           1745.9
+21:26:23.235 INFO  ProgressMeter -               IV:532              2.9                  4960           1694.4
+21:26:33.344 INFO  ProgressMeter -             IV:14613              3.1                  5030           1624.8
+21:26:43.414 INFO  ProgressMeter -            IV:101127              3.3                  5340           1636.2
+21:26:53.415 INFO  ProgressMeter -            IV:259657              3.4                  5890           1717.1
+21:27:03.651 INFO  ProgressMeter -            IV:370779              3.6                  6290           1746.8
+21:27:14.111 INFO  ProgressMeter -            IV:506881              3.8                  6780           1795.9
+21:27:24.396 INFO  ProgressMeter -            IV:680571              3.9                  7390           1872.5
+21:27:34.523 INFO  ProgressMeter -            IV:816677              4.1                  7870           1912.3
+21:27:44.791 INFO  ProgressMeter -            IV:954977              4.3                  8370           1952.6
+21:27:54.882 INFO  ProgressMeter -           IV:1122898              4.5                  8960           2011.4
+21:28:05.144 INFO  ProgressMeter -           IV:1253062              4.6                  9430           2038.6
+21:28:15.193 INFO  ProgressMeter -           IV:1417503              4.8                 10010           2088.4
+21:28:25.264 INFO  ProgressMeter -           IV:1504621              5.0                 10320           2080.2
+21:28:35.391 INFO  ProgressMeter -             IX:49336              5.1                 10580           2062.4
+21:28:45.638 INFO  ProgressMeter -            IX:153402              5.3                 10950           2065.8
+21:28:55.976 INFO  ProgressMeter -            IX:253521              5.5                 11320           2068.4
+21:29:05.992 INFO  ProgressMeter -            IX:405753              5.6                 11860           2102.9
+21:29:22.196 INFO  ProgressMeter -            IX:431210              5.9                 11970           2025.4
+21:29:32.262 INFO  ProgressMeter -             V:114405              6.1                 12380           2036.9
+21:29:42.324 INFO  ProgressMeter -             V:233052              6.2                 12810           2051.1
+21:29:52.609 INFO  ProgressMeter -             V:382120              6.4                 13350           2080.5
+21:30:02.675 INFO  ProgressMeter -             V:465868              6.6                 13660           2074.5
+21:30:56.478 INFO  ProgressMeter -               VI:308              7.5                 14030           1875.3
+21:31:07.751 INFO  ProgressMeter -              VI:7582              7.7                 14080           1835.9
+21:31:17.850 INFO  ProgressMeter -             VI:83385              7.8                 14360           1832.2
+21:31:27.916 INFO  ProgressMeter -            VI:211298              8.0                 14820           1851.3
+21:31:38.497 INFO  ProgressMeter -             VII:6873              8.2                 15050           1839.5
+21:31:50.125 INFO  ProgressMeter -           VII:112295              8.4                 15430           1842.3
+21:32:00.268 INFO  ProgressMeter -           VII:282146              8.5                 16020           1874.9
+21:32:11.277 INFO  ProgressMeter -           VII:400796              8.7                 16440           1883.6
+21:32:21.279 INFO  ProgressMeter -           VII:511320              8.9                 16840           1893.3
+21:32:38.851 INFO  ProgressMeter -           VII:571983              9.2                 17070           1858.0
+21:32:59.171 INFO  ProgressMeter -           VII:573191              9.5                 17080           1792.9
+21:33:09.370 INFO  ProgressMeter -           VII:574484              9.7                 17090           1762.5
+21:33:19.767 INFO  ProgressMeter -           VII:702211              9.9                 17550           1778.2
+21:33:29.768 INFO  ProgressMeter -           VII:771271             10.0                 17830           1776.6
+21:33:39.820 INFO  ProgressMeter -           VII:909452             10.2                 18320           1795.4
+21:33:50.356 INFO  ProgressMeter -          VII:1011103             10.4                 18680           1799.7
+21:34:00.390 INFO  ProgressMeter -           VIII:11939             10.5                 18970           1798.7
+21:34:10.392 INFO  ProgressMeter -          VIII:119044             10.7                 19370           1808.0
+21:34:20.509 INFO  ProgressMeter -          VIII:243308             10.9                 19820           1821.4
+21:34:30.706 INFO  ProgressMeter -          VIII:379053             11.1                 20310           1837.7
+21:34:40.808 INFO  ProgressMeter -          VIII:507308             11.2                 20770           1851.1
+21:34:52.314 INFO  ProgressMeter -          VIII:534121             11.4                 20890           1830.5
+21:35:03.605 INFO  ProgressMeter -          VIII:545844             11.6                 20950           1806.0
+21:35:16.761 INFO  ProgressMeter -          VIII:549618             11.8                 20980           1775.1
+21:35:26.779 INFO  ProgressMeter -              X:49221             12.0                 21170           1766.2
+21:35:36.800 INFO  ProgressMeter -             X:170787             12.2                 21600           1777.3
+21:35:46.993 INFO  ProgressMeter -             X:343347             12.3                 22210           1802.3
+21:36:01.623 INFO  ProgressMeter -             X:458117             12.6                 22620           1799.9
+21:36:11.694 INFO  ProgressMeter -             X:606561             12.7                 23150           1817.8
+21:36:22.950 INFO  ProgressMeter -              XI:4392             12.9                 23620           1827.8
+21:36:33.031 INFO  ProgressMeter -            XI:139157             13.1                 24090           1840.3
+21:36:43.368 INFO  ProgressMeter -            XI:277994             13.3                 24580           1853.3
+21:36:53.515 INFO  ProgressMeter -            XI:398349             13.4                 25010           1862.0
+21:37:03.629 INFO  ProgressMeter -            XI:526764             13.6                 25460           1872.0
+21:37:16.974 INFO  ProgressMeter -            XI:661328             13.8                 25940           1876.6
+21:37:27.326 INFO  ProgressMeter -            XII:50153             14.0                 26150           1868.5
+21:37:37.416 INFO  ProgressMeter -           XII:159432             14.2                 26540           1873.8
+21:37:47.572 INFO  ProgressMeter -           XII:242907             14.3                 26840           1872.6
+21:37:59.502 INFO  ProgressMeter -           XII:399277             14.5                 27390           1884.8
+21:38:13.279 INFO  ProgressMeter -           XII:445887             14.8                 27560           1867.0
+21:38:23.625 INFO  ProgressMeter -           XII:635996             14.9                 28230           1890.3
+21:38:33.746 INFO  ProgressMeter -           XII:784560             15.1                 28760           1904.3
+21:38:43.985 INFO  ProgressMeter -           XII:943201             15.3                 29310           1919.1
+21:38:54.567 INFO  ProgressMeter -          XII:1045683             15.4                 29680           1921.1
+21:39:37.385 INFO  ProgressMeter -               XIII:1             16.2                 29710           1838.1
+21:39:47.581 INFO  ProgressMeter -           XIII:88989             16.3                 30030           1838.6
+21:39:57.891 INFO  ProgressMeter -          XIII:194315             16.5                 30400           1841.9
+21:40:07.940 INFO  ProgressMeter -          XIII:384929             16.7                 31060           1863.0
+21:40:17.953 INFO  ProgressMeter -          XIII:547213             16.8                 31640           1878.9
+21:40:28.019 INFO  ProgressMeter -          XIII:656843             17.0                 32040           1883.9
+21:40:38.228 INFO  ProgressMeter -          XIII:819654             17.2                 32610           1898.5
+21:40:52.452 INFO  ProgressMeter -          XIII:915334             17.4                 32960           1892.7
+21:41:02.479 INFO  ProgressMeter -            XIV:89593             17.6                 33300           1894.1
+21:41:13.790 INFO  ProgressMeter -           XIV:248339             17.8                 33860           1905.5
+21:41:23.856 INFO  ProgressMeter -           XIV:425773             17.9                 34480           1922.2
+21:41:33.959 INFO  ProgressMeter -           XIV:586186             18.1                 35060           1936.4
+21:41:44.007 INFO  ProgressMeter -           XIV:661158             18.3                 35350           1934.5
+21:41:56.897 INFO  ProgressMeter -           XIV:745654             18.5                 35660           1928.8
+21:42:07.209 INFO  ProgressMeter -             XV:28899             18.7                 35890           1923.3
+21:42:17.270 INFO  ProgressMeter -            XV:193785             18.8                 36470           1937.0
+21:42:27.506 INFO  ProgressMeter -            XV:328357             19.0                 36950           1944.9
+21:42:37.541 INFO  ProgressMeter -            XV:478181             19.2                 37480           1955.6
+21:42:52.608 INFO  ProgressMeter -            XV:665478             19.4                 38140           1964.3
+21:43:02.637 INFO  ProgressMeter -            XV:794335             19.6                 38600           1971.0
+21:43:12.695 INFO  ProgressMeter -            XV:908804             19.8                 39000           1974.5
+21:43:22.793 INFO  ProgressMeter -           XV:1050513             19.9                 39500           1982.9
+21:43:34.301 INFO  ProgressMeter -           XV:1077918             20.1                 39620           1970.0
+21:44:43.013 INFO  ProgressMeter -             XVI:1268             21.3                 39670           1866.2
+21:44:53.019 INFO  ProgressMeter -            XVI:54286             21.4                 39860           1860.6
+21:45:11.203 INFO  ProgressMeter -            XVI:58766             21.7                 39880           1835.5
+21:45:31.064 INFO  ProgressMeter -            XVI:59533             22.1                 39890           1808.4
+21:45:41.105 INFO  ProgressMeter -           XVI:189555             22.2                 40350           1815.5
+21:45:55.609 INFO  ProgressMeter -           XVI:212441             22.5                 40430           1799.5
+21:46:05.701 INFO  ProgressMeter -           XVI:377027             22.6                 41000           1811.4
+21:46:15.741 INFO  ProgressMeter -           XVI:515269             22.8                 41500           1820.0
+21:46:25.793 INFO  ProgressMeter -           XVI:644360             23.0                 41970           1827.2
+21:46:36.158 INFO  ProgressMeter -           XVI:784168             23.1                 42470           1835.1
+21:46:46.287 INFO  ProgressMeter -           XVI:888070             23.3                 42850           1838.2
+21:46:56.453 INFO  ProgressMeter -        JH711453:4912             23.5                 43100           1835.5
+21:47:07.423 INFO  ProgressMeter -         JH711475:953             23.7                 43150           1823.5
+21:47:17.996 INFO  ProgressMeter -           JH711452:1             23.8                 43180           1811.2
+21:47:28.171 INFO  ProgressMeter -         JH711442:352             24.0                 43210           1799.7
+21:47:51.225 INFO  ProgressMeter -         JH711427:605             24.4                 43250           1773.0
+21:48:03.510 INFO  ProgressMeter -        JH711466:1143             24.6                 43260           1758.6
+21:48:15.251 INFO  ProgressMeter -         JH711473:602             24.8                 43290           1746.0
+21:48:31.719 INFO  ProgressMeter -         JH711460:339             25.1                 43310           1727.7
+21:48:53.690 INFO  ProgressMeter -          JH711437:77             25.4                 43340           1704.0
+21:49:22.491 INFO  ProgressMeter -         JH711443:205             25.9                 43360           1673.2
+21:49:34.848 INFO  ProgressMeter -          JH711458:52             26.1                 43380           1660.7
+21:49:35.232 INFO  HaplotypeCaller - 3091723 read(s) filtered by: ((((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter) AND GoodCigarReadFilter) AND WellformedReadFilter)
+  3091723 read(s) filtered by: (((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter) AND GoodCigarReadFilter)
+      3091723 read(s) filtered by: ((((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter) AND NonZeroReferenceLengthAlignmentReadFilter)
+          3091723 read(s) filtered by: (((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter) AND PassesVendorQualityCheckReadFilter)
+              3091723 read(s) filtered by: ((((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter) AND NotDuplicateReadFilter)
+                  926618 read(s) filtered by: (((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter) AND NotSecondaryAlignmentReadFilter)
+                      926618 read(s) filtered by: ((MappingQualityReadFilter AND MappingQualityAvailableReadFilter) AND MappedReadFilter)
+                          926618 read(s) filtered by: (MappingQualityReadFilter AND MappingQualityAvailableReadFilter)
+                              926618 read(s) filtered by: MappingQualityReadFilter 
+                  2165105 read(s) filtered by: NotDuplicateReadFilter 
+
+21:49:35.232 INFO  ProgressMeter -          JH711458:52             26.1                 43387           1660.6
+21:49:35.232 INFO  ProgressMeter - Traversal complete. Processed 43387 total regions in 26.1 minutes.
+21:49:35.239 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.8481515700000001
+21:49:35.240 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 816.744058741
+21:49:35.240 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 118.10 sec
+21:49:35.240 INFO  HaplotypeCaller - Shutting down engine
+[December 14, 2026 9:49:35 PM GMT] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 26.16 minutes.
+Runtime.totalMemory()=4931977216
+Using GATK jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -Xmx8g -jar /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_4/envs/WGS/share/gatk4-4.1.0.0-0/gatk-package-4.1.0.0-local.jar HaplotypeCaller -R /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa -I /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bam -O /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/gvcf/ERR5533591.g.vcf.gz -ERC GVCF

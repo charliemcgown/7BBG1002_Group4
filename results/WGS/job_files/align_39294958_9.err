@@ -1,0 +1,1732 @@
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[M::process] read 276958 sequences (40000169 bp)...
+[M::process] read 276982 sequences (40000248 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104219, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 278, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 505)
+[M::mem_pestat] mean and std.dev: (276.19, 72.22)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 596)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 276958 reads in 16.479 CPU sec, 4.167 real sec
+[M::process] read 277516 sequences (40000050 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104516, 12, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 278, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 505)
+[M::mem_pestat] mean and std.dev: (275.81, 72.21)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 596)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (34, 1561, 1898)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5626)
+[M::mem_pestat] mean and std.dev: (937.25, 875.25)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7490)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 276982 reads in 16.536 CPU sec, 4.182 real sec
+[M::process] read 278960 sequences (40000136 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104791, 15, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 278, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 505)
+[M::mem_pestat] mean and std.dev: (276.30, 72.42)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 596)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1627, 1727, 1829)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1223, 2233)
+[M::mem_pestat] mean and std.dev: (1692.42, 175.23)
+[M::mem_pestat] low and high boundaries for proper pairs: (991, 2435)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 277516 reads in 16.809 CPU sec, 4.243 real sec
+[M::process] read 279664 sequences (40000249 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 104550, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 277, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 504)
+[M::mem_pestat] mean and std.dev: (275.04, 72.17)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 595)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278960 reads in 16.725 CPU sec, 4.208 real sec
+[M::process] read 278216 sequences (40000091 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104879, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 506)
+[M::mem_pestat] mean and std.dev: (274.55, 72.37)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 598)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279664 reads in 16.742 CPU sec, 4.213 real sec
+[M::process] read 279592 sequences (40000105 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104566, 10, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 506)
+[M::mem_pestat] mean and std.dev: (274.90, 72.48)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 598)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (143, 1634, 1684)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4766)
+[M::mem_pestat] mean and std.dev: (1213.00, 1019.68)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6307)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278216 reads in 16.719 CPU sec, 4.208 real sec
+[M::process] read 278686 sequences (40000191 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104559, 7, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 506)
+[M::mem_pestat] mean and std.dev: (274.24, 72.39)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 598)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279592 reads in 16.850 CPU sec, 4.243 real sec
+[M::process] read 277810 sequences (40000289 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104729, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (272.85, 72.04)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278686 reads in 16.677 CPU sec, 4.199 real sec
+[M::process] read 278966 sequences (40000119 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104492, 4, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 503)
+[M::mem_pestat] mean and std.dev: (274.01, 72.23)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 594)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277810 reads in 16.715 CPU sec, 4.209 real sec
+[M::process] read 278692 sequences (40000294 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104530, 11, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 503)
+[M::mem_pestat] mean and std.dev: (274.01, 71.96)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 594)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (137, 144, 1299)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 3623)
+[M::mem_pestat] mean and std.dev: (669.55, 988.08)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 4785)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278966 reads in 16.738 CPU sec, 4.213 real sec
+[M::process] read 279138 sequences (40000082 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104346, 14, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (273.26, 72.05)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (50, 164, 1658)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4874)
+[M::mem_pestat] mean and std.dev: (678.64, 971.91)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6482)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278692 reads in 16.730 CPU sec, 4.219 real sec
+[M::process] read 278062 sequences (40000294 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104738, 6, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 503)
+[M::mem_pestat] mean and std.dev: (273.88, 71.85)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 594)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279138 reads in 16.884 CPU sec, 4.253 real sec
+[M::process] read 277964 sequences (40000134 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104547, 13, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 500)
+[M::mem_pestat] mean and std.dev: (273.67, 71.17)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (34, 173, 1783)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5281)
+[M::mem_pestat] mean and std.dev: (811.15, 828.65)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7030)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278062 reads in 16.652 CPU sec, 4.221 real sec
+[M::process] read 278528 sequences (40000120 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104241, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (273.23, 71.75)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277964 reads in 16.830 CPU sec, 4.240 real sec
+[M::process] read 277944 sequences (40000200 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104952, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 499)
+[M::mem_pestat] mean and std.dev: (272.72, 71.47)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278528 reads in 16.684 CPU sec, 4.201 real sec
+[M::process] read 278484 sequences (40000134 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104666, 12, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 499)
+[M::mem_pestat] mean and std.dev: (272.54, 71.25)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (96, 1580, 1754)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5070)
+[M::mem_pestat] mean and std.dev: (1045.50, 1058.80)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6728)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 277944 reads in 16.691 CPU sec, 4.205 real sec
+[M::process] read 278004 sequences (40000195 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104344, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 274, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 501)
+[M::mem_pestat] mean and std.dev: (272.19, 71.63)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 592)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278484 reads in 16.755 CPU sec, 4.222 real sec
+[M::process] read 276712 sequences (40000200 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104741, 2, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 274, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 498)
+[M::mem_pestat] mean and std.dev: (271.92, 71.44)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 588)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278004 reads in 16.657 CPU sec, 4.198 real sec
+[M::process] read 276764 sequences (40000128 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104141, 10, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 274, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 501)
+[M::mem_pestat] mean and std.dev: (271.85, 71.60)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 592)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (26, 63, 230)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 638)
+[M::mem_pestat] mean and std.dev: (76.25, 79.20)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 842)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 276712 reads in 16.538 CPU sec, 4.162 real sec
+[M::process] read 277734 sequences (40000282 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 103981, 7, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (227, 274, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 500)
+[M::mem_pestat] mean and std.dev: (271.43, 71.71)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 591)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 276764 reads in 16.827 CPU sec, 4.238 real sec
+[M::process] read 279236 sequences (40000025 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104123, 4, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (227, 274, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 500)
+[M::mem_pestat] mean and std.dev: (271.26, 71.74)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 591)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277734 reads in 16.826 CPU sec, 4.240 real sec
+[M::process] read 279508 sequences (40000197 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105255, 8, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 279, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 510)
+[M::mem_pestat] mean and std.dev: (276.26, 74.00)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 603)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279236 reads in 16.638 CPU sec, 4.191 real sec
+[M::process] read 279838 sequences (40000067 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105220, 9, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 510)
+[M::mem_pestat] mean and std.dev: (276.06, 74.14)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 603)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279508 reads in 16.663 CPU sec, 4.198 real sec
+[M::process] read 279838 sequences (40000295 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105418, 6, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.68, 74.27)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279838 reads in 16.650 CPU sec, 4.195 real sec
+[M::process] read 279844 sequences (40000238 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105365, 11, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 509)
+[M::mem_pestat] mean and std.dev: (275.28, 74.25)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 602)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (161, 1591, 1848)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5222)
+[M::mem_pestat] mean and std.dev: (1274.55, 1026.42)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6909)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 279838 reads in 16.558 CPU sec, 4.171 real sec
+[M::process] read 280808 sequences (40000092 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 105280, 8, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.36, 74.52)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279844 reads in 16.732 CPU sec, 4.217 real sec
+[M::process] read 280340 sequences (40000183 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (6, 105485, 10, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.77, 74.44)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (129, 1619, 1849)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5289)
+[M::mem_pestat] mean and std.dev: (1330.90, 981.67)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7009)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 280808 reads in 16.742 CPU sec, 4.228 real sec
+[M::process] read 279642 sequences (40000095 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105752, 11, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 276, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.23, 74.69)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (40, 1299, 1837)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5431)
+[M::mem_pestat] mean and std.dev: (1013.70, 1097.69)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7228)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 280340 reads in 16.540 CPU sec, 4.172 real sec
+[M::process] read 279068 sequences (40000160 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105199, 7, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 509)
+[M::mem_pestat] mean and std.dev: (275.07, 74.25)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 602)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279642 reads in 16.721 CPU sec, 4.213 real sec
+[M::process] read 279136 sequences (40000112 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 105427, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.58, 74.45)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279068 reads in 16.734 CPU sec, 4.218 real sec
+[M::process] read 278758 sequences (40000030 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105502, 13, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.70, 74.54)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (79, 228, 1562)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4528)
+[M::mem_pestat] mean and std.dev: (583.69, 692.87)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6011)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 279136 reads in 16.580 CPU sec, 4.179 real sec
+[M::process] read 278802 sequences (40000076 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 105209, 11, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.47, 74.34)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (46, 118, 1708)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5032)
+[M::mem_pestat] mean and std.dev: (796.45, 815.97)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6694)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278758 reads in 16.670 CPU sec, 4.198 real sec
+[M::process] read 278794 sequences (40000183 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104977, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.86, 74.36)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278802 reads in 16.614 CPU sec, 4.192 real sec
+[M::process] read 278664 sequences (40000263 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 105053, 4, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (39, 514)
+[M::mem_pestat] mean and std.dev: (274.75, 74.89)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 609)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278794 reads in 16.663 CPU sec, 4.196 real sec
+[M::process] read 278468 sequences (40000084 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104981, 13, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.38, 74.66)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (56, 1711, 1805)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5303)
+[M::mem_pestat] mean and std.dev: (1083.08, 813.75)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7052)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278664 reads in 16.713 CPU sec, 4.214 real sec
+[M::process] read 278532 sequences (40000005 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105062, 3, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.47, 74.54)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278468 reads in 16.648 CPU sec, 4.194 real sec
+[M::process] read 278850 sequences (40000147 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104843, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (38, 513)
+[M::mem_pestat] mean and std.dev: (274.35, 75.19)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 608)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278532 reads in 16.659 CPU sec, 4.195 real sec
+[M::process] read 279982 sequences (40000292 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105547, 8, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 509)
+[M::mem_pestat] mean and std.dev: (274.63, 73.81)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 602)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278850 reads in 16.542 CPU sec, 4.167 real sec
+[M::process] read 278776 sequences (40000254 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105605, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.71, 74.49)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279982 reads in 16.745 CPU sec, 4.221 real sec
+[M::process] read 278674 sequences (40000064 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105250, 17, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 276, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.26, 74.63)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (34, 124, 1650)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4882)
+[M::mem_pestat] mean and std.dev: (787.41, 801.20)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6498)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278776 reads in 16.555 CPU sec, 4.168 real sec
+[M::process] read 278206 sequences (40000051 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 105268, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 276, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.14, 74.57)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278674 reads in 16.538 CPU sec, 4.164 real sec
+[M::process] read 278032 sequences (40000144 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105044, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.58, 74.68)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278206 reads in 16.508 CPU sec, 4.159 real sec
+[M::process] read 278534 sequences (40000121 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105240, 10, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.45, 74.71)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (41, 160, 1632)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4814)
+[M::mem_pestat] mean and std.dev: (726.70, 824.47)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6405)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278032 reads in 16.490 CPU sec, 4.151 real sec
+[M::process] read 277170 sequences (40000080 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105130, 12, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.24, 74.62)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (58, 1299, 1675)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4909)
+[M::mem_pestat] mean and std.dev: (1050.00, 983.38)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6526)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278534 reads in 16.619 CPU sec, 4.190 real sec
+[M::process] read 276778 sequences (40000166 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104408, 5, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.36, 74.19)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277170 reads in 16.641 CPU sec, 4.188 real sec
+[M::process] read 277826 sequences (40000196 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104454, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.94, 74.85)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 276778 reads in 16.472 CPU sec, 4.145 real sec
+[M::process] read 276092 sequences (40000293 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104713, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.11, 74.82)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277826 reads in 16.512 CPU sec, 4.154 real sec
+[M::process] read 275138 sequences (40000166 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104246, 10, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (227, 275, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (39, 509)
+[M::mem_pestat] mean and std.dev: (272.51, 74.59)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 603)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (34, 75, 1773)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5251)
+[M::mem_pestat] mean and std.dev: (763.70, 892.61)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6990)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 276092 reads in 16.656 CPU sec, 4.193 real sec
+[M::process] read 275120 sequences (40000280 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104641, 6, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 500)
+[M::mem_pestat] mean and std.dev: (273.70, 71.09)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275138 reads in 16.497 CPU sec, 4.165 real sec
+[M::process] read 275502 sequences (40000100 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104313, 16, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 275, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (52, 497)
+[M::mem_pestat] mean and std.dev: (273.36, 71.23)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 586)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1556, 1675, 1720)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1228, 2048)
+[M::mem_pestat] mean and std.dev: (1665.27, 91.00)
+[M::mem_pestat] low and high boundaries for proper pairs: (1064, 2212)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275120 reads in 16.828 CPU sec, 4.238 real sec
+[M::process] read 274830 sequences (40000002 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104772, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (273.38, 71.48)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275502 reads in 17.110 CPU sec, 4.309 real sec
+[M::process] read 275524 sequences (40000118 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 103769, 9, 3)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 500)
+[M::mem_pestat] mean and std.dev: (273.91, 71.51)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 274830 reads in 17.008 CPU sec, 4.283 real sec
+[M::process] read 275612 sequences (40000186 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104588, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 499)
+[M::mem_pestat] mean and std.dev: (273.01, 71.13)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275524 reads in 16.877 CPU sec, 4.250 real sec
+[M::process] read 275020 sequences (40000197 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104688, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 500)
+[M::mem_pestat] mean and std.dev: (273.78, 71.38)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275612 reads in 16.886 CPU sec, 4.250 real sec
+[M::process] read 274950 sequences (40000120 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104167, 13, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 503)
+[M::mem_pestat] mean and std.dev: (274.22, 71.49)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 594)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (82, 1299, 1930)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5626)
+[M::mem_pestat] mean and std.dev: (1168.92, 1132.02)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7474)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275020 reads in 17.568 CPU sec, 4.419 real sec
+[M::process] read 275258 sequences (40000070 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104065, 5, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 321)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 503)
+[M::mem_pestat] mean and std.dev: (274.35, 71.51)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 594)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 274950 reads in 17.705 CPU sec, 4.486 real sec
+[M::process] read 275368 sequences (40000117 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104505, 10, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 277, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 504)
+[M::mem_pestat] mean and std.dev: (274.85, 71.92)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 595)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (72, 1640, 1933)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5655)
+[M::mem_pestat] mean and std.dev: (1252.10, 1255.20)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7516)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275258 reads in 17.359 CPU sec, 4.368 real sec
+[M::process] read 274930 sequences (40000285 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104493, 7, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 276, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (50, 500)
+[M::mem_pestat] mean and std.dev: (273.60, 71.28)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275368 reads in 18.705 CPU sec, 4.705 real sec
+[M::process] read 274954 sequences (40000126 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104262, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (273.17, 71.31)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 274930 reads in 19.804 CPU sec, 4.987 real sec
+[M::process] read 274936 sequences (40000014 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 104320, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 320)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 502)
+[M::mem_pestat] mean and std.dev: (273.14, 71.47)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 593)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 274954 reads in 17.928 CPU sec, 4.515 real sec
+[M::process] read 274878 sequences (40000179 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104009, 16, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 275, 319)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (49, 499)
+[M::mem_pestat] mean and std.dev: (272.54, 71.11)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (186, 1710, 1737)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4839)
+[M::mem_pestat] mean and std.dev: (1184.25, 765.45)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6390)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 274936 reads in 17.552 CPU sec, 4.414 real sec
+[M::process] read 275138 sequences (40000183 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104102, 5, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 274, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 498)
+[M::mem_pestat] mean and std.dev: (272.17, 71.25)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 588)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 274878 reads in 20.499 CPU sec, 5.158 real sec
+[M::process] read 275554 sequences (40000241 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104547, 5, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 274, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (48, 498)
+[M::mem_pestat] mean and std.dev: (271.49, 71.21)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 588)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275138 reads in 19.908 CPU sec, 5.007 real sec
+[M::process] read 275372 sequences (40000270 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104391, 15, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (227, 273, 318)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 500)
+[M::mem_pestat] mean and std.dev: (271.40, 71.20)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 591)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (187, 1640, 1730)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4816)
+[M::mem_pestat] mean and std.dev: (1074.00, 795.23)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6359)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275554 reads in 18.351 CPU sec, 4.617 real sec
+[M::process] read 275838 sequences (40000138 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104366, 4, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (227, 273, 317)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (47, 497)
+[M::mem_pestat] mean and std.dev: (270.96, 71.22)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 587)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275372 reads in 18.329 CPU sec, 4.616 real sec
+[M::process] read 276400 sequences (40000167 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104694, 5, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (226, 272, 316)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 496)
+[M::mem_pestat] mean and std.dev: (270.19, 71.28)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 586)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275838 reads in 17.979 CPU sec, 4.527 real sec
+[M::process] read 275352 sequences (40000212 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (6, 104226, 17, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (226, 272, 316)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 496)
+[M::mem_pestat] mean and std.dev: (269.99, 71.39)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 586)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (30, 107, 1654)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4902)
+[M::mem_pestat] mean and std.dev: (658.00, 1004.36)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6526)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 276400 reads in 17.528 CPU sec, 4.420 real sec
+[M::process] read 275420 sequences (40000033 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104504, 5, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (226, 272, 316)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 496)
+[M::mem_pestat] mean and std.dev: (270.09, 71.46)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 586)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275352 reads in 16.914 CPU sec, 4.258 real sec
+[M::process] read 275650 sequences (40000006 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104172, 10, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (225, 272, 316)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 498)
+[M::mem_pestat] mean and std.dev: (269.22, 71.70)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (40, 66, 229)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 607)
+[M::mem_pestat] mean and std.dev: (91.25, 80.08)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 796)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275420 reads in 17.575 CPU sec, 4.451 real sec
+[M::process] read 275844 sequences (40000092 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104080, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (225, 271, 316)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 498)
+[M::mem_pestat] mean and std.dev: (269.11, 71.70)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 589)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275650 reads in 17.611 CPU sec, 4.431 real sec
+[M::process] read 276012 sequences (40000134 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104615, 8, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (225, 271, 315)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 495)
+[M::mem_pestat] mean and std.dev: (268.94, 71.33)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 585)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275844 reads in 16.676 CPU sec, 4.199 real sec
+[M::process] read 275526 sequences (40000170 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104638, 6, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (224, 270, 314)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 494)
+[M::mem_pestat] mean and std.dev: (267.61, 71.87)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 584)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 276012 reads in 16.416 CPU sec, 4.130 real sec
+[M::process] read 275168 sequences (40000220 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104235, 11, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (222, 270, 314)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (38, 498)
+[M::mem_pestat] mean and std.dev: (266.89, 71.82)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 590)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (34, 46, 189)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 499)
+[M::mem_pestat] mean and std.dev: (57.00, 52.85)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 654)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275526 reads in 16.657 CPU sec, 4.191 real sec
+[M::process] read 275766 sequences (40000046 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104155, 10, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (223, 269, 314)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 496)
+[M::mem_pestat] mean and std.dev: (266.74, 71.91)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 587)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1627, 1704, 1748)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1385, 1990)
+[M::mem_pestat] mean and std.dev: (1706.00, 42.39)
+[M::mem_pestat] low and high boundaries for proper pairs: (1264, 2111)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275168 reads in 17.481 CPU sec, 4.402 real sec
+[M::process] read 275380 sequences (40000191 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104317, 11, 3)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (223, 269, 314)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 496)
+[M::mem_pestat] mean and std.dev: (267.00, 71.79)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 587)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1688, 1695, 1709)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1646, 1751)
+[M::mem_pestat] mean and std.dev: (1704.25, 9.83)
+[M::mem_pestat] low and high boundaries for proper pairs: (1625, 1772)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 275766 reads in 17.744 CPU sec, 4.468 real sec
+[M::process] read 277200 sequences (40000070 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (6, 104393, 3, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (220, 268, 313)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (34, 499)
+[M::mem_pestat] mean and std.dev: (265.37, 72.14)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 592)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 275380 reads in 16.829 CPU sec, 4.249 real sec
+[M::process] read 277968 sequences (40000221 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104765, 12, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.40, 74.00)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (95, 986, 1923)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5579)
+[M::mem_pestat] mean and std.dev: (1086.58, 1164.98)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 7407)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 277200 reads in 16.493 CPU sec, 4.151 real sec
+[M::process] read 278060 sequences (40000087 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104891, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (233, 280, 327)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 515)
+[M::mem_pestat] mean and std.dev: (278.64, 74.14)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 609)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277968 reads in 16.483 CPU sec, 4.148 real sec
+[M::process] read 277484 sequences (40000061 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105252, 3, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (233, 280, 327)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 515)
+[M::mem_pestat] mean and std.dev: (278.72, 74.08)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 609)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278060 reads in 16.523 CPU sec, 4.158 real sec
+[M::process] read 278184 sequences (40000144 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104619, 4, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (233, 280, 327)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 515)
+[M::mem_pestat] mean and std.dev: (278.26, 74.40)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 609)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277484 reads in 16.382 CPU sec, 4.121 real sec
+[M::process] read 279414 sequences (40000128 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105105, 4, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (233, 280, 327)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (45, 515)
+[M::mem_pestat] mean and std.dev: (278.50, 74.50)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 609)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278184 reads in 16.481 CPU sec, 4.150 real sec
+[M::process] read 277730 sequences (40000211 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (6, 105560, 10, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 280, 326)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 514)
+[M::mem_pestat] mean and std.dev: (277.66, 74.19)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 608)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (116, 896, 1736)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 4976)
+[M::mem_pestat] mean and std.dev: (858.20, 778.35)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6596)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 279414 reads in 16.437 CPU sec, 4.139 real sec
+[M::process] read 277280 sequences (40000207 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 104946, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 280, 326)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 514)
+[M::mem_pestat] mean and std.dev: (277.76, 74.69)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 608)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277730 reads in 16.538 CPU sec, 4.164 real sec
+[M::process] read 277204 sequences (40000065 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104696, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 511)
+[M::mem_pestat] mean and std.dev: (277.32, 74.29)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277280 reads in 16.407 CPU sec, 4.135 real sec
+[M::process] read 277744 sequences (40000126 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 104709, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (46, 511)
+[M::mem_pestat] mean and std.dev: (277.08, 74.49)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277204 reads in 16.478 CPU sec, 4.149 real sec
+[M::process] read 277388 sequences (40000152 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105304, 8, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 513)
+[M::mem_pestat] mean and std.dev: (276.94, 74.55)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 607)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277744 reads in 16.389 CPU sec, 4.129 real sec
+[M::process] read 277414 sequences (40000126 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104751, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (232, 279, 326)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (44, 514)
+[M::mem_pestat] mean and std.dev: (277.43, 74.72)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 608)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277388 reads in 16.410 CPU sec, 4.131 real sec
+[M::process] read 277292 sequences (40000235 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105054, 10, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 513)
+[M::mem_pestat] mean and std.dev: (276.58, 74.83)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 607)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1544, 1709, 1753)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1126, 2171)
+[M::mem_pestat] mean and std.dev: (1733.38, 141.61)
+[M::mem_pestat] low and high boundaries for proper pairs: (917, 2380)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 277414 reads in 16.435 CPU sec, 4.137 real sec
+[M::process] read 277238 sequences (40000125 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104832, 9, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 513)
+[M::mem_pestat] mean and std.dev: (276.38, 74.56)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 607)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277292 reads in 16.524 CPU sec, 4.162 real sec
+[M::process] read 277268 sequences (40000266 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 104947, 7, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 279, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 513)
+[M::mem_pestat] mean and std.dev: (276.56, 74.68)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 607)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277238 reads in 16.538 CPU sec, 4.161 real sec
+[M::process] read 277400 sequences (40000105 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 105003, 4, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (231, 278, 325)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (43, 513)
+[M::mem_pestat] mean and std.dev: (276.22, 74.60)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 607)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277268 reads in 16.320 CPU sec, 4.109 real sec
+[M::process] read 277298 sequences (40000076 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 104618, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.81, 74.81)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277400 reads in 16.485 CPU sec, 4.155 real sec
+[M::process] read 277284 sequences (40000135 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105013, 7, 2)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.70, 75.07)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277298 reads in 16.462 CPU sec, 4.149 real sec
+[M::process] read 277618 sequences (40000135 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 104996, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.40, 74.84)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277284 reads in 16.557 CPU sec, 4.167 real sec
+[M::process] read 277720 sequences (40000221 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105015, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 278, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.55, 74.71)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277618 reads in 16.424 CPU sec, 4.136 real sec
+[M::process] read 277684 sequences (40000269 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105087, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (275.04, 74.81)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277720 reads in 16.493 CPU sec, 4.160 real sec
+[M::process] read 277698 sequences (40000261 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 104973, 7, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (230, 277, 324)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (42, 512)
+[M::mem_pestat] mean and std.dev: (275.22, 74.57)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 606)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 277684 reads in 16.480 CPU sec, 4.148 real sec
+[M::process] read 278116 sequences (40000056 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (6, 105105, 12, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.89, 74.67)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (1593, 1684, 2000)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (779, 2814)
+[M::mem_pestat] mean and std.dev: (1720.43, 122.36)
+[M::mem_pestat] low and high boundaries for proper pairs: (372, 3221)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 277698 reads in 16.426 CPU sec, 4.137 real sec
+[M::process] read 278786 sequences (40000018 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (5, 104751, 8, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 277, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.49, 74.98)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278116 reads in 16.623 CPU sec, 4.184 real sec
+[M::process] read 279448 sequences (40000082 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 105200, 12, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (229, 276, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (41, 511)
+[M::mem_pestat] mean and std.dev: (274.19, 74.83)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 605)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (35, 1637, 1705)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 5045)
+[M::mem_pestat] mean and std.dev: (1109.08, 1032.50)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 6715)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 278786 reads in 16.470 CPU sec, 4.146 real sec
+[M::process] read 278468 sequences (40000270 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (3, 105636, 5, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 323)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (38, 513)
+[M::mem_pestat] mean and std.dev: (273.90, 75.30)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 608)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 279448 reads in 16.491 CPU sec, 4.157 real sec
+[M::process] read 278746 sequences (40000020 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105339, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 277, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.96, 74.70)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278468 reads in 16.444 CPU sec, 4.140 real sec
+[M::process] read 278626 sequences (40000000 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 105145, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.62, 74.94)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278746 reads in 16.392 CPU sec, 4.126 real sec
+[M::process] read 198850 sequences (28526956 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (4, 105316, 9, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.25, 74.66)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 278626 reads in 16.321 CPU sec, 4.108 real sec
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (2, 74853, 6, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (228, 276, 322)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (40, 510)
+[M::mem_pestat] mean and std.dev: (273.53, 74.48)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 604)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 198850 reads in 11.705 CPU sec, 2.957 real sec
+[main] Version: 0.7.12-r1039
+[main] CMD: bwa mem -t 4 /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/trimmed/ERR5533591_1.trim.fastq /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/trimmed/ERR5533591_2.trim.fastq
+[main] Real time: 445.996 sec; CPU: 1767.026 sec
+[Mon Dec 14 11:52:55 GMT 2026] picard.sam.AddOrReplaceReadGroups INPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.sam OUTPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.rg.bam RGID=ERR5533591 RGLB=lib_ERR5533591 RGPL=illumina RGPU=unit_ERR5533591 RGSM=ERR5533591 TMP_DIR=[/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/tmp]    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false
+[Mon Dec 14 11:52:55 GMT 2026] Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux 6.12.0-264.22.1.el10_3.x86_64 amd64; OpenJDK 64-Bit Server VM 1.8.0_514-b01; Picard version: 1.129(b508b2885562a4e932d3a3a60b8ea283b7ec78e2_1424706677) IntelDeflater
+INFO	2026-12-14 11:52:55	AddOrReplaceReadGroups	Created read group ID=ERR5533591 PL=illumina LB=lib_ERR5533591 SM=ERR5533591
+
+INFO	2026-12-14 11:53:03	AddOrReplaceReadGroups	Processed     1,000,000 records.  Elapsed time: 00:00:08s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:53:12	AddOrReplaceReadGroups	Processed     2,000,000 records.  Elapsed time: 00:00:16s.  Time for last 1,000,000:    8s.  Last read position: XV:664,638
+INFO	2026-12-14 11:53:20	AddOrReplaceReadGroups	Processed     3,000,000 records.  Elapsed time: 00:00:25s.  Time for last 1,000,000:    8s.  Last read position: XIV:61,662
+INFO	2026-12-14 11:53:29	AddOrReplaceReadGroups	Processed     4,000,000 records.  Elapsed time: 00:00:33s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:53:37	AddOrReplaceReadGroups	Processed     5,000,000 records.  Elapsed time: 00:00:42s.  Time for last 1,000,000:    8s.  Last read position: V:59,011
+INFO	2026-12-14 11:53:45	AddOrReplaceReadGroups	Processed     6,000,000 records.  Elapsed time: 00:00:50s.  Time for last 1,000,000:    8s.  Last read position: XI:514,356
+INFO	2026-12-14 11:53:53	AddOrReplaceReadGroups	Processed     7,000,000 records.  Elapsed time: 00:00:58s.  Time for last 1,000,000:    8s.  Last read position: XIV:547,939
+INFO	2026-12-14 11:54:02	AddOrReplaceReadGroups	Processed     8,000,000 records.  Elapsed time: 00:01:06s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:54:10	AddOrReplaceReadGroups	Processed     9,000,000 records.  Elapsed time: 00:01:15s.  Time for last 1,000,000:    8s.  Last read position: XV:382,159
+INFO	2026-12-14 11:54:18	AddOrReplaceReadGroups	Processed    10,000,000 records.  Elapsed time: 00:01:23s.  Time for last 1,000,000:    8s.  Last read position: XII:334,547
+INFO	2026-12-14 11:54:26	AddOrReplaceReadGroups	Processed    11,000,000 records.  Elapsed time: 00:01:31s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:54:35	AddOrReplaceReadGroups	Processed    12,000,000 records.  Elapsed time: 00:01:39s.  Time for last 1,000,000:    8s.  Last read position: JH711475:98
+INFO	2026-12-14 11:54:43	AddOrReplaceReadGroups	Processed    13,000,000 records.  Elapsed time: 00:01:47s.  Time for last 1,000,000:    8s.  Last read position: XIV:721,937
+INFO	2026-12-14 11:54:51	AddOrReplaceReadGroups	Processed    14,000,000 records.  Elapsed time: 00:01:56s.  Time for last 1,000,000:    8s.  Last read position: XII:100,825
+INFO	2026-12-14 11:54:59	AddOrReplaceReadGroups	Processed    15,000,000 records.  Elapsed time: 00:02:04s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:55:07	AddOrReplaceReadGroups	Processed    16,000,000 records.  Elapsed time: 00:02:12s.  Time for last 1,000,000:    8s.  Last read position: VII:681,450
+INFO	2026-12-14 11:55:15	AddOrReplaceReadGroups	Processed    17,000,000 records.  Elapsed time: 00:02:20s.  Time for last 1,000,000:    8s.  Last read position: XII:738,207
+INFO	2026-12-14 11:55:23	AddOrReplaceReadGroups	Processed    18,000,000 records.  Elapsed time: 00:02:28s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:55:31	AddOrReplaceReadGroups	Processed    19,000,000 records.  Elapsed time: 00:02:36s.  Time for last 1,000,000:    7s.  Last read position: IV:1,421,260
+INFO	2026-12-14 11:55:39	AddOrReplaceReadGroups	Processed    20,000,000 records.  Elapsed time: 00:02:44s.  Time for last 1,000,000:    7s.  Last read position: JH711435:270
+INFO	2026-12-14 11:55:47	AddOrReplaceReadGroups	Processed    21,000,000 records.  Elapsed time: 00:02:51s.  Time for last 1,000,000:    7s.  Last read position: XIII:509,106
+INFO	2026-12-14 11:55:55	AddOrReplaceReadGroups	Processed    22,000,000 records.  Elapsed time: 00:02:59s.  Time for last 1,000,000:    8s.  Last read position: JH711431:1
+INFO	2026-12-14 11:56:03	AddOrReplaceReadGroups	Processed    23,000,000 records.  Elapsed time: 00:03:08s.  Time for last 1,000,000:    8s.  Last read position: IX:371,258
+INFO	2026-12-14 11:56:11	AddOrReplaceReadGroups	Processed    24,000,000 records.  Elapsed time: 00:03:16s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:56:19	AddOrReplaceReadGroups	Processed    25,000,000 records.  Elapsed time: 00:03:24s.  Time for last 1,000,000:    8s.  Last read position: */*
+INFO	2026-12-14 11:56:27	AddOrReplaceReadGroups	Processed    26,000,000 records.  Elapsed time: 00:03:32s.  Time for last 1,000,000:    8s.  Last read position: IV:182,605
+INFO	2026-12-14 11:56:35	AddOrReplaceReadGroups	Processed    27,000,000 records.  Elapsed time: 00:03:40s.  Time for last 1,000,000:    8s.  Last read position: XI:616,262
+INFO	2026-12-14 11:56:44	AddOrReplaceReadGroups	Processed    28,000,000 records.  Elapsed time: 00:03:48s.  Time for last 1,000,000:    8s.  Last read position: XII:1,013,109
+INFO	2026-12-14 11:56:52	AddOrReplaceReadGroups	Processed    29,000,000 records.  Elapsed time: 00:03:56s.  Time for last 1,000,000:    8s.  Last read position: XIII:838,437
+[Mon Dec 14 11:56:55 GMT 2026] picard.sam.AddOrReplaceReadGroups done. Elapsed time: 4.00 minutes.
+Runtime.totalMemory()=1512570880
+[Mon Dec 14 11:56:55 GMT 2026] picard.sam.SortSam INPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.rg.bam OUTPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.sorted.bam SORT_ORDER=coordinate TMP_DIR=[/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/tmp]    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false
+[Mon Dec 14 11:56:55 GMT 2026] Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux 6.12.0-264.22.1.el10_3.x86_64 amd64; OpenJDK 64-Bit Server VM 1.8.0_514-b01; Picard version: 1.129(b508b2885562a4e932d3a3a60b8ea283b7ec78e2_1424706677) IntelDeflater
+INFO	2026-12-14 11:57:17	SortSam	Read    10,000,000 records.  Elapsed time: 00:00:21s.  Time for last 10,000,000:   21s.  Last read position: XII:334,547
+INFO	2026-12-14 11:57:38	SortSam	Read    20,000,000 records.  Elapsed time: 00:00:42s.  Time for last 10,000,000:   20s.  Last read position: JH711435:270
+INFO	2026-12-14 11:59:02	SortSam	Finished reading inputs, merging and writing to output now.
+INFO	2026-12-14 11:59:44	SortSam	Wrote    10,000,000 records from a sorting collection.  Elapsed time: 00:02:49s.  Time for last 10,000,000:   42s.  Last read position: VIII:403,257
+INFO	2026-12-14 12:00:26	SortSam	Wrote    20,000,000 records from a sorting collection.  Elapsed time: 00:03:31s.  Time for last 10,000,000:   41s.  Last read position: XVI:223,042
+[Mon Dec 14 12:01:07 GMT 2026] picard.sam.SortSam done. Elapsed time: 4.19 minutes.
+Runtime.totalMemory()=4018143232
+[Mon Dec 14 12:01:07 GMT 2026] picard.sam.ReorderSam INPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.sorted.bam OUTPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.reordered.bam REFERENCE=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/reference/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa TMP_DIR=[/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/tmp]    ALLOW_INCOMPLETE_DICT_CONCORDANCE=false ALLOW_CONTIG_LENGTH_DISCORDANCE=false VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false
+[Mon Dec 14 12:01:07 GMT 2026] Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux 6.12.0-264.22.1.el10_3.x86_64 amd64; OpenJDK 64-Bit Server VM 1.8.0_514-b01; Picard version: 1.129(b508b2885562a4e932d3a3a60b8ea283b7ec78e2_1424706677) IntelDeflater
+INFO	2026-12-14 12:01:07	ReorderSam	SAM/BAM file
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nI223219
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nII806679
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIII318651
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIV1524084
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIX431484
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nV568439
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVI266217
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVII1077823
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVIII550888
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nX727859
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXI665806
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXII1051674
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXIII918791
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXIV777620
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXV1084430
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXVI953219
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114535901
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114803534
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114513037
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114382776
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114752519
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114442346
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114402290
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114522227
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114321979
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114421855
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114561844
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114451714
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114551378
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114271319
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114661253
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711463915
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711467771
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711449749
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711465746
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711479722
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711473709
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711469640
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711441625
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711478598
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711430538
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711460537
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711435526
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711448511
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711459474
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711476410
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711472391
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711431373
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711470361
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711437356
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711433342
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711434328
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711439306
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711468301
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711446300
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711477291
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711429290
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711457280
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711454257
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711443255
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711450255
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711464244
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711436243
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711462240
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711471238
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711447228
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711474216
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711458215
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711428214
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711461209
+INFO	2026-12-14 12:01:07	ReorderSam	Reference
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nI223219
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nII806679
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIII318651
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIV1524084
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nIX431484
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nV568439
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVI266217
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVII1077823
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nVIII550888
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nX727859
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXI665806
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXII1051674
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXIII918791
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXIV777620
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXV1084430
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nXVI953219
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114535901
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114803534
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114513037
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114382776
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114752519
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114442346
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114402290
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114522227
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114321979
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114421855
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114561844
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114451714
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114551378
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114271319
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH7114661253
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711463915
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711467771
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711449749
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711465746
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711479722
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711473709
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711469640
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711441625
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711478598
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711430538
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711460537
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711435526
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711448511
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711459474
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711476410
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711472391
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711431373
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711470361
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711437356
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711433342
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711434328
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711439306
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711468301
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711446300
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711477291
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711429290
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711457280
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711454257
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711443255
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711450255
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711464244
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711436243
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711462240
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711471238
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711447228
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711474216
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711458215
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711428214
+INFO	2026-12-14 12:01:07	ReorderSam	  SN=%s LN=%d%nJH711461209
+INFO	2026-12-14 12:01:07	ReorderSam	Reordering SAM/BAM file:
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig I [index=0] to => ref contig I [index=0]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig II [index=1] to => ref contig II [index=1]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig III [index=2] to => ref contig III [index=2]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig IV [index=3] to => ref contig IV [index=3]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig IX [index=4] to => ref contig IX [index=4]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig V [index=5] to => ref contig V [index=5]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig VI [index=6] to => ref contig VI [index=6]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig VII [index=7] to => ref contig VII [index=7]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig VIII [index=8] to => ref contig VIII [index=8]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig X [index=9] to => ref contig X [index=9]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XI [index=10] to => ref contig XI [index=10]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XII [index=11] to => ref contig XII [index=11]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XIII [index=12] to => ref contig XIII [index=12]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XIV [index=13] to => ref contig XIV [index=13]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XV [index=14] to => ref contig XV [index=14]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig XVI [index=15] to => ref contig XVI [index=15]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711453 [index=16] to => ref contig JH711453 [index=16]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711480 [index=17] to => ref contig JH711480 [index=17]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711451 [index=18] to => ref contig JH711451 [index=18]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711438 [index=19] to => ref contig JH711438 [index=19]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711475 [index=20] to => ref contig JH711475 [index=20]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711444 [index=21] to => ref contig JH711444 [index=21]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711440 [index=22] to => ref contig JH711440 [index=22]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711452 [index=23] to => ref contig JH711452 [index=23]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711432 [index=24] to => ref contig JH711432 [index=24]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711442 [index=25] to => ref contig JH711442 [index=25]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711456 [index=26] to => ref contig JH711456 [index=26]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711445 [index=27] to => ref contig JH711445 [index=27]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711455 [index=28] to => ref contig JH711455 [index=28]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711427 [index=29] to => ref contig JH711427 [index=29]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711466 [index=30] to => ref contig JH711466 [index=30]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711463 [index=31] to => ref contig JH711463 [index=31]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711467 [index=32] to => ref contig JH711467 [index=32]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711449 [index=33] to => ref contig JH711449 [index=33]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711465 [index=34] to => ref contig JH711465 [index=34]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711479 [index=35] to => ref contig JH711479 [index=35]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711473 [index=36] to => ref contig JH711473 [index=36]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711469 [index=37] to => ref contig JH711469 [index=37]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711441 [index=38] to => ref contig JH711441 [index=38]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711478 [index=39] to => ref contig JH711478 [index=39]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711430 [index=40] to => ref contig JH711430 [index=40]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711460 [index=41] to => ref contig JH711460 [index=41]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711435 [index=42] to => ref contig JH711435 [index=42]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711448 [index=43] to => ref contig JH711448 [index=43]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711459 [index=44] to => ref contig JH711459 [index=44]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711476 [index=45] to => ref contig JH711476 [index=45]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711472 [index=46] to => ref contig JH711472 [index=46]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711431 [index=47] to => ref contig JH711431 [index=47]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711470 [index=48] to => ref contig JH711470 [index=48]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711437 [index=49] to => ref contig JH711437 [index=49]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711433 [index=50] to => ref contig JH711433 [index=50]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711434 [index=51] to => ref contig JH711434 [index=51]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711439 [index=52] to => ref contig JH711439 [index=52]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711468 [index=53] to => ref contig JH711468 [index=53]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711446 [index=54] to => ref contig JH711446 [index=54]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711477 [index=55] to => ref contig JH711477 [index=55]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711429 [index=56] to => ref contig JH711429 [index=56]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711457 [index=57] to => ref contig JH711457 [index=57]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711454 [index=58] to => ref contig JH711454 [index=58]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711443 [index=59] to => ref contig JH711443 [index=59]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711450 [index=60] to => ref contig JH711450 [index=60]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711464 [index=61] to => ref contig JH711464 [index=61]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711436 [index=62] to => ref contig JH711436 [index=62]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711462 [index=63] to => ref contig JH711462 [index=63]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711471 [index=64] to => ref contig JH711471 [index=64]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711447 [index=65] to => ref contig JH711447 [index=65]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711474 [index=66] to => ref contig JH711474 [index=66]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711458 [index=67] to => ref contig JH711458 [index=67]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711428 [index=68] to => ref contig JH711428 [index=68]
+
+INFO	2026-12-14 12:01:07	ReorderSam	  Reordering read contig JH711461 [index=69] to => ref contig JH711461 [index=69]
+
+INFO	2026-12-14 12:01:07	ReorderSam	Writing reads...
+INFO	2026-12-14 12:01:07	ReorderSam	  Processing All reads
+INFO	2026-12-14 12:03:15	ReorderSam	Wrote 29358258 reads
+[Mon Dec 14 12:05:15 GMT 2026] picard.sam.ReorderSam done. Elapsed time: 4.14 minutes.
+Runtime.totalMemory()=3851943936
+[Mon Dec 14 12:05:16 GMT 2026] picard.sam.markduplicates.MarkDuplicates INPUT=[/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.reordered.bam] OUTPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bam METRICS_FILE=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dup_metrics.txt TMP_DIR=[/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/tmp]    MAX_SEQUENCES_FOR_DISK_READ_ENDS_MAP=50000 MAX_FILE_HANDLES_FOR_READ_ENDS_MAP=8000 SORTING_COLLECTION_SIZE_RATIO=0.25 PROGRAM_RECORD_ID=MarkDuplicates PROGRAM_GROUP_NAME=MarkDuplicates REMOVE_DUPLICATES=false ASSUME_SORTED=false DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES READ_NAME_REGEX=[a-zA-Z0-9]+:[0-9]:([0-9]+):([0-9]+):([0-9]+).* OPTICAL_DUPLICATE_PIXEL_DISTANCE=100 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false
+[Mon Dec 14 12:05:16 GMT 2026] Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux 6.12.0-264.22.1.el10_3.x86_64 amd64; OpenJDK 64-Bit Server VM 1.8.0_514-b01; Picard version: 1.129(b508b2885562a4e932d3a3a60b8ea283b7ec78e2_1424706677) IntelDeflater
+INFO	2026-12-14 12:05:16	MarkDuplicates	Start of doWork freeMemory: 2046353232; totalMemory: 2058354688; maxMemory: 7635730432
+INFO	2026-12-14 12:05:16	MarkDuplicates	Reading input file and constructing read end information.
+INFO	2026-12-14 12:05:16	MarkDuplicates	Will retain up to 29368193 data points before spilling to disk.
+WARNING	2026-12-14 12:05:16	AbstractOpticalDuplicateFinderCommandLineProgram	Default READ_NAME_REGEX '[a-zA-Z0-9]+:[0-9]:([0-9]+):([0-9]+):([0-9]+).*' did not match read name 'ERR5533591.10105232'.  You may need to specify a READ_NAME_REGEX in order to correctly identify optical duplicates.  Note that this message will not be emitted again even if other read names do not match the regex.
+INFO	2026-12-14 12:05:18	MarkDuplicates	Read     1,000,000 records.  Elapsed time: 00:00:02s.  Time for last 1,000,000:    2s.  Last read position: II:387,899
+INFO	2026-12-14 12:05:18	MarkDuplicates	Tracking 16797 as yet unmatched pairs. 280 records in RAM.
+INFO	2026-12-14 12:05:20	MarkDuplicates	Read     2,000,000 records.  Elapsed time: 00:00:04s.  Time for last 1,000,000:    1s.  Last read position: III:156,161
+INFO	2026-12-14 12:05:20	MarkDuplicates	Tracking 29253 as yet unmatched pairs. 392 records in RAM.
+INFO	2026-12-14 12:05:22	MarkDuplicates	Read     3,000,000 records.  Elapsed time: 00:00:06s.  Time for last 1,000,000:    1s.  Last read position: IV:336,609
+INFO	2026-12-14 12:05:22	MarkDuplicates	Tracking 37281 as yet unmatched pairs. 2291 records in RAM.
+INFO	2026-12-14 12:05:24	MarkDuplicates	Read     4,000,000 records.  Elapsed time: 00:00:08s.  Time for last 1,000,000:    1s.  Last read position: IV:1,000,329
+INFO	2026-12-14 12:05:24	MarkDuplicates	Tracking 47011 as yet unmatched pairs. 1314 records in RAM.
+INFO	2026-12-14 12:05:26	MarkDuplicates	Read     5,000,000 records.  Elapsed time: 00:00:10s.  Time for last 1,000,000:    1s.  Last read position: IX:68,181
+INFO	2026-12-14 12:05:26	MarkDuplicates	Tracking 52907 as yet unmatched pairs. 1016 records in RAM.
+INFO	2026-12-14 12:05:28	MarkDuplicates	Read     6,000,000 records.  Elapsed time: 00:00:12s.  Time for last 1,000,000:    2s.  Last read position: V:173,413
+INFO	2026-12-14 12:05:28	MarkDuplicates	Tracking 60017 as yet unmatched pairs. 3603 records in RAM.
+INFO	2026-12-14 12:05:30	MarkDuplicates	Read     7,000,000 records.  Elapsed time: 00:00:14s.  Time for last 1,000,000:    1s.  Last read position: VI:139,543
+INFO	2026-12-14 12:05:30	MarkDuplicates	Tracking 71945 as yet unmatched pairs. 1901 records in RAM.
+INFO	2026-12-14 12:05:32	MarkDuplicates	Read     8,000,000 records.  Elapsed time: 00:00:16s.  Time for last 1,000,000:    2s.  Last read position: VII:404,694
+INFO	2026-12-14 12:05:32	MarkDuplicates	Tracking 75110 as yet unmatched pairs. 8373 records in RAM.
+INFO	2026-12-14 12:05:34	MarkDuplicates	Read     9,000,000 records.  Elapsed time: 00:00:17s.  Time for last 1,000,000:    1s.  Last read position: VII:942,053
+INFO	2026-12-14 12:05:34	MarkDuplicates	Tracking 89457 as yet unmatched pairs. 817 records in RAM.
+INFO	2026-12-14 12:05:36	MarkDuplicates	Read    10,000,000 records.  Elapsed time: 00:00:19s.  Time for last 1,000,000:    1s.  Last read position: VIII:403,257
+INFO	2026-12-14 12:05:36	MarkDuplicates	Tracking 90416 as yet unmatched pairs. 2270 records in RAM.
+INFO	2026-12-14 12:05:38	MarkDuplicates	Read    11,000,000 records.  Elapsed time: 00:00:21s.  Time for last 1,000,000:    1s.  Last read position: X:399,200
+INFO	2026-12-14 12:05:38	MarkDuplicates	Tracking 91304 as yet unmatched pairs. 2616 records in RAM.
+INFO	2026-12-14 12:05:41	MarkDuplicates	Read    12,000,000 records.  Elapsed time: 00:00:25s.  Time for last 1,000,000:    3s.  Last read position: XI:215,888
+INFO	2026-12-14 12:05:41	MarkDuplicates	Tracking 93262 as yet unmatched pairs. 9932 records in RAM.
+INFO	2026-12-14 12:05:43	MarkDuplicates	Read    13,000,000 records.  Elapsed time: 00:00:27s.  Time for last 1,000,000:    1s.  Last read position: XII:95,865
+INFO	2026-12-14 12:05:43	MarkDuplicates	Tracking 86037 as yet unmatched pairs. 14811 records in RAM.
+INFO	2026-12-14 12:05:45	MarkDuplicates	Read    14,000,000 records.  Elapsed time: 00:00:29s.  Time for last 1,000,000:    1s.  Last read position: XII:661,811
+INFO	2026-12-14 12:05:45	MarkDuplicates	Tracking 85020 as yet unmatched pairs. 8114 records in RAM.
+INFO	2026-12-14 12:05:47	MarkDuplicates	Read    15,000,000 records.  Elapsed time: 00:00:31s.  Time for last 1,000,000:    2s.  Last read position: XIII:113,113
+INFO	2026-12-14 12:05:47	MarkDuplicates	Tracking 86276 as yet unmatched pairs. 14263 records in RAM.
+INFO	2026-12-14 12:05:49	MarkDuplicates	Read    16,000,000 records.  Elapsed time: 00:00:33s.  Time for last 1,000,000:    1s.  Last read position: XIII:711,755
+INFO	2026-12-14 12:05:49	MarkDuplicates	Tracking 79471 as yet unmatched pairs. 1079 records in RAM.
+INFO	2026-12-14 12:05:51	MarkDuplicates	Read    17,000,000 records.  Elapsed time: 00:00:34s.  Time for last 1,000,000:    1s.  Last read position: XIV:378,940
+INFO	2026-12-14 12:05:51	MarkDuplicates	Tracking 78003 as yet unmatched pairs. 5377 records in RAM.
+INFO	2026-12-14 12:05:53	MarkDuplicates	Read    18,000,000 records.  Elapsed time: 00:00:36s.  Time for last 1,000,000:    2s.  Last read position: XV:195,599
+INFO	2026-12-14 12:05:53	MarkDuplicates	Tracking 72694 as yet unmatched pairs. 9718 records in RAM.
+INFO	2026-12-14 12:05:55	MarkDuplicates	Read    19,000,000 records.  Elapsed time: 00:00:38s.  Time for last 1,000,000:    1s.  Last read position: XV:842,738
+INFO	2026-12-14 12:05:55	MarkDuplicates	Tracking 67612 as yet unmatched pairs. 3172 records in RAM.
+INFO	2026-12-14 12:05:57	MarkDuplicates	Read    20,000,000 records.  Elapsed time: 00:00:40s.  Time for last 1,000,000:    2s.  Last read position: XVI:223,042
+INFO	2026-12-14 12:05:57	MarkDuplicates	Tracking 59142 as yet unmatched pairs. 8804 records in RAM.
+INFO	2026-12-14 12:05:59	MarkDuplicates	Read    21,000,000 records.  Elapsed time: 00:00:42s.  Time for last 1,000,000:    1s.  Last read position: XVI:829,696
+INFO	2026-12-14 12:05:59	MarkDuplicates	Tracking 55445 as yet unmatched pairs. 4187 records in RAM.
+INFO	2026-12-14 12:06:03	MarkDuplicates	Read    22,000,000 records.  Elapsed time: 00:00:47s.  Time for last 1,000,000:    4s.  Last read position: JH711475:1,360
+INFO	2026-12-14 12:06:03	MarkDuplicates	Tracking 86979 as yet unmatched pairs. 18821 records in RAM.
+INFO	2026-12-14 12:06:05	MarkDuplicates	Read    23,000,000 records.  Elapsed time: 00:00:49s.  Time for last 1,000,000:    1s.  Last read position: JH711456:1,575
+INFO	2026-12-14 12:06:05	MarkDuplicates	Tracking 123393 as yet unmatched pairs. 16454 records in RAM.
+INFO	2026-12-14 12:06:08	MarkDuplicates	Read    24,000,000 records.  Elapsed time: 00:00:51s.  Time for last 1,000,000:    2s.  Last read position: JH711430:445
+INFO	2026-12-14 12:06:08	MarkDuplicates	Tracking 90017 as yet unmatched pairs. 1397 records in RAM.
+INFO	2026-12-14 12:06:10	MarkDuplicates	Read 24707008 records. 0 pairs never matched.
+INFO	2026-12-14 12:06:12	MarkDuplicates	After buildSortedReadEndLists freeMemory: 3473089368; totalMemory: 6068633600; maxMemory: 7635730432
+INFO	2026-12-14 12:06:12	MarkDuplicates	Will retain up to 238616576 duplicate indices before spilling to disk.
+INFO	2026-12-14 12:06:12	MarkDuplicates	Traversing read pair information and detecting duplicates.
+INFO	2026-12-14 12:06:14	MarkDuplicates	Traversing fragment information and detecting duplicates.
+INFO	2026-12-14 12:06:15	MarkDuplicates	Sorting list of duplicate records.
+INFO	2026-12-14 12:06:16	MarkDuplicates	After generateDuplicateIndexes freeMemory: 5822887752; totalMemory: 7782006784; maxMemory: 7782006784
+INFO	2026-12-14 12:06:16	MarkDuplicates	Marking 2296529 records as duplicates.
+INFO	2026-12-14 12:06:16	MarkDuplicates	Found 0 optical duplicate clusters.
+INFO	2026-12-14 12:07:15	MarkDuplicates	Written    10,000,000 records.  Elapsed time: 00:00:59s.  Time for last 10,000,000:   59s.  Last read position: VIII:403,257
+INFO	2026-12-14 12:08:16	MarkDuplicates	Written    20,000,000 records.  Elapsed time: 00:02:00s.  Time for last 10,000,000:   60s.  Last read position: XVI:223,042
+INFO	2026-12-14 12:09:16	MarkDuplicates	Before output close freeMemory: 7819805648; totalMemory: 7872708608; maxMemory: 7872708608
+INFO	2026-12-14 12:09:16	MarkDuplicates	After output close freeMemory: 7892680728; totalMemory: 7945584640; maxMemory: 7945584640
+[Mon Dec 14 12:09:16 GMT 2026] picard.sam.markduplicates.MarkDuplicates done. Elapsed time: 4.01 minutes.
+Runtime.totalMemory()=7945584640
+[Mon Dec 14 12:09:16 GMT 2026] picard.sam.BuildBamIndex INPUT=/scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bam    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false
+[Mon Dec 14 12:09:16 GMT 2026] Executing as k21041299@arc-hpc-comp258.create.kcl.ac.uk on Linux 6.12.0-264.22.1.el10_3.x86_64 amd64; OpenJDK 64-Bit Server VM 1.8.0_514-b01; Picard version: 1.129(b508b2885562a4e932d3a3a60b8ea283b7ec78e2_1424706677) IntelDeflater
+INFO	2026-12-14 12:09:47	BuildBamIndex	Successfully wrote bam index file /scratch/grp/msc_appbio/cloud_computing_group_4/Genome_sequencing_data/bam/ERR5533591.dedup.bai
+[Mon Dec 14 12:09:47 GMT 2026] picard.sam.BuildBamIndex done. Elapsed time: 0.51 minutes.
+Runtime.totalMemory()=1512570880

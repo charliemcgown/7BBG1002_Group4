@@ -117,15 +117,6 @@ The scripts write their results to these directories:
 - `job_files/` — Slurm output and error logs
 - `sample_sheet.csv` and `sample_sheet_lineage.csv` — original and lineage sample sheets
 
-## Notes and limitations
-
-- Strain assignments are inferred from gene coverage and shared mutations, not from author metadata. ERR5533562 as the Producer_Fz hypermutator is probable, and ERR5533591 is not identified.
-- Using ERR5533566 as the non-evolved reference follows the paper's Methods but is not confirmed by the authors.
-- The MiSeq (561 to 565) and HiSeq (566 to 591) runs form two sequencing batches, and the reference is a HiSeq sample, so platform and depth are confounded with the comparison.
-- Some protein positions differ from the paper's Fig EV4B by a few residues, which fits the possible assembly and annotation difference.
-- The Delly somatic filter returned no records. The result is reported as "no SVs passed Delly's somatic filter"; step 11 gives the direct comparison.
-- Mapping rates range from 74.0% to 99.6% across runs, so up to about a quarter of reads do not map in some of them. The reference has no mitochondrial or 2-micron contig, so mitochondrial reads cannot map, but the unmapped read count has not been checked.
-
 ## References
 
 - Pereira et al. (2021), [Model-guided development of an evolutionarily stable yeast chassis](https://doi.org/10.15252/msb.202110253).

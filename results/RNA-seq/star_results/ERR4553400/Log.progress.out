@@ -1,0 +1,8 @@
+           Time    Speed        Read     Read   Mapped   Mapped   Mapped   Mapped Unmapped Unmapped Unmapped Unmapped
+                    M/hr      number   length   unique   length   MMrate    multi   multi+       MM    short    other
+Dec 08 23:00:26    340.3     5671279       84    95.7%     84.2     0.3%     1.7%     0.0%     0.0%     2.6%     0.0%
+Dec 08 23:01:27    345.5    11613752       84    95.7%     84.2     0.2%     1.7%     0.0%     0.0%     2.6%     0.0%
+Dec 08 23:02:27    351.3    17662396       84    95.7%     84.2     0.2%     1.7%     0.0%     0.0%     2.6%     0.0%
+Dec 08 23:03:27    352.0    23564088       84    95.7%     84.2     0.3%     1.7%     0.0%     0.0%     2.6%     0.0%
+Dec 08 23:04:27    350.7    29318264       84    95.7%     84.2     0.3%     1.7%     0.0%     0.0%     2.6%     0.0%
+ALL DONE!

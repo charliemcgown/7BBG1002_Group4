@@ -1,0 +1,20 @@
+#!/bin/bash
+set -euo pipefail
+
+remote="k25131873@hpc.create.kcl.ac.uk:/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq_data/star_results"
+local_dir="/d/applied bioinformatics/7BBG1002 Applied Bioinformatics and Cloud Computing/Coursework/results/star_results"
+
+for number in $(seq 4553381 4553400)
+do
+    sample="ERR$number"
+    mkdir -p "$local_dir/$sample"
+
+    scp -i "$HOME/.ssh/create_msc" \
+        "$remote/$sample/Log.final.out" \
+        "$remote/$sample/Log.out" \
+        "$remote/$sample/Log.progress.out" \
+        "$remote/$sample/SJ.out.tab" \
+        "$local_dir/$sample/"
+
+    echo "$sample downloaded."
+done

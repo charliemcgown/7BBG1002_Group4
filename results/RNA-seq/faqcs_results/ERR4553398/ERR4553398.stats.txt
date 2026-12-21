@@ -1,0 +1,20 @@
+Before Trimming
+Reads #: 31039987
+Total bases: 2621132551
+Reads Length: 84.44
+
+After Trimming
+Reads #: 31039827 (100.00 %)
+Total bases: 2621025679 (100.00 %)
+Mean Reads Length: 84.44
+
+Discarded reads #: 160 (0.00 %)
+Trimmed bases: 106872 (0.00 %)
+  Reads Filtered by length cutoff (30 bp): 159 (0.00 %)
+  Bases Filtered by length cutoff: 4261 (0.00 %)
+  Reads Filtered by continuous base "N" (3): 0 (0.00 %)
+  Bases Filtered by continuous base "N": 0 (0.00 %)
+  Reads Filtered by low complexity ratio (0.9): 1 (0.00 %)
+  Bases Filtered by low complexity ratio: 51 (0.00 %)
+  Reads Trimmed by quality (20.0): 62984 (0.20 %)
+  Bases Trimmed by quality: 102560 (0.00 %)

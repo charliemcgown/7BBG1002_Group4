@@ -439,10 +439,10 @@ for (i in seq_along(other_components)) {
 }
 # Place isolated nodes in a separate row below the connected network.
 connected_rows <- setdiff(seq_len(nrow(layout_xy)), isolated_rows)
-isolated_y <- min(layout_xy$y[connected_rows]) - 300
+isolated_y <- min(layout_xy$y[connected_rows]) - 500
 
 layout_xy$x[isolated_rows] <- min(layout_xy$x[connected_rows]) +
-  (seq_along(isolated_rows) - 1) * 300
+  (seq_along(isolated_rows) - 1) * 500
 layout_xy$y[isolated_rows] <- isolated_y
 # Remove the temporary component labels before using the final layout coordinates.
 layout_xy$component <- NULL
@@ -481,7 +481,7 @@ edge_evidence <- edge_evidence %>%
   group_by(node1_key, node2_key) %>%
   arrange(evidence, .by_group = TRUE) %>%
   mutate(
-    line_offset = (row_number() - (n() + 1) / 2) * 10
+    line_offset = (row_number() - (n() + 1) / 2) * 20
   ) %>%
   ungroup() %>%
   mutate(
@@ -522,7 +522,7 @@ geom_segment(
     yend = yend_plot,
     colour = evidence
   ),
-  linewidth = 0.3
+  linewidth = 0.5
 ) +
 scale_colour_manual(
   name = "STRING evidence",
@@ -541,13 +541,13 @@ scale_colour_manual(
   geom_point(
   data = nodes,
   aes(x = x, y = y, fill = group, shape = variant_class),
-  size = 10,
+  size = 30,
   colour = "black"
 )+
   geom_text(
   data = nodes,
   aes(x = x, y = y, label = gene),
-  size = 2.6,
+  size = 6,
   colour = "black"
 ) +
   # Use consistent colours for the enriched TFs and evolved strains
@@ -570,22 +570,22 @@ scale_colour_manual(
 guides(
   fill = guide_legend(
     title = "Strain",
-    override.aes = list(shape = 21)
+    override.aes = list(shape = 21, size = 10)
   ),
     shape = guide_legend(
     title = "Node type",
     override.aes = list(
       fill = "white",
-      size = 4.5
+      size = 10
     )
   ),
   colour = guide_legend(
     title = "STRING evidence",
     override.aes = list(
-      linewidth = 1.5,
+      linewidth = 5,
       alpha = 1
     ),
-    keywidth = grid::unit(0.9, "cm")
+    keywidth = grid::unit(1, "cm")
   )
 ) +
   # Use different shapes to distinguish TFs, SNVs, and indels
@@ -615,13 +615,14 @@ guides(
 )+
 theme_void() +
   theme(
-    legend.spacing.y = grid::unit(0.25, "cm"),
-    legend.key.height = grid::unit(0.4, "cm"),
-    legend.title = element_text(size = 11),
-    legend.text = element_text(size = 10),
+    legend.spacing.y = grid::unit(0.7, "cm"),
+    legend.key.height = grid::unit(1, "cm"),
+    legend.title = element_text(size = 25),
+    legend.text = element_text(size = 25),
     legend.position = "right",
     plot.title.position = "plot",
     plot.title = element_text(
+      size = 30,
       hjust = 0.5,
       margin = margin(b = 12)
     ),
@@ -639,8 +640,8 @@ theme_void() +
 ggsave(
   filename = "Figure5_RNA_WGS_network_approximation.pdf",
   plot = plot_network,
-  width = 20,
-  height = 12
+  width = 24,
+  height = 16
 )
 ```
 

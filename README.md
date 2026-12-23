@@ -19,7 +19,7 @@ The paper developed *Saccharomyces cerevisiae* CEN.PK113-7D chassis strains for 
 |---|---|---|---|
 | RNA-seq | ArrayExpress | E-MTAB-9499; ERR4553381–ERR4553400 (20 single-end samples) | Gene counts and differential expression |
 | WGS | ENA | PRJEB41109; 10 paired-end runs from ERR5533561 to ERR5533591 | SNV, indel, structural-variant, and coding-change analysis |
-| Proteomics | PRIDE | PXD020611 | Downloaded; not analysed |
+| Proteomics | PRIDE | PXD020611 | Not analysed |
 | Extracellular metabolomics | MetaboLights | MTBLS2007 | Not analysed |
 | Reference genome | Ensembl release 49 | *S. cerevisiae* CEN.PK113-7D, ASM26988v1 (GCA_000269885) | RNA-seq and WGS alignment/annotation |
 

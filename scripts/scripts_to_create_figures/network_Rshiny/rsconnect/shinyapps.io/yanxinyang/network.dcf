@@ -1,0 +1,13 @@
+name: network
+title: network
+username: yanxinyang
+account: yanxinyang
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18668544
+appGuid:
+bundleId: 12979033
+url: https://yanxinyang.shinyapps.io/network/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

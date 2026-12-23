@@ -1,0 +1,644 @@
+---
+title: "TF"
+output: html_document
+date: "2026-12-17"
+---
+## Library packages and read files
+```{r}
+#install.packages("ggrepel")
+library(readr)
+library(dplyr)
+library(ggplot2)
+library(igraph)
+library(ggrepel)
+
+F <- read_csv("../../RNA_analysis/fdrtool_results/E_Chassis_F_vs_parent.csv")
+
+Mz <- read_csv("../../RNA_analysis/fdrtool_results/E_Chassis_Mz_vs_parent.csv")
+
+Sz <- read_csv("../../RNA_analysis/fdrtool_results/E_Chassis_Sz_vs_parent.csv")
+```
+
+## Combine the evolved-versus-parental result tables
+```{r}
+# Combine the unfiltered result tables; the DEG FDR cutoff is applied in the TF enrichment loop below.
+results <- bind_rows(
+  E_Producer_F = F,
+  E_Producer_Mz = Mz,
+  E_Producer_Sz = Sz,
+  .id = "comparison"
+)
+```
+
+## Read the mapping between CEN.PK gene IDs and gene names
+```{r}
+# Load the CEN.PK gene ID to gene-name mapping and standardise names to uppercase.
+gene_names <- read_tsv(
+  "../../Genome_sequencing_data/annotation/gene_names.tsv",
+  col_names = c("gene_id", "gene_name")
+) %>%
+  mutate(gene_name = toupper(gene_name))
+```
+
+## Download the YEASTRACT regulatory-association file
+```{r}
+download.file(
+ url = "https://yeastract-plus.org/Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz",
+ destfile = "Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz",
+ mode = "wb",
+ method = "libcurl"
+)
+```
+
+## Read YEASTRACT regulatory associations
+```{r}
+# Read the YEASTRACT regulatory-association file
+regulations_file <- read_tsv("Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz")
+```
+
+## Keep direct TF-target associations from YEASTRACT
+```{r}
+# Keep curated direct TF-target associations for the approximate TF enrichment analysis
+regulations <- regulations_file %>%
+  filter(EvidenceCode == "Direct") %>%
+  transmute(
+    TF = toupper(TFgene),
+    target = toupper(TGgene)
+  ) %>%
+  distinct()
+```
+
+## Test TF-target enrichment in each DEG list
+```{r}
+# Test TF-target enrichment in each DEG list using the hypergeometric distribution
+tf_enrichment <- data.frame(
+  comparison = character(),
+  TF = character(),
+  overlap = integer(),
+  overlap_genes = character(),
+  pvalue = numeric()
+)
+
+for (comparison_name in unique(results$comparison)) {
+  # Define the tested background genes that have YEASTRACT target annotations
+  background <- results %>%
+    filter(comparison == comparison_name, !is.na(pvalue)) %>%
+    inner_join(gene_names, by = "gene_id") %>%
+    pull(gene_name) %>%
+    unique()
+
+  background <- intersect(background, regulations$target)
+  # Select DEGs using the fdrtool FDR < 0.1 threshold
+  degs <- results %>%
+    filter(
+      comparison == comparison_name,
+      !is.na(fdrtool_FDR),
+      fdrtool_FDR < 0.1
+    ) %>%
+    inner_join(gene_names, by = "gene_id") %>%
+    pull(gene_name) %>%
+    unique()
+
+  degs <- intersect(degs, background)
+
+  for (tf_name in unique(regulations$TF)) {
+    # Find this TF's annotated targets and their overlap with the DEG list
+    tf_targets <- unique(regulations$target[regulations$TF == tf_name])
+    targets_in_background <- intersect(tf_targets, background)
+    overlap_genes <- intersect(degs, tf_targets)
+    # Test whether the TF target overlap is larger than expected by chance
+    tf_enrichment <- bind_rows(
+      tf_enrichment,
+      data.frame(
+        comparison = comparison_name,
+        TF = tf_name,
+        overlap = length(overlap_genes),
+        overlap_genes = paste(overlap_genes, collapse = ", "),
+        pvalue = phyper(
+          length(overlap_genes) - 1,
+          length(targets_in_background),
+          length(background) - length(targets_in_background),
+          length(degs),
+          lower.tail = FALSE
+        )
+      )
+    )
+  }
+}
+```
+
+## Adjust TF enrichment p-values separately for each comparison
+```{r}
+tf_enrichment <- tf_enrichment %>%
+  group_by(comparison) %>%
+  mutate(FDR = p.adjust(pvalue, method = "BH")) %>%
+  ungroup()
+# Save the TF enrichment results as an intermediate checkpoint for inspection before plotting.
+write_csv(tf_enrichment, "TF_enrichment_results.csv")
+```
+
+## Select up to 10 enriched TFs for the network
+```{r}
+# For readability, show up to 13 unique TFs with FDR < 0.1, keeping each TF's lowest-FDR record.
+selected_tfs <- tf_enrichment %>%
+  filter(FDR < 0.1, overlap > 0) %>%
+  arrange(FDR) %>%
+  distinct(TF, .keep_all = TRUE) %>%
+  slice_head(n = 10)
+# Convert the selected TF names into network node records
+tf_nodes <- selected_tfs %>%
+  distinct(TF) %>%
+  rename(gene = TF) %>%
+  arrange(gene) %>%
+  mutate(
+    group = "Enriched TF"
+  )
+```
+
+## Read WGS variants and assign runs to evolved strains
+```{r}
+# Provisional run-to-strain mapping; verify these assignments against the sample metadata.
+run_map <- data.frame(
+  run = c(
+    "ERR5533581", "ERR5533583",
+    "ERR5533564", "ERR5533565",
+    "ERR5533584",
+    "ERR5533563"
+  ),
+  strain = c(
+    "E_Producer_F", "E_Producer_F",
+    "E_Producer_Sz", "E_Producer_Sz",
+    "E_Producer_Mz",
+    "E_Producer_FzG"
+  )
+)
+```
+
+## Read local SNV and indel calls
+```{r}
+# Read the locally generated summary of WGS variants in selected paper-related genes
+mutations <- read_tsv(
+  "../../Genome_sequencing_data/annotation/mutation_summary/paper_genes_any_variant.tsv"
+) %>%
+  inner_join(run_map, by = "run") %>%
+  mutate(gene = toupper(gene)) %>%
+  distinct(gene, strain, type, .keep_all = TRUE)
+```
+
+## Label mutation nodes by variant type
+```{r}
+# Combine variant types for each gene within each strain
+mutation_nodes <- mutations %>%
+  group_by(gene, strain) %>%
+  summarise(
+    variant_class = paste(sort(unique(type)), collapse = " + "),
+    .groups = "drop"
+  ) %>%
+  # Convert the variant labels to readable plot categories and set the node column
+  mutate(
+    variant_class = case_when(
+      variant_class == "indels" ~ "Indel",
+      variant_class == "snps" ~ "SNV"
+    ),
+    group = strain
+  ) %>%
+  # Order nodes by strain and gene, then assign vertical positions
+    arrange(strain, gene)
+```
+
+## Download STRING identifiers for enriched TFs and WGS genes
+```{r}
+# Combine the selected TFs and WGS variant genes for STRING ID mapping.
+candidate_genes <- unique(c(tf_nodes$gene, mutation_nodes$gene))
+
+download.file(
+  url = paste0(
+    "https://string-db.org/api/tsv/get_string_ids?identifiers=",
+   paste(candidate_genes, collapse = "%0d"),
+   "&species=4932&echo_query=1&caller_identity=RNAseq_Figure5"
+  ),
+  destfile = "STRING_gene_ids.tsv",
+  mode = "wb",
+  method = "libcurl"
+)
+```
+
+## Read the existing STRING identifiers
+```{r}
+# Read STRING protein identifiers previously downloaded for the candidate genes
+string_ids <- read_tsv(
+  "STRING_gene_ids.tsv"
+) %>%
+  mutate(queryItem = toupper(queryItem)) %>%
+  distinct(queryItem, .keep_all = TRUE)
+# Add STRING protein IDs to TF nodes and keep matched genes
+tf_nodes <- tf_nodes %>%
+  left_join(
+    string_ids %>% select(queryItem, stringId),
+    by = c("gene" = "queryItem")
+  ) %>%
+  filter(!is.na(stringId))
+# Add STRING protein IDs to WGS mutation nodes and keep matched genes
+mutation_nodes <- mutation_nodes %>%
+  left_join(
+    string_ids %>% select(queryItem, stringId),
+    by = c("gene" = "queryItem")
+  ) %>%
+  filter(!is.na(stringId))
+```
+
+## Download STRING interactions for the mapped proteins
+```{r}
+# The API query used yeast proteins (species 4932), a score threshold of 400, and the STRING IDs of the selected TF and WGS genes.
+download.file(
+  url = paste0(
+    "https://string-db.org/api/tsv/network?identifiers=",
+    paste(unique(c(tf_nodes$stringId, mutation_nodes$stringId)), collapse = "%0d"),
+    "&species=4932&required_score=400&add_nodes=0&caller_identity=RNAseq_Figure5"
+  ),
+  destfile = "STRING_network.tsv",
+  mode = "wb",
+  method = "libcurl"
+)
+```
+
+## Read the existing STRING network
+```{r}
+# Read the interaction network previously downloaded from the STRING API
+string_network <- read_tsv("STRING_network.tsv")
+```
+
+## Keep STRING edges between the visible network nodes
+```{r}
+# Combine enriched TF nodes and WGS variant nodes for STRING edge matching.
+network_nodes <- bind_rows(
+  tf_nodes %>%
+    transmute(
+      gene,
+      strain = NA_character_,
+      node_type = "TF",
+      stringId
+    ),
+  mutation_nodes %>%
+    transmute(
+      gene,
+      strain,
+      node_type = "Variant",
+      stringId
+    )
+)
+```
+
+## Match STRING edges in both endpoint orders.
+```{r}
+# Match STRING protein pairs to selected nodes in both endpoint orders because STRING may list either protein first.
+edges <- bind_rows(
+    # Match node1 to STRING endpoint A and node2 to endpoint B.
+  string_network %>%
+    inner_join(
+      network_nodes %>%
+        transmute(
+          node1 = gene, 
+          strain1 = strain, 
+          type1 = node_type, 
+          stringId
+          ),
+      by = c("stringId_A" = "stringId")
+    ) %>%
+    inner_join(
+      network_nodes %>%
+        transmute(
+          node2 = gene, 
+          strain2 = strain, 
+          type2 = node_type, 
+          stringId)
+      ,
+      by = c("stringId_B" = "stringId")
+    ) %>%
+    select(
+      node1, strain1, type1, 
+      node2, strain2, type2, 
+      ascore, escore, dscore, tscore, nscore, fscore, pscore),
+# Also match node1 to endpoint B and node2 to endpoint A.
+  string_network %>%
+    inner_join(
+      network_nodes %>%
+        transmute(
+          node1 = gene, 
+          strain1 = strain, 
+          type1 = node_type,
+          stringId
+          ),
+      by = c("stringId_B" = "stringId")
+    ) %>%
+    inner_join(
+      network_nodes %>%
+        transmute(
+          node2 = gene, 
+          strain2 = strain, 
+          type2 = node_type,
+          stringId
+          ),
+      by = c("stringId_A" = "stringId")
+    ) %>%
+    select(
+      node1, strain1, type1,
+      node2, strain2, type2, 
+      ascore, escore, dscore, tscore, nscore, fscore, pscore)
+) %>%
+  # Remove self-links and create keys that distinguish genes by strain and node type.
+  filter(node1 != node2) %>%
+  mutate(
+    node1_key = paste(node1, strain1, type1, sep = "|"),
+    node2_key = paste(node2, strain2, type2, sep = "|")
+  ) %>%
+  # Keep one endpoint order for each undirected interaction and remove duplicates.
+  filter(node1_key < node2_key) %>%
+  distinct(node1_key, node2_key, .keep_all = TRUE)
+```
+
+## Create one edge record for each STRING evidence channel present.
+```{r}
+# Create one record for each positive STRING evidence score so different evidence types can be drawn separately.
+edge_evidence <- bind_rows(
+  edges %>% filter(ascore > 0) %>% mutate(evidence = "Co-expression"),
+  edges %>% filter(escore > 0) %>% mutate(evidence = "Experiments"),
+  edges %>% filter(dscore > 0) %>% mutate(evidence = "Curated databases"),
+  edges %>% filter(tscore > 0) %>% mutate(evidence = "Text mining"),
+  edges %>% filter(nscore > 0) %>% mutate(evidence = "Gene neighborhood"),
+  edges %>% filter(fscore > 0) %>% mutate(evidence = "Gene fusion"),
+  edges %>% filter(pscore > 0) %>% mutate(evidence = "Co-occurrence")
+) 
+```
+
+## Arrange nodes from the STRING interaction structure.
+```{r}
+# Set a seed so the graph layout is reproducible.
+set.seed(1)
+# Build an undirected graph from the STRING evidence edges and include all selected nodes.
+layout_graph <- graph_from_data_frame(
+  d = edge_evidence %>%
+    transmute(from = node1_key, to = node2_key) %>%
+    distinct(),
+  directed = FALSE,
+  vertices = network_nodes %>%
+    transmute(name = paste(gene, strain, node_type, sep = "|"))
+)
+# Calculate initial node positions using the graph structure.
+layout_xy <- layout_with_graphopt(
+  layout_graph,
+  niter = 1500,
+  charge = 0.2,
+  spring.length = 4,
+  spring.constant = 1
+)
+# Store the node keys with their x and y coordinates.
+layout_xy <- data.frame(
+  node_key = V(layout_graph)$name,
+  x = layout_xy[, 1],
+  y = layout_xy[, 2]
+)
+# Identify connected components so the main network and smaller groups can be positioned separately.
+layout_xy$component <- components(layout_graph)$membership
+# Find the largest connected component and its node rows.
+main_component <- which.max(tabulate(layout_xy$component))
+main_rows <- which(layout_xy$component == main_component)
+# Calculate the centre of the main component before expanding its layout.
+main_center_x <- mean(layout_xy$x[main_rows])
+main_center_y <- mean(layout_xy$y[main_rows])
+# Expand the main component around its centre to increase spacing between nodes.
+layout_xy$x[main_rows] <- main_center_x +
+  2.8 * (layout_xy$x[main_rows] - main_center_x)
+layout_xy$y[main_rows] <- main_center_y +
+  2.8 * (layout_xy$y[main_rows] - main_center_y)
+# Record the rightmost and topmost positions of the expanded main component.
+main_right <- max(layout_xy$x[main_rows])
+main_top <- max(layout_xy$y[main_rows])
+# Identify nodes with no STRING evidence edges so they can be placed separately.
+isolated_rows <- which(degree(layout_graph) == 0)
+isolated_components <- unique(layout_xy$component[isolated_rows])
+# Select smaller connected components, excluding the main component and isolated nodes.
+other_components <- setdiff(
+  unique(layout_xy$component),
+  c(main_component, isolated_components)
+)
+# Move each smaller connected component into a separate position beside the main network.
+for (i in seq_along(other_components)) {
+  component_rows <- which(layout_xy$component == other_components[i])
+  component_center_x <- mean(layout_xy$x[component_rows])
+  component_center_y <- mean(layout_xy$y[component_rows])
+
+  target_x <- main_right + 0.9 + ((i - 1) %% 2) * 3.2
+  target_y <- main_top - floor((i - 1) / 2) * 3.2
+
+  layout_xy$x[component_rows] <- target_x +
+    3.0 * (layout_xy$x[component_rows] - component_center_x)
+  layout_xy$y[component_rows] <- target_y +
+    3.0 * (layout_xy$y[component_rows] - component_center_y)
+}
+# Place isolated nodes in a separate row below the connected network.
+connected_rows <- setdiff(seq_len(nrow(layout_xy)), isolated_rows)
+isolated_y <- min(layout_xy$y[connected_rows]) - 500
+
+layout_xy$x[isolated_rows] <- min(layout_xy$x[connected_rows]) +
+  (seq_along(isolated_rows) - 1) * 500
+layout_xy$y[isolated_rows] <- isolated_y
+# Remove the temporary component labels before using the final layout coordinates.
+layout_xy$component <- NULL
+```
+
+## Assign layout coordinates to TF and variant nodes
+```{r}
+# Copy the final graph layout coordinates back to the TF and WGS variant node tables.
+tf_nodes <- tf_nodes %>%
+  mutate(
+    node_key = paste(gene, NA_character_, "TF", sep = "|"),
+    x = layout_xy$x[match(node_key, layout_xy$node_key)],
+    y = layout_xy$y[match(node_key, layout_xy$node_key)]
+  ) %>%
+  select(-node_key)
+# Assign each WGS variant node its final x and y coordinates from the STRING network layout.
+mutation_nodes <- mutation_nodes %>%
+  mutate(
+    node_key = paste(gene, strain, "Variant", sep = "|"),
+    x = layout_xy$x[match(node_key, layout_xy$node_key)],
+    y = layout_xy$y[match(node_key, layout_xy$node_key)]
+  ) %>%
+  select(-node_key)
+```
+
+## Offset STRING evidence lines for plotting
+```{r}
+# Offset evidence lines perpendicular to each node pair so multiple STRING channels can be seen separately.
+edge_evidence <- edge_evidence %>%
+  mutate(
+    x = layout_xy$x[match(node1_key, layout_xy$node_key)],
+    y = layout_xy$y[match(node1_key, layout_xy$node_key)],
+    xend = layout_xy$x[match(node2_key, layout_xy$node_key)],
+    yend = layout_xy$y[match(node2_key, layout_xy$node_key)]
+  ) %>%
+  group_by(node1_key, node2_key) %>%
+  arrange(evidence, .by_group = TRUE) %>%
+  mutate(
+    line_offset = (row_number() - (n() + 1) / 2) * 20
+  ) %>%
+  ungroup() %>%
+  mutate(
+    dx = xend - x,
+    dy = yend - y,
+    edge_length = sqrt(dx^2 + dy^2),
+    x_plot = x - dy / edge_length * line_offset,
+    y_plot = y + dx / edge_length * line_offset,
+    xend_plot = xend - dy / edge_length * line_offset,
+    yend_plot = yend + dx / edge_length * line_offset
+  )
+```
+
+## Combine TF and mutation records and set label positions.
+```{r}
+nodes <- bind_rows(
+  tf_nodes %>%
+    mutate(variant_class = "TF") %>%
+    select(gene, x, y, group, variant_class),
+
+  mutation_nodes %>%
+    select(gene, x, y, group, variant_class)
+) %>%
+  distinct()
+```
+
+## Draw the RNA-seq and WGS interaction network
+```{r}
+# Draw STRING evidence edges among the selected TF and WGS variant nodes.
+plot_network <- ggplot() +
+  # Draw parallel lines to show separate STRING evidence channels
+geom_segment(
+  data = edge_evidence,
+  aes(
+    x = x_plot,
+    y = y_plot,
+    xend = xend_plot,
+    yend = yend_plot,
+    colour = evidence
+  ),
+  linewidth = 0.5
+) +
+scale_colour_manual(
+  name = "STRING evidence",
+  values = c(
+    "Co-expression" = "#3A3A3A",
+    "Co-occurrence" = "#CC79A7",
+    "Experiments" = "#D55E00",
+    "Curated databases" = "#0072B2",
+    "Text mining" = "#009E73",
+    "Gene neighborhood" = "#6F4C9B",
+    "Gene fusion" = "#B8860B",
+    "Phylogenetic profile" = "#00A6D6"
+  )
+) +
+  # Show node fill by strain and node shape by variant type
+  geom_point(
+  data = nodes,
+  aes(x = x, y = y, fill = group, shape = variant_class),
+  size = 30,
+  colour = "black"
+)+
+  geom_text(
+  data = nodes,
+  aes(x = x, y = y, label = gene),
+  size = 6,
+  colour = "black"
+) +
+  # Use consistent colours for the enriched TFs and evolved strains
+  scale_fill_manual(
+  values = c(
+    "Enriched TF" = "#E6E6E6",
+    "E_Producer_F" = "#F5C46A",
+    "E_Producer_Sz" = "#A7D6F5",
+    "E_Producer_Mz" = "#A6D7B8",
+    "E_Producer_FzG" = "#E3B0CF"
+  ),
+  breaks = c(
+    "E_Producer_F",
+    "E_Producer_Sz",
+    "E_Producer_Mz",
+    "E_Producer_FzG"
+  ),
+  drop = FALSE
+) +
+guides(
+  fill = guide_legend(
+    title = "Strain",
+    override.aes = list(shape = 21, size = 10)
+  ),
+    shape = guide_legend(
+    title = "Node type",
+    override.aes = list(
+      fill = "white",
+      size = 10
+    )
+  ),
+  colour = guide_legend(
+    title = "STRING evidence",
+    override.aes = list(
+      linewidth = 5,
+      alpha = 1
+    ),
+    keywidth = grid::unit(1, "cm")
+  )
+) +
+  # Use different shapes to distinguish TFs, SNVs, and indels
+  scale_shape_manual(
+    name = "Node type",
+    values = c(
+      "TF" = 23,
+      "Indel" = 21,
+      "SNV" = 22
+    ),
+    labels = c(
+  "TF" = "Enriched TF",
+  "Indel" = "Indel",
+  "SNV" = "SNV"
+)
+  ) +
+    scale_x_continuous(
+    limits = range(layout_xy$x) + c(-0.6, 0.6),
+    breaks = NULL
+  ) +
+  # Add the plot title and note the local variant annotations
+  labs(
+  title = "STRING links between YEASTRACT-enriched TFs and WGS variant genes",
+  fill = "Strain"
+)+
+theme_void() +
+  theme(
+    legend.spacing.y = grid::unit(0.7, "cm"),
+    legend.key.height = grid::unit(1, "cm"),
+    legend.title = element_text(size = 25),
+    legend.text = element_text(size = 25),
+    legend.position = "right",
+    plot.title.position = "plot",
+    plot.title = element_text(
+      size = 30,
+      hjust = 0.5,
+      margin = margin(b = 12)
+    ),
+    plot.margin = margin(
+      t = 14,
+      r = 18,
+      b = 12,
+      l = 18
+    )
+  )
+```
+
+## Save a plot
+```{r}
+ggsave(
+  filename = "Figure5_RNA_WGS_network_10.pdf",
+  plot = plot_network,
+  width = 24,
+  height = 16
+)
+```
+

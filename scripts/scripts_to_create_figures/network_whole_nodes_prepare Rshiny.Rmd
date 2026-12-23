@@ -137,14 +137,12 @@ tf_enrichment <- tf_enrichment %>%
 write_csv(tf_enrichment, "TF_enrichment_results.csv")
 ```
 
-## Select up to 13 enriched TFs for the network
+## Enriched TFs for the network
 ```{r}
-# For readability, show up to 13 unique TFs with FDR < 0.1, keeping each TF's lowest-FDR record.
 selected_tfs <- tf_enrichment %>%
   filter(FDR < 0.1, overlap > 0) %>%
   arrange(FDR) %>%
-  distinct(TF, .keep_all = TRUE) %>%
-  slice_head(n = 13)
+  distinct(TF, .keep_all = TRUE) 
 # Convert the selected TF names into network node records
 tf_nodes <- selected_tfs %>%
   distinct(TF) %>%
@@ -198,8 +196,7 @@ mutation_nodes <- mutations %>%
   mutate(
     variant_class = case_when(
       variant_class == "indels" ~ "Indel",
-      variant_class == "snps" ~ "SNV",
-      TRUE ~ "SNV + indel"
+      variant_class == "snps" ~ "SNV"
     ),
     group = strain
   ) %>%
@@ -319,7 +316,7 @@ edges <- bind_rows(
     select(
       node1, strain1, type1, 
       node2, strain2, type2, 
-      ascore, escore, dscore, tscore, nscore, fscore, pscore),
+      score, ascore, escore, dscore, tscore, nscore, fscore, pscore),
 # Also match node1 to endpoint B and node2 to endpoint A.
   string_network %>%
     inner_join(
@@ -345,7 +342,7 @@ edges <- bind_rows(
     select(
       node1, strain1, type1,
       node2, strain2, type2, 
-      ascore, escore, dscore, tscore, nscore, fscore, pscore)
+      score, ascore, escore, dscore, tscore, nscore, fscore, pscore)
 ) %>%
   # Remove self-links and create keys that distinguish genes by strain and node type.
   filter(node1 != node2) %>%
@@ -375,7 +372,7 @@ edge_evidence <- bind_rows(
 ## Arrange nodes from the STRING interaction structure.
 ```{r}
 # Set a seed so the graph layout is reproducible.
-set.seed(1)
+set.seed(2)
 # Build an undirected graph from the STRING evidence edges and include all selected nodes.
 layout_graph <- graph_from_data_frame(
   d = edge_evidence %>%
@@ -506,6 +503,17 @@ nodes <- bind_rows(
     select(gene, x, y, group, variant_class)
 ) %>%
   distinct()
+
+saveRDS(
+  list(
+    nodes = nodes,
+    edges = edge_evidence,
+    mutations = mutations,
+    results = results,
+    gene_names = gene_names
+  ),
+  "TF_network_data.rds"
+)
 ```
 
 ## Draw the RNA-seq and WGS interaction network
@@ -594,14 +602,12 @@ guides(
     values = c(
       "TF" = 23,
       "Indel" = 21,
-      "SNV" = 22,
-      "SNV + indel" = 24
+      "SNV" = 22
     ),
     labels = c(
   "TF" = "Enriched TF",
   "Indel" = "Indel",
-  "SNV" = "SNV",
-  "SNV + indel" = "SNV + indel"
+  "SNV" = "SNV"
 )
   ) +
     scale_x_continuous(
@@ -638,7 +644,7 @@ theme_void() +
 ## Save a plot
 ```{r}
 ggsave(
-  filename = "Figure5_RNA_WGS_network_approximation.pdf",
+  filename = "Figure5_RNA_WGS_network_whole_nodes.pdf",
   plot = plot_network,
   width = 24,
   height = 16

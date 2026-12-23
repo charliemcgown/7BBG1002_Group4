@@ -137,14 +137,14 @@ tf_enrichment <- tf_enrichment %>%
 write_csv(tf_enrichment, "TF_enrichment_results.csv")
 ```
 
-## Select up to 10 enriched TFs for the network
+## Select up to 13 enriched TFs for the network
 ```{r}
 # For readability, show up to 13 unique TFs with FDR < 0.1, keeping each TF's lowest-FDR record.
 selected_tfs <- tf_enrichment %>%
   filter(FDR < 0.1, overlap > 0) %>%
   arrange(FDR) %>%
   distinct(TF, .keep_all = TRUE) %>%
-  slice_head(n = 10)
+  slice_head(n = 13)
 # Convert the selected TF names into network node records
 tf_nodes <- selected_tfs %>%
   distinct(TF) %>%
@@ -635,7 +635,7 @@ theme_void() +
 ## Save a plot
 ```{r}
 ggsave(
-  filename = "Figure5_RNA_WGS_network_10.pdf",
+  filename = "Figure5_RNA_WGS_network_13.pdf",
   plot = plot_network,
   width = 24,
   height = 16

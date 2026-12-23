@@ -22,13 +22,13 @@ conda create --name WGS --file scripts/environment_setup/explicit-linux_WGS.txt
 conda create --name WGS-cutadapt --file scripts/environment_setup/explicit-linux_WGS-cutadapt.txt
 ```
 
-To create from a YAML file instead, use `conda env create -f <file.yml>`. Each YAML currently has a `prefix:` entry pointing to the original HPC environment directory under `/scratch`. Remove or change that entry before using the YAML at a different location. The WGS scripts activate environments by path (`$project_dir/envs/WGS` and `$project_dir/envs/WGS-cutadapt`), so their `env_dir` settings must point to the locations where those environments are created. The RNA STAR scripts activate the named environment `rnaseq_analysis`.
+To create from a YAML file instead, use `conda env create -f <file.yml>`. The WGS scripts activate environments by path (`$project_dir/envs/WGS` and `$project_dir/envs/WGS-cutadapt`), so their `env_dir` settings must point to the locations where those environments are created. The RNA STAR scripts activate the named environment `rnaseq_analysis`.
 
 These are Linux exports, not native Windows environment definitions. A Windows Conda solve can fail because packages such as BWA, bcftools, and Linux runtime libraries are unavailable for `win-64`. Use WSL2 Ubuntu for local Linux-compatible recreation. The explicit files are platform-specific and should not be used in native Windows Conda.
 
-## Software provided outside these Conda environments
+## Other software used by the workflows
 
-The RNA-seq scripts invoke the following tools through `singularity exec`, using `.sif` images under `$project_dir/containers/`: FastQC 0.11.5 (`fastqc_0.11.5.sif`), Cutadapt 2.3 (`cutadapt_2.3.sif`), FaQCs 2.08 (`faqcs_2.08.sif`), and HTSeq 0.9.1 (`htseq_0.9.1.sif`). These tools are intentionally absent from the Conda YAML and explicit exports because the workflow runs them inside Singularity containers. Samtools 1.23.1 is provided separately by an HPC module, so it is also absent from `environment_rnaseq_analysis.yml`.
+The RNA-seq scripts invoke the following tools through `singularity exec`, using `.sif` images under `$project_dir/containers/`: FastQC 0.11.5 (`fastqc_0.11.5.sif`), Cutadapt 2.3 (`cutadapt_2.3.sif`), FaQCs 2.08 (`faqcs_2.08.sif`), and HTSeq 0.9.1 (`htseq_0.9.1.sif`). These tools are not included in the Conda YAML and explicit exports because the workflow runs them inside Singularity containers. Samtools 1.23.1 is provided separately by an HPC module, so it is also absent from `environment_rnaseq_analysis.yml`.
 
 The WGS workflow uses Picard 1.129 from a separately downloaded JAR and `svprops` built from source. These are not included in the WGS Conda exports. The WGS YAML records samtools 1.9; the WGS workflow README should be read alongside this file for the commands and execution details.
 

@@ -23,7 +23,7 @@ do
     name=$(basename "$file" .unpaired.trimmed.fastq)
     mkdir -p "$project_dir/star_results/$name"
 
-    conda run -n rna_analysis STAR \
+    conda run -n rnaseq_analysis STAR \
         --runThreadN "$SLURM_CPUS_PER_TASK" \
         --genomeDir "$index" \
         --readFilesIn "$file" \

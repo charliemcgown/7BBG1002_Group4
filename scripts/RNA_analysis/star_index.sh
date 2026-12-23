@@ -11,7 +11,7 @@ set -euo pipefail
 export LC_ALL=C
 
 project_dir="/scratch/grp/msc_appbio/cloud_computing_group_4/RNA-Seq"
-env_name="rna_analysis"
+env_name="rnaseq_analysis"
 fasta="$project_dir/reference/ensembl_release49/Saccharomyces_cerevisiae_cen_pk113_7d_gca_000269885.ASM26988v1.dna.toplevel.fa"
 index="$project_dir/star_index"
 

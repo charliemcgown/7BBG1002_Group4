@@ -47,12 +47,12 @@ Ensembl release 49 was released in December 2020, and the paper was published in
 | FastQC | 0.11.5 | Singularity |
 | Cutadapt | 2.3 | Singularity |
 | FaQCs | 2.08 | Singularity |
-| STAR | 2.5.2a | Conda environment `rna_analysis` |
+| STAR | 2.5.2a | Conda environment `rnaseq_analysis` |
 | HTSeq | 0.9.1 | Singularity |
 | samtools | 1.23.1 | HPC module |
-| R | 3.6.1 | Conda environment `rna_analysis` |
-| DESeq2 | 1.26.0 | Conda environment `rna_analysis` (R 3.6.1) |
-| fdrtool | 1.2.15 | Conda environment `rna_analysis` (R 3.6.1) |
+| R | 3.6.1 | Conda environment `rnaseq_analysis` |
+| DESeq2 | 1.26.0 | Conda environment `rnaseq_analysis` (R 3.6.1) |
+| fdrtool | 1.2.15 | Conda environment `rnaseq_analysis` (R 3.6.1) |
 
 The paper reports DESeq2 1.12.0, which was incompatible with the project's R 3.6.1 environment. The project therefore used DESeq2 1.26.0 and retained R 3.6.1. Conda precompiled packages for `matrixStats` (a DESeq2 dependency) and `fdrtool` produced build-version warnings indicating they were built under R 3.6.3. These were warnings only and did not affect the analysis; the active R runtime remained R 3.6.1.
 ## Running on the HPC

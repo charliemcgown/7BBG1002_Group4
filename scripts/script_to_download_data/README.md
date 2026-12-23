@@ -14,14 +14,12 @@ Each script requests up to six hours of Slurm wall time and writes a job-specifi
 
 ## URL lists
 
-The RNA-seq and proteomics URL-list files contain one complete URL per line; despite their `.csv` suffixes, they are plain-text lists rather than spreadsheet-style CSV tables.
-
 - `RNA-Seq_fastq_download_links.csv` contains the 20 FASTQ URLs from the `Comment[FASTQ_URI]` column of `E-MTAB-9499.sdrf.txt`.
-- `proteomics_data_download_script.csv` contains 82 proteomics URLs, including the names of the files to be downloaded.
+- To create `proteomics_data_download_script.csv`, the 82 PXD020611 download URLs were copied from the PRIDE webpage and pasted into a new file, one URL per line. The URLs include the names of the files to download; the Slurm script passes this list to `wget -c -i`.
 
 ## Submit jobs
 
-Submit from the directory containing the scripts and URL lists:
+Submit the downloads with `sbatch` so they run as HPC jobs. If the SSH or login session disconnects, the submitted jobs can continue downloading without the terminal staying open. Submit from the directory containing the scripts and URL lists:
 
 ```bash
 sbatch RNA-Seq_fastq_download_links.sh

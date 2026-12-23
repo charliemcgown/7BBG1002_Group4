@@ -22,7 +22,7 @@ conda create --name WGS --file scripts/environment_setup/explicit-linux_WGS.txt
 conda create --name WGS-cutadapt --file scripts/environment_setup/explicit-linux_WGS-cutadapt.txt
 ```
 
-To create from a YAML file instead, use `conda env create -f <file.yml>`. The WGS scripts activate environments by path (`$project_dir/envs/WGS` and `$project_dir/envs/WGS-cutadapt`), so their `env_dir` settings must point to the locations where those environments are created. The RNA STAR scripts activate the named environment `rnaseq_analysis`.
+To create from a YAML file instead, use `conda env create -f <file.yml>`. The WGS scripts activate environments by path (`$project_dir/envs/WGS` and `$project_dir/envs/WGS-cutadapt`), so their `env_dir` settings must point to the locations where those environments are created.
 
 These are Linux exports, not native Windows environment definitions. A Windows Conda solve can fail because packages such as BWA, bcftools, and Linux runtime libraries are unavailable for `win-64`. Use WSL2 Ubuntu for local Linux-compatible recreation. The explicit files are platform-specific and should not be used in native Windows Conda.
 
@@ -32,4 +32,4 @@ The RNA-seq scripts invoke the following tools through `singularity exec`, using
 
 The WGS workflow uses Picard 1.129 from a separately downloaded JAR and `svprops` built from source. These are not included in the WGS Conda exports. The WGS YAML records samtools 1.9; the WGS workflow README should be read alongside this file for the commands and execution details.
 
-The Conda exports do not set project data paths or make the HPC workflow scripts directly runnable on a different machine. The figure-generation scripts use local R 4.6.1, separately from the RNA-seq analysis environment's R 3.6.1.
+The figure-generation scripts use local R 4.6.1, separately from the RNA-seq analysis environment's R 3.6.1.

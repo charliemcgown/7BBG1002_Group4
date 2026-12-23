@@ -34,7 +34,8 @@ The paper cites the CEN.PK113-7D assembly described by Salazar et al. (2017), bu
 │   ├── script_to_download_data/       # FASTQ and proteomics download scripts and URL lists
 │   ├── RNA_analysis/                  # Slurm RNA-seq processing and DESeq2/fdrtool scripts
 │   ├── WGS_analysis/                  # Slurm WGS processing and variant-analysis scripts
-│   └── scripts_to_create_figures/     # R/R Markdown figure scripts and the Shiny network app
+│   ├── scripts_to_create_figures/     # R/R Markdown figure scripts and the Shiny network app
+│   └── environment_setup/             # Conda environment YAML and Linux explicit specifications
 └── results/
     ├── RNA-seq/                       # Metadata, QC, alignment/count, and differential-expression results
     ├── WGS/                           # WGS QC, variant, annotation, and summary results
@@ -50,6 +51,7 @@ Each analysis has its own README with the full steps, software versions, and set
 | Workflow | Scripts | README |
 |---|---|---|
 | Data download | `scripts/script_to_download_data/` | [Data-download README](scripts/script_to_download_data/README.md) |
+| Environment setup | `scripts/environment_setup/` | [Environment setup README](scripts/environment_setup/README.md) |
 | RNA-seq | `scripts/RNA_analysis/` | [RNA-seq workflow README](scripts/RNA_analysis/README.md) |
 | WGS | `scripts/WGS_analysis/` | [WGS workflow README](scripts/WGS_analysis/README.md) |
 | Figure generation | `scripts/scripts_to_create_figures/` | [Figure-script README](scripts/scripts_to_create_figures/README.md) |

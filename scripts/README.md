@@ -7,6 +7,7 @@ This folder contains the download, RNA-seq, WGS, and figure-generation scripts f
 | Folder | Purpose | Workflow guide |
 |---|---|---|
 | `script_to_download_data/` | Slurm scripts and URL lists for downloading RNA-seq FASTQ, WGS FASTQ, and proteomics files. | [README](script_to_download_data/README.md) |
+| `environment_setup/` | Conda environment YAML files and Linux explicit specifications. | [README](environment_setup/README.md) |
 | `RNA_analysis/` | RNA-seq QC, trimming, FaQCs filtering, STAR alignment, HTSeq counting, DESeq2, and fdrtool scripts. | [README](RNA_analysis/README.md) |
 | `WGS_analysis/` | WGS QC, trimming, BWA/Picard/GATK variant analysis, structural-variant analysis, and annotation scripts. | [README](WGS_analysis/README.md) |
 | `scripts_to_create_figures/` | R and R Markdown scripts for RNA-seq, WGS, GO BP, pathway, and TF-network figures. | [README](scripts_to_create_figures/README.md) |

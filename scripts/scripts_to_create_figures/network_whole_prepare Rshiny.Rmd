@@ -644,7 +644,7 @@ theme_void() +
 ## Save a plot
 ```{r}
 ggsave(
-  filename = "Figure5_RNA_WGS_network_whole_nodes.pdf",
+  filename = "Figure5_RNA_WGS_network_whole.pdf",
   plot = plot_network,
   width = 24,
   height = 16

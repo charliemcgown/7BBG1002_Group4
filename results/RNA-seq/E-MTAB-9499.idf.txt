@@ -1,0 +1,71 @@
+MAGE-TAB Version	1.1
+Investigation Title	RNA-seq analysis of model-guided engineered Saccharomyces cerevisiae chassis for improved dicarboxylic acids (malic, succinic and fumaric acid) production.
+
+Experimental Design	strain or line design	genetic modification design
+Experimental Design Term Source REF	EFO	EFO
+Experimental Design Term Accession Number	EFO:0001754	EFO:0001758
+
+Experimental Factor Name	genotype	strain
+Experimental Factor Type	genotype	strain
+Experimental Factor Term Source REF	EFO	EFO
+Experimental Factor Term Accession Number	EFO_0000513	EFO_0005135
+
+Person Last Name	Patil	Pereira
+Person First Name	Kiran	Filipa
+Person Mid Initials	R.
+Person Email	kp533@cam.ac.uk	filipa.pereira@embl.de
+Person Phone
+Person Fax
+Person Affiliation	Structural and Computational Biology Unit, European Molecular Biology Laboratory, Heidelberg, Germany  The Medical Research Council Toxicology Unit, University of Cambridge, Cambridge, UK	Structural and Computational Biology Unit, European Molecular Biology Laboratory, Heidelberg, Germany
+Person Address	EMBL Heidelberg, Meyerhofstraße 1, 69117 Heidelberg, Germany	EMBL Heidelberg, Meyerhofstraße 1, 69117 Heidelberg, Germany
+Person Roles	investigator	data analyst;experiment performer;submitter
+Person Roles Term Source REF
+Person Roles Term Accession Number
+
+Quality Control Type
+Quality Control Term Source REF
+Quality Control Term Accession Number
+
+Replicate Type
+Replicate Term Source REF
+Replicate Term Accession Number
+
+Normalization Type
+Normalization Term Source REF
+Normalization Term Accession Number
+
+Date of Experiment	2018-06-01
+Public Release Date	2021-07-01
+
+PubMed ID
+Publication DOI
+Publication Author List	Filipa Pereira, Helder Lopes, Paulo Maia, Britta Meyer, Justyna Nocon, Paula Jouhten, Dimitrios Konstantinidis, Eleni Kafkia, Peter Kötter, Isabel Rocha and Kiran R. Patil
+Publication Title	Model-guided development of evolutionarily stable yeast chassis for dicarboxylic acids production
+Publication Status	in preparation
+Publication Status Term Source REF
+Publication Status Term Accession Number
+
+Experiment Description	Model-guided chassis strain design has the potential to accelerate cellfactory development. In this experiment genetic targets were identified in silico and implemented in vivo to design a yeast chassis strain for enhanced production of succinic, malic and fumaric acid. The phenotype of engineered chassis strains was further optimised through adaptive laboratory evolution. RNA-seq analysis of engineered yeast chassis strains, evolved strains and wild-type (CEN.PK background)was performed to determine the effect of engineered gene deletions and evolution on the transcriptome.
+
+Protocol Name	P-MTAB-100550	P-MTAB-100551	P-MTAB-100548	P-MTAB-100547	P-MTAB-100549
+Protocol Type	nucleic acid sequencing protocol	growth protocol	nucleic acid extraction protocol	sample collection protocol	nucleic acid library construction protocol
+Protocol Term Source REF	EFO	EFO	EFO	EFO	EFO
+Protocol Term Accession Number	EFO_0004170	EFO_0003789	EFO_0002944	EFO_0005518	EFO_0004184
+Protocol Description	Obtained libraries that passed the QC step were pooled in equimolar amounts; 2 pM solution of this pool was loaded on the Illumina sequencer NextSeq 500 and sequenced uni-directionally.	Pre-cultures were prepared by cultivating a single colony from a selective YPD plate of each yeast strain in YPD medium until mid-exponential phase (~16 h). Pre-cultured cells were centrifuged, washed two times with distilled water, and inoculated in defined minimal media with 2% glucose at initial OD600 of 0.1. These cultivations were performed in triplicates.	Total RNA was isolated with RNAeasy kit (Qiagen) following manufacturer recommendations. To remove DNA contamination, samples were digested with Turbo DNAse (Invitrogen Ambion) followed by RNA clean-up (RNAeasy kit, Qiagen).	Samples were collected at mid-exponential growth phase for transcriptomics, proteomics and extracellular metabolomics. For total RNA, 10 mL of culture broth was collected in a 50 mL Falcon® tube filled with ice and immediately centrifuged at 10.000rpm for 2 min at 0 °C. After centrifugation, cell pellet were snap-frozen in liquid nitrogen and kept at -80°C until extraction.	RNA library was prepared using the NEBNext® Ultra™ II Directional RNA Library Preparation Kit for Illumina: polyA transcripts capture. Barcoded stranded mRNA-seq libraries were prepared from ~200 ng total RNA samples using the NEBNext Poly(A) mRNA Magnetic Isolation Module and NEBNext Ultra II Directional RNA Library Prep Kit for Illumina (New England Biolabs (NEB), Ipswich, MA, USA).
+Protocol Parameters
+Protocol Hardware	NextSeq 500
+Protocol Software
+Protocol Contact
+
+Term Source Name	EFO	ArrayExpress
+Term Source File	http://www.ebi.ac.uk/efo/	http://www.ebi.ac.uk/arrayexpress/
+Term Source Version	2.38
+
+SDRF File	E-MTAB-9499.sdrf.txt
+Comment [TemplateType]	High-throughput sequencing
+Comment [Submitted Name]	RNA-seq analysis of model-guided engineered Saccharomyces cerevisiae chassis for improved dicarboxylic acids (malic, succinic and fumaric acid) production.
+Comment [SecondaryAccession]	ERP123698
+Comment [SequenceDataURI]	http://www.ebi.ac.uk/ena/data/view/ERR4553381-ERR4553400
+Comment [AEExperimentType]	RNA-seq of coding RNA
+Comment[ArrayExpressAccession]	E-MTAB-9499
+Comment [RelatedExperiment]	PXD020611

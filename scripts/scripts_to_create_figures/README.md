@@ -100,7 +100,7 @@ The RNA-only GO BP and pathway scripts download the CEN.PK genome annotation fro
 
 ## Inputs and path notes
 
-- PCA and TF-network scripts use RNA-seq results and count data under `7BBG1002_Group4/RNA_analysis`.
+- PCA and TF-network scripts use RNA-seq results and count data under `results/RNA-seq/`. The RNA-seq analysis scripts are in `scripts/RNA_analysis/`.
 - The EV4B script reads `mutation_summary/paper_genes_hom_coding.tsv` relative to its working directory and writes the recreated matrix under `mutation_summary/EV4B/`.
 - The Shiny app expects `TF_network_data.rds` to be in the `network_Rshiny` folder beside `app.R` when using its current relative path.
 - Several scripts use relative paths. If a file-not-found error occurs, check the RStudio working directory and the relative paths near the top of the script.

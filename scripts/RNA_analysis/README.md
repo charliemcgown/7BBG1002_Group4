@@ -28,7 +28,7 @@ The samtools sorting and indexing step was run after the existing HTSeq counts h
 | `cutadapt.sh` | Uses Cutadapt 2.3 with adapter `AGATCGGAAGAGCACACGTCTGAACTCCAGTCA`; `AGATCGGAAGAGC` is the shared core, and NEBNext uses the same adapter architecture. Trimmed reads and logs go to `cutadapt_results/`. |
 | `fastqc_trimmed.sh` | Runs FastQC 0.11.5 on Cutadapt output; reports go to `fastqc_trimmed_results/`. |
 | `faqcs.sh` | Filters trimmed reads with FaQCs 2.08 using `-q 20 --min_L 30 -n 3`. STAR uses the resulting unpaired trimmed reads. |
-| `star_index.sh` | Builds the STAR 2.5.2a index from the Ensembl release 49 FASTA in `star_index/`. |
+| `star_index.sh` | The current script builds the STAR 2.5.2a index from the release 49 FASTA in `star_index/`. The original index was built from release 63 before release 49 was identified; the two FASTA sequences were later checked as identical, so the original index was retained. |
 | `star_align.sh` | Uses STAR 2.5.2a to align FaQCs unpaired reads and writes an unsorted `Aligned.out.bam` for each sample under `star_results/`. |
 | `htseq.sh` | Runs HTSeq 0.9.1 on STAR BAM files with the release 49 GTF. It uses reverse-stranded counting, exon features, `gene_id`, union mode and minimum alignment quality 10; counts go to `htseq_results/`. |
 | `samtools.sh` | Uses samtools 1.23.1 to sort each STAR BAM to `Aligned.sorted.bam` and index it. The original BAM remains unchanged. |
@@ -40,7 +40,7 @@ The six contrasts are Chassis_F, Chassis_Mz and Chassis_Sz versus WT, and E_Chas
 
 ## Reference and software
 
-Ensembl release 49 was released in December 2020, and the paper was published in early 2021. The paper identifies the CEN.PK113-7D assembly but does not specify an Ensembl release, so release 49 was selected based on this timing; the exact release used by the authors remains unknown. The STAR index uses the unmasked `dna.toplevel.fa` to retain the original bases in repeat regions. HTSeq uses the matching release 49 GTF.
+The workflow order is STAR index generation, STAR alignment, then HTSeq counting. STAR was initially indexed and run with the release 63 FASTA, downloaded directly from the Ensembl page that then presented the latest release. After STAR alignment was complete and before HTSeq counting, release 49 was identified. The release 63, 49 and 50 FASTA files were compared by named sequence and contained the same 70 sequences, so the index and alignments were not regenerated. The current `star_index.sh` points to the equivalent release 49 FASTA. A separate GTF-record comparison found release 63 differs from release 49, while release 49 and 50 contain the same annotation records. HTSeq was run with the release 49 GTF. Release 49 was selected for the annotation steps because it was released in December 2020, close to the paper's July 2021 publication. The paper names the CEN.PK113-7D assembly but does not state an Ensembl release, so the authors' exact release remains unknown.
 
 | Tool | Version | Execution |
 | --- | --- | --- |

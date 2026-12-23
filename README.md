@@ -21,9 +21,9 @@ The paper developed *Saccharomyces cerevisiae* CEN.PK113-7D chassis strains for 
 | WGS | ENA | PRJEB41109; 10 paired-end runs from ERR5533561 to ERR5533591 | SNV, indel, structural-variant, and coding-change analysis |
 | Proteomics | PRIDE | PXD020611 | Not analysed |
 | Extracellular metabolomics | MetaboLights | MTBLS2007 | Not analysed |
-| Reference genome | Ensembl release 49 | *S. cerevisiae* CEN.PK113-7D, ASM26988v1 (GCA_000269885) | RNA-seq and WGS alignment/annotation |
+| Reference genome | Ensembl releases 63 and 49 | *S. cerevisiae* CEN.PK113-7D, ASM26988v1 (GCA_000269885) | RNA-seq STAR initially used release 63 FASTA; HTSeq and WGS used release 49 annotations |
 
-The paper cites the CEN.PK113-7D assembly described by Salazar et al. (2017), but does not name an Ensembl release. Release 49 was selected for the project. It is not confirmed that this release and the paper's assembly are identical.
+The paper cites the CEN.PK113-7D assembly described by Salazar et al. (2017), but does not name an Ensembl release. RNA-seq STAR indexing and alignment were first completed with the release 63 FASTA, downloaded from the Ensembl page that then presented the latest release. Release 49 was identified before HTSeq counting. The FASTA sequence comparison found release 63, 49 and 50 to contain the same 70 named sequences, so STAR was not rerun. The GTF comparison found release 63 differs from release 49, while release 49 and 50 have the same annotation records. HTSeq used the release 49 GTF; WGS used the release 49 FASTA, GTF and GFF3. Release 49 was selected for the later annotation steps because its December 2020 release date is close to the paper's July 2021 publication. The exact Ensembl release used by the paper's authors is not stated.
 
 ## Repository structure
 

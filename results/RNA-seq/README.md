@@ -15,7 +15,7 @@ This README describes the contents of `7BBG1002_Group4/results/RNA-seq`. The fol
 
 | Folder | Contents and role |
 | --- | --- |
-| `faqcs_results/` | FAQCS quality-control reports and statistics for the sequencing runs, plus the report-download script. |
+| `faqcs_results/` | FaQCs quality-control reports and statistics for the sequencing runs. |
 | `fastqc_results/` | FastQC HTML reports and ZIP data for the original reads. |
 | `fastqc_trimmed_results/` | FastQC reports for reads after trimming. Compare these with `fastqc_results/` to inspect the effect of trimming. |
 | `star_index/` | STAR reference-genome index files used for read alignment. |

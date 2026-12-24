@@ -11,7 +11,7 @@ The paper developed *Saccharomyces cerevisiae* CEN.PK113-7D chassis strains for 
 - **RNA-seq:** quality control, read processing, alignment, gene counting, and differential expression across parental chassis and evolved-versus-parental comparisons.
 - **WGS:** quality control, variant and structural-variant analysis, coding-variant annotation, lineage inference, and an EV4B-style mutation table.
 - **Figures:** eight exported files based on the project results, including a TF–WGS network that connects RNA-seq and WGS results. The GO BP and network figures each have a compact report version and a broader version for appendix or interactive viewing.
-- **Proteomics and metabolomics:** proteomics files were made available for download, but neither proteomics nor metabolomics was analysed in this project.
+- **Proteomics and metabolomics:** proteomics files were made available for download, but neither proteomics nor metabolomics were analysed in this project.
 
 ## Data
 

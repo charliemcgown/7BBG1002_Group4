@@ -31,15 +31,15 @@ The paper cites the CEN.PK113-7D assembly described by Salazar et al. (2017), bu
 .
 ├── README.md
 ├── scripts/
-│   ├── script_to_download_data/       # FASTQ and proteomics download scripts and URL lists
-│   ├── RNA_analysis/                  # Slurm RNA-seq processing and DESeq2/fdrtool scripts
-│   ├── WGS_analysis/                  # Slurm WGS processing and variant-analysis scripts
-│   ├── scripts_to_create_figures/     # R/R Markdown figure scripts and the Shiny network app
-│   └── environment_setup/             # Conda environment YAML and Linux explicit specifications
+│   ├── script_to_download_data/   
+│   ├── RNA_analysis/       
+│   ├── WGS_analysis/         
+│   ├── scripts_to_create_figures/    
+│   └── environment_setup/          
 └── results/
-    ├── RNA-seq/                       # Metadata, QC, alignment/count, and differential-expression results
-    ├── WGS/                           # WGS QC, variant, annotation, and summary results
-    └── figures/                       # Exported PDF and PNG figures
+    ├── RNA-seq/                   
+    ├── WGS/                          
+    └── figures/                       
 ```
 
 Large raw FASTQ and BAM files are not included in the repository. The download scripts save files to the directory from which their jobs are submitted. WGS analysis outputs and intermediate files are organised under `results/WGS/`.
